@@ -133,9 +133,78 @@
       detail.append(box);
     }
   }
+  // Public observations are intentionally distinct from the private evidence board.
+  let publicQualification=null, publicValidationRepo=null, publicValidationMode=false;
+  const publicVerdicts=new Set(['PASS','WARN','PARTIAL','FAIL','BLOCKED','SKIP','ERROR','CONFIG_ERROR','INFRA_ERROR']);
+  const validPublicQualification=q=>q?.format==='koa.public_qualification.v1' &&
+    q.scope==='local_observations_not_external_certification' && Array.isArray(q.specialized) &&
+    q.specialized.every(r=>r && typeof r.owner==='string' && typeof r.selection==='string' && publicVerdicts.has(r.verdict) && Array.isArray(r.levels)) &&
+    q.cross_repository && publicVerdicts.has(q.cross_repository.verdict);
+  function renderPublicValidationBoard(holder,listing,detail){
+    const en=window.kOA_I18N?.language==='en';
+    const t=(fr,eng)=>en?eng:fr;
+    const q=publicQualification;
+    const cross=q?.cross_repository;
+    const runs=q?.specialized||[];
+    const dik=runs.find(r=>r.owner==='diK'&&r.selection==='local');
+    const num=n=>Number.isSafeInteger(n)&&n>=0?count(n):'—';
+    const mark=(node)=>{node.setAttribute('data-no-translate','');return node;};
+    const put=(node,value)=>{if(node){mark(node);node.textContent=value;}};
+    const section=$('validations');
+    const heading=section.querySelector('.heading');
+    put(heading.querySelector('.eyebrow'),t('VALIDATIONS · OBSERVATIONS PUBLIQUES DATÉES','VALIDATIONS · DATED PUBLIC OBSERVATIONS'));
+    put(heading.querySelector('h1'),t('Qualifications et résultats de tests.','Qualifications and test results.'));
+    put(heading.querySelector('p'),t('Consultez les résultats locaux publiés et les profils documentaires des applications. Les observations ne constituent pas une certification externe.','Explore published local results and application documentation profiles. Observations are not external certification.'));
+    put($('validation-source'),q?t('Observations publiques disponibles','Public observations available'):t('Projection publique indisponible','Public projection unavailable'));
+    put($('validation-next'),t('Sélectionnez un système pour consulter ses résultats datés ou sa documentation.','Select a system to see its dated results or documentation.'));
+    $('validation-next').append(' ',link('validations.html',t('Rapport public complet ↗','Full public report ↗'),'secondary-link'));
+    put(section.querySelector('.validation-order'),t('Les résultats publiés apparaissent en premier. Les autres entrées sont des profils documentaires, sans verdict déduit.','Published results appear first. Other entries are documentation profiles, with no inferred verdict.'));
+    put(section.querySelector('.validation-legend'),t('WARN / PARTIAL : portée limitée · — : non publié','WARN / PARTIAL: limited scope · —: unpublished'));
+    put(section.querySelector('.validation-ethics'),t('Les pièces détaillées restent privées. Les empreintes ne constituent pas une signature indépendante. La liaison à une révision Git et la certification E2E ne sont pas établies. Les campagnes ciblées recouvrent la suite native : ne pas additionner leurs compteurs.','Detailed evidence remains private. Hashes are not independent signatures. Git revision binding and ecosystem E2E certification are not established. Targeted campaigns overlap the native suite: do not add their counts.'));
+    [holder,listing,detail].forEach(mark);
+    if(!publicValidationMode){publicValidationMode=true;validationFilter='all';}
+    const filter=mark($('validation-filter'));
+    filter.replaceChildren();
+    for(const [value,label] of [['all',t('Tous les systèmes','All systems')],['observed',t('Avec résultats publics','With public results')],['profiles',t('Avec profil d’ingénierie','With Engineering Profile')]]){
+      const o=el('option','',label);o.value=value;filter.append(o);
+    }
+    filter.value=validationFilter;
+    holder.append(validationMetric(cross?`${num(cross.repositories_present)}/${num(cross.repositories_declared)}`:'—',t('Dépôts présents · kOADiag','Repositories present · kOADiag')),
+      validationMetric(q?num(runs.length):'—',t('Campagnes spécialisées publiées','Published specialist campaigns')),
+      validationMetric(num(dik?.metrics?.passed),t('Tests diK réussis · suite native','diK passed tests · native suite')),
+      validationMetric(num(dik?.metrics?.failures),t('Échecs diK · suite native','diK failures · native suite')));
+    const owners=new Map();
+    for(const r of runs){if(!owners.has(r.owner))owners.set(r.owner,[]);owners.get(r.owner).push(r);}
+    const entries=[];
+    if(cross)entries.push({key:'cross',name:'kOADiag',runs:[],cross});
+    for(const [name,ownerRuns] of owners){const repo=atlas?.repositories?.find(r=>r.slug?.toLowerCase()===name.toLowerCase());entries.push({key:'owner:'+name,name,runs:ownerRuns,repo});}
+    for(const repo of atlas?.repositories||[]){if(!entries.some(e=>e.name.toLowerCase()===repo.slug.toLowerCase()))entries.push({key:'repo:'+repo.repo,name:repo.slug,runs:[],repo});}
+    const query=validationSearch.trim().toLocaleLowerCase();
+    const filtered=entries.filter(e=>(!query||e.name.toLocaleLowerCase().includes(query))&&(validationFilter==='all'||(validationFilter==='observed'&&(e.cross||e.runs.length))||(validationFilter==='profiles'&&e.repo?.report)));
+    if(!filtered.some(e=>e.key===publicValidationRepo))publicValidationRepo=filtered[0]?.key||null;
+    for(const e of filtered){
+      const b=el('button','validation-repo'+(e.key===publicValidationRepo?' selected':''));b.type='button';b.setAttribute('aria-pressed',String(e.key===publicValidationRepo));
+      const name=el('span');name.append(el('strong','',e.name),el('small','',e.cross?t('Qualification transversale','Cross-repository qualification'):e.runs.length?t(`${e.runs.length} campagne(s) publiée(s)`,`${e.runs.length} published campaign(s)`):t('Aucun résultat public','No public result')));
+      b.append(name,el('span','proof-unknown',e.cross?.verdict||e.runs.find(r=>r.selection==='local')?.verdict||e.runs[0]?.verdict||'—'));
+      b.addEventListener('click',()=>{publicValidationRepo=e.key;renderValidationBoard();});listing.append(b);
+    }
+    const current=filtered.find(e=>e.key===publicValidationRepo);
+    if(!current){detail.append(el('p','validation-no-data',t('Aucune entrée pour ce filtre.','No entry for this filter.')));return;}
+    detail.append(el('small','detail-eyebrow',t('OBSERVATIONS PUBLIQUES · NON CERTIFIÉES','PUBLIC OBSERVATIONS · NOT CERTIFIED')),el('h3','',current.name));
+    if(current.repo){const docs=el('div','detail-links');docs.append(link('https://github.com/'+current.repo.repo,t('Documentation GitHub','GitHub documentation'),'secondary-link'));if(current.repo.report)docs.append(link(current.repo.report,'Engineering Profile','secondary-link'));detail.append(docs);}
+    function facts(title,fields){const group=el('div','spec-feature');group.append(el('h4','',title));for(const [caption,value] of fields){const row=el('div','validation-control');row.append(el('span','',caption),el('strong','',value));group.append(row);}detail.append(group);return group;}
+    function provenance(group,r){group.append(el('p','spec-meta',`${r.ended_at||''} · ${t('Version du diagnostic','Diagnostic version')} ${r.version||'—'} · ${r.verdict}`));if(/^[a-f0-9]{64}$/.test(r.summary_sha256||'')){const x=el('details','spec-evidence');x.append(el('summary','','SHA-256'),el('code','',r.summary_sha256));group.append(x);}}
+    if(current.cross){const r=current.cross;const group=facts(t('Qualification transversale','Cross-repository qualification'),[[t('Dépôts présents / déclarés','Repositories present / declared'),`${num(r.repositories_present)}/${num(r.repositories_declared)}`],[t('Routes détectées','Detected routes'),num(r.routes_detected)],[t('Relations','Relations'),num(r.relations)],[t('Résultats cohérents','Consistent level results'),num(r.levels_consistent)]]);provenance(group,r);}
+    const labels={passed:t('Tests réussis','Passed tests'),failures:t('Échecs','Failures'),errors:t('Erreurs','Errors'),skipped:t('Ignorés','Skipped'),subtests_passed:t('Sous-tests réussis','Passed subtests'),subtests_failed:t('Sous-tests échoués','Failed subtests'),tests:t('Tests principaux','Main tests'),exit_code:t('Code de sortie','Exit code'),profiles:t('Profils','Profiles'),families:t('Familles','Families'),official_documented_routes:t('Routes documentées','Documented routes'),not_certified:t('Profils non certifiés','Uncertified profiles'),pytest_exit_code:'pytest · '+t('code de sortie','exit code'),contracts_exit_code:t('Contrats · code de sortie','Contracts · exit code'),links_exit_code:t('Liens · code de sortie','Links · exit code')};
+    const selections={local:t('Suite locale','Local suite'),identites:t('Identités','Identities'),federation:t('Fédération','Federation'),lecteurs:t('Lecteurs','Readers'),langues:t('Langues','Languages'),interfaces:'Interfaces'};
+    for(const r of current.runs){const group=facts((selections[r.selection]||r.selection)+' · '+r.verdict,Object.entries(labels).filter(([k])=>Number.isSafeInteger(r.metrics?.[k])&&r.metrics[k]>=0).map(([k,v])=>[v,num(r.metrics[k])]));provenance(group,r);group.append(el('p','spec-meta',r.levels.map(l=>`${l.id} ${l.verdict}`).join(' · ')));if(!Object.keys(r.metrics||{}).length)group.append(el('p','spec-meta',t('Compteurs détaillés non publiés.','Detailed counters not published.')));}
+    if(!current.cross&&!current.runs.length)detail.append(el('p','validation-explain',t('Aucun résultat de qualification public pour cette entrée. Ce n’est pas un échec ni une certification.','No published qualification result for this entry. This is neither a failure nor certification.')));
+    if(current.cross||current.runs.length)detail.append(link('validations.html',t('Toutes les campagnes et leurs limites ↗','All campaigns and their limitations ↗'),'secondary-link'),el('span','',' · '),link('data/qualifications.json','JSON','secondary-link'));
+  }
   function renderValidationBoard(){
     const holder=$('validation-metrics'), listing=$('validation-list'), detail=$('validation-detail');
     holder.replaceChildren();listing.replaceChildren();detail.replaceChildren();
+    if(isPublicPages){renderPublicValidationBoard(holder,listing,detail);return;}
     if(!validationBoard){
       $('validation-source').textContent='Données privées indisponibles sur cette page';
       holder.append(validationMetric('49','Dépôts de l’inventaire'),validationMetric('—','Résultats locaux non publiés'),validationMetric('—','Tests vérifiés non publiés'),validationMetric('—','Contrôles de sécurité non publiés'));
@@ -620,7 +689,7 @@
   async function refresh(){
     $('load-status').textContent='Chargement…';
     try{
-      const [newAtlas, audit, local, source, campaignSummary, reviewSummary, board, candidates, graph, publishedPointer]=await Promise.all([
+      const [newAtlas, audit, local, source, campaignSummary, reviewSummary, board, candidates, graph, publishedPointer, publicResults]=await Promise.all([
         getJSON('data/ecosystem.json?at='+Date.now()),
         getJSON('data/dashboard.json?at='+Date.now(),true),
         getPrivateJSON('data/local-qualification.json?at='+Date.now()),
@@ -631,8 +700,10 @@
         getJSON('data/documentation-candidates.json?at='+Date.now(),true),
         getJSON('data/graph-public.json?at='+Date.now(),true),
         getJSON('data/publication-current.json?at='+Date.now(),true),
+        isPublicPages?getJSON('data/qualifications.json?at='+Date.now(),true):Promise.resolve(null),
       ]);
       if(newAtlas.format!=='koa_ecosystem.atlas.v1'||!Array.isArray(newAtlas.repositories)||newAtlas.repositories.length!==49){throw new Error('Inventaire invalide');}
+      publicQualification=validPublicQualification(publicResults)?publicResults:null;
       validationBoard=board?.format==='koa.validation_board.private.v1'&&board.local_only?board:null;
       atlas=newAtlas;localAudit=audit;qualification=local?.format==='koa_qualification.public_status.v1'?local:null;
       publicGraph=graph?.format==='koa.graph.public.v1'?graph:null;
@@ -736,6 +807,7 @@
       renderDetail();$('load-status').textContent='Données disponibles';
     }catch(e){$('load-status').textContent='Données indisponibles';$('repo-list').replaceChildren(el('div','empty','Impossible de lire l’inventaire du tableau de bord. Lance l’aperçu depuis l’application Windows.'));}
   }
+  window.addEventListener('koa:languagechange',()=>{if(isPublicPages&&atlas)renderValidationBoard();});
   $('validation-search').addEventListener('input',e=>{validationSearch=e.target.value;renderValidationBoard();});
   $('validation-filter').addEventListener('change',e=>{validationFilter=e.target.value;renderValidationBoard();});
   $('search').addEventListener('input',e=>{searchText=e.target.value.trim().toLocaleLowerCase();directory();});
