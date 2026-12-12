@@ -1,0 +1,74 @@
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/Karacter · Snapshot-Contract-Reference.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/Karacter · Snapshot-Contract-Reference.md</h1><p class='meta'><small>Rejean-McCormick/Karacter · bf5dee0ff636 · SHA-256 e61834061ecf5aa1</small><br><a href='https://github.com/Rejean-McCormick/Karacter/wiki/Snapshot-Contract-Reference' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre># Contract shapes in the snapshot
+
+**Snapshot / référence : 2026-12-07.** Local data descriptors; creative candidate review is not canonical acceptance.
+
+Static extract of checked-in descriptors, not a validator. Nested constraints, references, composed schemas and native behavior must be checked in the original files.
+
+[Related reference](Technical-Reference) · [Home](Home)
+
+## `docs/schemas/character.schema.json`
+
+SHA-256: `6dcd747bceeee87097639d6238e25e2467db71b12fdeef36bbb96288b37bcb30`
+
+- `$id`: `&quot;https://karacter.local/schemas/character.schema.json&quot;`
+- `title`: `&quot;Karacter 6 character&quot;`
+- `$schema`: `&quot;https://json-schema.org/draft/2020-12/schema&quot;`
+- `type`: `&quot;object&quot;`
+- `additionalProperties`: `false`
+
+| Field | Required at top level | Declared shape / constraints |
+|---|---|---|
+| `id` | yes | type=&quot;string&quot;; minLength=1; maxLength=128 |
+| `identity` | yes | $ref=&quot;identity.schema.json&quot; |
+| `polarities` | yes | type=&quot;array&quot;; maxItems=40; items: $ref=&quot;polarity.schema.json&quot; |
+| `emotionalPalette` | yes | type=&quot;array&quot;; maxItems=60; items: type=&quot;string&quot; |
+| `innerWorld` | yes | $ref=&quot;inner-world.schema.json&quot; |
+| `narrative` | yes | $ref=&quot;narrative.schema.json&quot; |
+| `visualSignature` | yes | $ref=&quot;visual-signature.schema.json&quot; |
+| `milestones` | yes | type=&quot;array&quot;; maxItems=500; items: $ref=&quot;milestone.schema.json&quot; |
+| `createdAt` | yes | type=&quot;string&quot;; format=&quot;date-time&quot; |
+| `updatedAt` | yes | type=&quot;string&quot;; format=&quot;date-time&quot; |
+| `extensions` | no | type=&quot;object&quot;; additionalProperties=true |
+
+## `docs/schemas/image-asset.schema.json`
+
+SHA-256: `b13d6b9aec2c0fdda60417836b82339a9a8fd3361454fefb490cc13df12320e6`
+
+- `$id`: `&quot;https://karacter.local/schemas/image-asset.schema.json&quot;`
+- `title`: `&quot;Image asset metadata&quot;`
+- `$schema`: `&quot;https://json-schema.org/draft/2020-12/schema&quot;`
+- `type`: `&quot;object&quot;`
+- `additionalProperties`: `false`
+
+| Field | Required at top level | Declared shape / constraints |
+|---|---|---|
+| `id` | yes | type=&quot;string&quot;; minLength=1; maxLength=128 |
+| `characterId` | yes | type=&quot;string&quot;; minLength=1; maxLength=128 |
+| `themeId` | yes | type=&quot;string&quot;; minLength=1; maxLength=128 |
+| `mode` | yes | type=&quot;string&quot;; enum=[&quot;portrait&quot;,&quot;expressions&quot;,&quot;action&quot;] |
+| `mimeType` | yes | type=&quot;string&quot;; enum=[&quot;image/png&quot;,&quot;image/jpeg&quot;,&quot;image/webp&quot;,&quot;image/avif&quot;] |
+| `width` | yes | type=&quot;integer&quot;; minimum=1 |
+| `height` | yes | type=&quot;integer&quot;; minimum=1 |
+| `byteLength` | yes | type=&quot;integer&quot;; minimum=1 |
+| `sha256` | yes | type=&quot;string&quot;; pattern=&quot;^[a-f0-9]{64}$&quot; |
+| `createdAt` | yes | type=&quot;string&quot;; format=&quot;date-time&quot; |
+
+## `docs/schemas/backup.schema.json`
+
+SHA-256: `0c8c80b82a5a97defab8352c7573b63f62b327dea540fa186ffdc80d7fdf03fb`
+
+- `$id`: `&quot;https://karacter.local/schemas/backup.schema.json&quot;`
+- `title`: `&quot;Portable Karacter 6 backup&quot;`
+- `$schema`: `&quot;https://json-schema.org/draft/2020-12/schema&quot;`
+- `type`: `&quot;object&quot;`
+- `additionalProperties`: `false`
+
+| Field | Required at top level | Declared shape / constraints |
+|---|---|---|
+| `format` | yes | const=&quot;KaracterBackup&quot; |
+| `schemaVersion` | yes | const=6 |
+| `exportedAt` | yes | type=&quot;string&quot;; format=&quot;date-time&quot; |
+| `workspace` | yes | $ref=&quot;workspace.schema.json&quot; |
+| `assets` | yes | type=&quot;array&quot;; items: type=&quot;object&quot; |
+| `manifest` | yes | type=&quot;object&quot;; additionalProperties=false |
+</pre></body></html>

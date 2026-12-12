@@ -1,0 +1,28 @@
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/Karacter · Registre-adaptations-multilingues.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/Karacter · Registre-adaptations-multilingues.md</h1><p class='meta'><small>Rejean-McCormick/Karacter · bf5dee0ff636 · SHA-256 27b0207f24d2b209</small><br><a href='https://github.com/Rejean-McCormick/Karacter/wiki/Registre-adaptations-multilingues' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre># Karacter — code et intégrations à mettre à jour
+
+&gt; **Registre source repris sans clôture de tâches** — `docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md`. Ce registre reste distinct de l’[architecture cible](Architecture-multilingue-cible).
+
+**Registre de développement séparé de l’architecture cible.** Source : export documentaire kOA du 30 novembre 2026 UTC (partiel). Aucun audit exhaustif des exécutables : les constats ci-dessous sont documentaires; les adaptations restent à confirmer par inspection du code et tests. Les chemins cités sont des documents d’entrée, pas des fichiers de code supposés défaillants.
+
+| ID | Priorité | État | Travail |
+|---|---|---|---|
+| ML-KARACTER-01 | P1 | À vérifier / adapter | Vérifier modèles de personnage et export des variantes; pas de traduction automatique des noms propres. |
+| ML-KARACTER-02 | P1 | À vérifier | Cartographier les points de consommation linguistique et les champs de langue/ID/révision; réutiliser le contrat propriétaire et l’adaptateur diK là où il y a des concepts, sans dépendance diK artificielle. |
+| ML-KARACTER-03 | P1 | À qualifier | Tester mêmes relations et identités entre langues, formes de nom attestées. |
+
+## Conditions de réalisation
+
+1. Inspecter les implémentations réelles, tests et schémas propriétaires; préciser chemins et fonctions, identifier ce qui est déjà conforme. Pour un dépôt de contenu ou de spécification, adapter les métadonnées et outils propriétaires en amont plutôt que créer du code local inutile.
+2. Si un contrat doit évoluer, préparer la révision propriétaire et ses fixtures; ne pas changer un pin, un lock, une autorisation, une publication ou une identité implicitement.
+3. Implémenter uniquement l’écart confirmé; tester les profils supportés et au moins une langue hors profil quand le produit est extensible, sans déclarer 80 langues grammaticalement validées.
+4. Enregistrer preuves, versions, résultats et périmètre. Fermer une tâche uniquement après vérification; aucun statut de release automatique.
+
+## Sources documentaires à vérifier
+
+- `AGENTS.md`
+- `README.md`
+- `docs/ai/AI_CONTEXT.md`
+- `docs/ai/INDEX.md`
+- `docs/technical/01_ARCHITECTURE.md`
+- `docs/ux/01_INFORMATION_ARCHITECTURE.md`
+</pre></body></html>
