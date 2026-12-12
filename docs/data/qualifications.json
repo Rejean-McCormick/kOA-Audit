@@ -1,0 +1,327 @@
+{
+  "format": "koa.public_qualification.v1",
+  "scope": "local_observations_not_external_certification",
+  "independent_signature_verified": false,
+  "local_revision_binding": "NOT_VERIFIED",
+  "ecosystem_e2e_certification": "NOT_ESTABLISHED",
+  "specialized": [
+    {
+      "owner": "Daat",
+      "selection": "local",
+      "run_id": "20261212T154224Z-ae5b20f7",
+      "ended_at": "2026-12-12T15:44:05+00:00",
+      "version": "1.4.0",
+      "verdict": "WARN",
+      "levels": [
+        {
+          "id": "N00",
+          "verdict": "PASS",
+          "sha256": "a50ee3cfccc3db7879e108f3f8c4f69d92ae10b1e0b90ddb1f5cd43f48a5715a"
+        },
+        {
+          "id": "N01",
+          "verdict": "PASS",
+          "sha256": "ed6f89c02824ff4a0115ab8ea9a3cb53c04e47932a0cdb4afe0970d77567fef1"
+        },
+        {
+          "id": "D14",
+          "verdict": "WARN",
+          "sha256": "af4a501c7c193273f2ab390a09763751a630416915cf38d272999d02e954fbff"
+        },
+        {
+          "id": "B20",
+          "verdict": "WARN",
+          "sha256": "ea0df467da7501b31553ff6f1798d3be245003de1c98e5d83dc37b9a3bc81d3e"
+        },
+        {
+          "id": "B21",
+          "verdict": "PASS",
+          "sha256": "c5534031565e85d96f23157d56dfdbac5d8354c7ae5605bcb963e91c01dfa6a5"
+        },
+        {
+          "id": "B22",
+          "verdict": "PASS",
+          "sha256": "f2a0ed7f50ed044023b510c7e40ef9d2b9f62f80b2c931ddff6137e20563c5d5"
+        },
+        {
+          "id": "B23",
+          "verdict": "PASS",
+          "sha256": "19648c8caca1462c5ee091d83eb0e7ef8eab64c5de0e5d7843158687e81520ea"
+        },
+        {
+          "id": "B24",
+          "verdict": "PASS",
+          "sha256": "41df23d2b893a8fd87bac5ecfca6ceb4867d565da69cebf898890fcb18999f5a"
+        },
+        {
+          "id": "B25",
+          "verdict": "PASS",
+          "sha256": "f52fbc5e79c595b16d110d43a92fee1c0f2a8f59ba0b8b978b7c048d962a5912"
+        }
+      ],
+      "metrics": {
+        "profiles": 89,
+        "families": 36,
+        "official_documented_routes": 17,
+        "not_certified": 89,
+        "pytest_exit_code": 0,
+        "contracts_exit_code": 0,
+        "links_exit_code": 0
+      },
+      "summary_sha256": "0a03fda7253aba18a5506e3b7c9b59ccdd36e29deeca186649d1c316c399ef06"
+    },
+    {
+      "owner": "diK",
+      "selection": "local",
+      "run_id": "20261212T173515Z-8bac0552",
+      "ended_at": "2026-12-12T17:36:57+00:00",
+      "version": "0.1.1",
+      "verdict": "WARN",
+      "levels": [
+        {
+          "id": "N00",
+          "verdict": "PASS",
+          "sha256": "ce9163f427e5b29dea777d9e9d691e99896ec69069fc9314602e71da46c2d8e7"
+        },
+        {
+          "id": "N01",
+          "verdict": "PASS",
+          "sha256": "7b7d1ec09d26004ee6f162971c46afc5138c7ea11f9ea3a99ef00e4de29f83b0"
+        },
+        {
+          "id": "N02",
+          "verdict": "PASS",
+          "sha256": "0f8ff9acb4e712d66aee013c608acf7a1420eb0956f4dd7ca561cc02ab63b881"
+        },
+        {
+          "id": "N03",
+          "verdict": "PASS",
+          "sha256": "284219ea8f435cc5f5b4d8a3f0372b74dd43a1b8775c691002fe2f75f28530c0"
+        },
+        {
+          "id": "D10",
+          "verdict": "PASS",
+          "sha256": "dcc43c34889cbd7950bdf7cb9f7977e204fbce315f39236f056ac5fa84e1562c"
+        },
+        {
+          "id": "D14",
+          "verdict": "WARN",
+          "sha256": "8b1a06a145c955db61ab3eafce5b73b1b5b9ca95dfa7068352a6a41b13d4b317"
+        }
+      ],
+      "metrics": {
+        "passed": 527,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 2,
+        "subtests_passed": 45,
+        "subtests_failed": 0,
+        "tests": 529,
+        "exit_code": 0
+      },
+      "summary_sha256": "49d37c07dca5176c98d2a5b58a6b3ba2e70984c16222ef7d1a68438a73108a67"
+    },
+    {
+      "owner": "diK",
+      "selection": "identites",
+      "run_id": "20261212T173933Z-5734227a",
+      "ended_at": "2026-12-12T17:40:05+00:00",
+      "version": "0.1.1",
+      "verdict": "WARN",
+      "levels": [
+        {
+          "id": "N00",
+          "verdict": "PASS",
+          "sha256": "d1cc68aaa736dd94a29f150f848349649cd1397a318eca7b9c162de367185c3e"
+        },
+        {
+          "id": "N01",
+          "verdict": "PASS",
+          "sha256": "87bd922ce9b96a929e9ec1cb59a2d12848d21f281a72ab29bc8adddee3d25354"
+        },
+        {
+          "id": "N02",
+          "verdict": "PASS",
+          "sha256": "ebc77d154216688081ef00c33a507734a1f1b6cf318dc2ed276daae52cd89273"
+        },
+        {
+          "id": "N03",
+          "verdict": "PASS",
+          "sha256": "d251b82de7a21f476d162e1a03b5ae77817396b72d8c460d5b1a8cf81bb124b9"
+        },
+        {
+          "id": "D10",
+          "verdict": "PASS",
+          "sha256": "d255034363dae31ac0753f803cc153d057ab2e757040cbf78ad4d42b0bbc3d5a"
+        },
+        {
+          "id": "D15",
+          "verdict": "WARN",
+          "sha256": "a78e9a7b1517a81d4cf381cd511147b4ea5bb7902087f2868a676a2ac4ec9ddc"
+        }
+      ],
+      "metrics": {},
+      "summary_sha256": "804d4729a9798456ba3138b5144ecacb20af2e37b157883d974993b65bfb2f69"
+    },
+    {
+      "owner": "diK",
+      "selection": "federation",
+      "run_id": "20261212T174005Z-9b69501e",
+      "ended_at": "2026-12-12T17:40:31+00:00",
+      "version": "0.1.1",
+      "verdict": "WARN",
+      "levels": [
+        {
+          "id": "N00",
+          "verdict": "PASS",
+          "sha256": "587fa1655cd0f8341d6d71069eaaf7fd138f431d91bc361f2f290931949ea9f0"
+        },
+        {
+          "id": "N01",
+          "verdict": "PASS",
+          "sha256": "8309006c9ba0042f36c07837037eb7d7bc9c991eaabcaf1e3bb64e247e843139"
+        },
+        {
+          "id": "N02",
+          "verdict": "PASS",
+          "sha256": "4cb2cb58079c83eebed72884c2dc5a17dfc5d6898df34be60f336cb2785665f7"
+        },
+        {
+          "id": "D10",
+          "verdict": "PASS",
+          "sha256": "85965fc1f66ed86dc5ad566af5a70c6a159ceff71bc7d6acc532c5147f473238"
+        },
+        {
+          "id": "D16",
+          "verdict": "WARN",
+          "sha256": "93ab9a01f291dee947ed9c0576cc2a051100b367dc40c6d6970fd1a08089df0d"
+        }
+      ],
+      "metrics": {},
+      "summary_sha256": "2fe0107d9ea058d708abc5e7280c3b60d820399d1245fabd1959980cb6eb68bf"
+    },
+    {
+      "owner": "diK",
+      "selection": "lecteurs",
+      "run_id": "20261212T174031Z-4e5cab6d",
+      "ended_at": "2026-12-12T17:40:55+00:00",
+      "version": "0.1.1",
+      "verdict": "WARN",
+      "levels": [
+        {
+          "id": "N00",
+          "verdict": "PASS",
+          "sha256": "e8ebcfecf5f8badc0c79c60474edba7a4bcfb650a3df23477f325f30d24010fb"
+        },
+        {
+          "id": "N01",
+          "verdict": "PASS",
+          "sha256": "7b16ddd4ebc53cb88d52766f520448a002db066c2c8ddd0b9e61a57ab50d9ae4"
+        },
+        {
+          "id": "N02",
+          "verdict": "PASS",
+          "sha256": "a87d635fc26b708aa6c5cf4224c24c06391851aedeb51141df04e58a35d80879"
+        },
+        {
+          "id": "D10",
+          "verdict": "PASS",
+          "sha256": "83565b6cc3e17c94c7353060c79ff27b71fcf02a46b960990f8946d5742d690c"
+        },
+        {
+          "id": "D17",
+          "verdict": "WARN",
+          "sha256": "76ad92253b219e537058a79a79a48326bfd5fafb93de547ca07d38078e94b25f"
+        }
+      ],
+      "metrics": {},
+      "summary_sha256": "acf081999f32d2e06707ff808718912fc77ab435ea649c7c7632b2fa92c5fd00"
+    },
+    {
+      "owner": "diK",
+      "selection": "langues",
+      "run_id": "20261212T174055Z-1fbf319d",
+      "ended_at": "2026-12-12T17:41:16+00:00",
+      "version": "0.1.1",
+      "verdict": "WARN",
+      "levels": [
+        {
+          "id": "N00",
+          "verdict": "PASS",
+          "sha256": "72e8150a577282653498b96fdc4d468d707663a1d061762dfa0d11c1e10ae9eb"
+        },
+        {
+          "id": "N01",
+          "verdict": "PASS",
+          "sha256": "fc5fa2f27ee379b12a9b7b2ded31be8227c27119b4d292848b64547a45ac7695"
+        },
+        {
+          "id": "N02",
+          "verdict": "PASS",
+          "sha256": "3b092ed5d753759f140249b1a66020e6f762e89e44148fdfdf998eb077f16522"
+        },
+        {
+          "id": "D10",
+          "verdict": "PASS",
+          "sha256": "6ff1b95ea2ec03cffc5df437001d6b51e650a01816cb7ad1a87a70b0a1b756c8"
+        },
+        {
+          "id": "D18",
+          "verdict": "WARN",
+          "sha256": "a2f8e653f36b664116646860616c1731f1c6b16e51b9dd93caae2c11a7e82dd6"
+        }
+      ],
+      "metrics": {},
+      "summary_sha256": "dc33ae0fb7f6eeafe35b85e39f347b53d840a8dbcc684f31ef17de485587ab7a"
+    },
+    {
+      "owner": "diK",
+      "selection": "interfaces",
+      "run_id": "20261212T174117Z-43a97097",
+      "ended_at": "2026-12-12T17:41:28+00:00",
+      "version": "0.1.1",
+      "verdict": "WARN",
+      "levels": [
+        {
+          "id": "N00",
+          "verdict": "PASS",
+          "sha256": "ac2433afa9f714ee9cf4a529ff8a0d5db393a4153f270c636825c6daaf9f1b3d"
+        },
+        {
+          "id": "N01",
+          "verdict": "PASS",
+          "sha256": "47cc6118423055fe1586506ad3086ba6c8dc9d23956ec1176626e93b754dabff"
+        },
+        {
+          "id": "N02",
+          "verdict": "PASS",
+          "sha256": "8e06c5601e03f0abb2a8214d7b51c9e2d0150e17bc1523e291a793ac9ce36295"
+        },
+        {
+          "id": "D10",
+          "verdict": "PASS",
+          "sha256": "8569f337d536b08d259eb74102e8b57d4811ee149bac1f73dae2d9d50018a06e"
+        },
+        {
+          "id": "D19",
+          "verdict": "WARN",
+          "sha256": "d63779c810f803bb343c3d3628f6ada263e4194e135da6a744303412c786c3b8"
+        }
+      ],
+      "metrics": {},
+      "summary_sha256": "9e98fd4686ffc2ceb9ee8a36086ff2b381379558b8469ff204fb30eab8b9672f"
+    }
+  ],
+  "cross_repository": {
+    "run_id": "20261212T155926Z-1f058996",
+    "ended_at": "2026-12-12T16:00:16+00:00",
+    "verdict": "PARTIAL",
+    "version": "6.0.3",
+    "repositories_present": 55,
+    "repositories_declared": 55,
+    "routes_detected": 520,
+    "relations": 69,
+    "levels_consistent": 15,
+    "summary_sha256": "ef7dc8cacb27fec3acc34e1c9bfb2f49ad690835c1a0660a65ce69a80b84a319"
+  }
+}
