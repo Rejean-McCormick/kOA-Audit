@@ -196,6 +196,7 @@
     ['qualified_local','implemented_owner','documented','candidate','optional'].forEach(status=>
       legend.appendChild(elem('span','focus-status focus-'+status,uniqueStatus(status))));
     renderDetails(path);
+    window.KSMAlignment?.graph(path,chosen,data);
   }
   // Frozen source paths win. Local add-ons are clearly identified as previews.
   // No commit, backend mutation, or hidden writes are performed by this reader.
@@ -287,7 +288,11 @@
     $('focus-interactive').hidden=false;
     const requested=new URLSearchParams(location.search).get('parcours');
     pathId=data.paths.some(p=>p.id===requested)?requested:data.paths[0].id;
-    renderPath(data.paths.find(p=>p.id===pathId));
+    const selectedPath=data.paths.find(p=>p.id===pathId);
+    const params=new URLSearchParams(location.search), kind=params.get('ksm-kind'), ref=params.get('ksm-ref');
+    const value=kind==='node'?selectedPath.spine.find(n=>n.id===ref):kind==='link'?selectedPath.spine_links.find(e=>e.from+'>'+e.to===ref):kind==='branch'?selectedPath.branches.find(b=>b.id===ref):null;
+    if(value) {chosen={kind,value}; if(kind==='branch')branchesVisible=true;}
+    renderPath(selectedPath);
   }
   $('focus-disclosure')?.addEventListener('click',()=>{
     branchesVisible=!branchesVisible;

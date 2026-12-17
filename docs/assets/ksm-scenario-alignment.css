@@ -1,0 +1,16 @@
+.ksma-catalog{margin:1.25rem 0 0;padding:1.1rem;border:1px solid #83a8a46b;border-radius:14px;background:#5f918c0a;scroll-margin-top:1rem}
+.ksma-heading{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin-bottom:.6rem}
+.ksma-heading h3{margin:0;flex:1;min-width:210px}
+.ksma-selected{flex-basis:100%;margin:0;font-weight:600}
+.ksma-note{font-size:.85rem;line-height:1.45;margin:.35rem 0 .65rem;opacity:.85}
+.ksma-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.75rem}
+.ksma-card{border:1px solid #80a19d66;border-radius:10px;padding:.85rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.ksma-card h4,.ksma-card p{margin:0;line-height:1.35}
+.ksma-card p{font-size:.84rem}.ksma-chips,.ksma-links{display:flex;flex-wrap:wrap;gap:.4rem}
+.ksma-chip{border:1px solid #7d9f9a66;padding:.2rem .45rem;border-radius:5px;font-size:.72rem}
+.ksma-count{font-size:.8rem;font-weight:600;margin:.5rem 0}
+.ksma-warning{color:#a05e19;font-size:.8rem}
+.ksma-link,.ksma-inspector{text-decoration:underline;text-underline-offset:3px;font-weight:650;font-size:.82rem;overflow-wrap:anywhere}
+.ksma-inspector{display:block;margin-top:1rem}
+.ksma-clear{padding:.4rem .7rem;border-radius:6px;border:1px solid #80a19d88;background:transparent;color:inherit;cursor:pointer}
+.ksma-app .ksma-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr))}

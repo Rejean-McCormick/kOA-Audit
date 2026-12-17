@@ -1,0 +1,1819 @@
+{
+  "format": "koa.ksm.scenario-alignment.v1",
+  "universe": "koali-scenario-mosaic",
+  "owner": "Rejean-McCormick/Koali-Scenario-Mosaic",
+  "architecture": {
+    "owner_repository": "Rejean-McCormick/kOA-Digital-Ecosystem",
+    "owner_commit": "22e152421883d7985d912714449859833313c0fe",
+    "source_sha256": "617861a2403c8730f7ed13c35e1e4b7fdfbcd205b98402242f31a7d03467c9dd"
+  },
+  "links": {
+    "audit": "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/",
+    "mosaic": "https://koaliscenariomosaic.netlify.app/"
+  },
+  "worlds": [
+    {
+      "world_key": "ksm-roadworks",
+      "order": 1,
+      "title": {
+        "fr": "Le chantier routier adaptatif",
+        "en": "The adaptive roadworks site"
+      },
+      "intent": {
+        "fr": "Répartir le travail et tenir compte des contraintes de terrain.",
+        "en": "Coordinate work around field constraints."
+      },
+      "primary_path": "decision",
+      "stages": 6,
+      "tasks": 18,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-ekole",
+      "order": 2,
+      "title": {
+        "fr": "École primaire — une enfance sans exclusion",
+        "en": "Primary school — everyone can participate"
+      },
+      "intent": {
+        "fr": "Adapter le parcours primaire et rendre la participation accessible.",
+        "en": "Adapt primary learning and make participation accessible."
+      },
+      "primary_path": "knowledge",
+      "stages": 5,
+      "tasks": 10,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        },
+        {
+          "repo": "Rejean-McCormick/Ekole",
+          "slug": "Ekole",
+          "scope": "scenario_context"
+        },
+        {
+          "repo": "Rejean-McCormick/Akor",
+          "slug": "Akor",
+          "scope": "scenario_context"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-ekole-secondary",
+      "order": 3,
+      "title": {
+        "fr": "École secondaire — des talents complémentaires",
+        "en": "Secondary school — complementary talents"
+      },
+      "intent": {
+        "fr": "Coordonner des talents complémentaires et des stages.",
+        "en": "Coordinate complementary talents and placements."
+      },
+      "primary_path": "decision",
+      "stages": 6,
+      "tasks": 15,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        },
+        {
+          "repo": "Rejean-McCormick/Ekole",
+          "slug": "Ekole",
+          "scope": "scenario_context"
+        },
+        {
+          "repo": "Rejean-McCormick/Akor",
+          "slug": "Akor",
+          "scope": "scenario_context"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-university",
+      "order": 4,
+      "title": {
+        "fr": "Université agile — apprendre, rechercher, contribuer",
+        "en": "Agile university — learn, research, contribute"
+      },
+      "intent": {
+        "fr": "Reconnaître les contributions et organiser les apprentissages.",
+        "en": "Recognize contributions and coordinate learning."
+      },
+      "primary_path": "decision",
+      "stages": 5,
+      "tasks": 12,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        },
+        {
+          "repo": "Rejean-McCormick/Ekole",
+          "slug": "Ekole",
+          "scope": "scenario_context"
+        },
+        {
+          "repo": "Rejean-McCormick/Akor",
+          "slug": "Akor",
+          "scope": "scenario_context"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-police-ops",
+      "order": 5,
+      "title": {
+        "fr": "PoliceOps — un policier mieux informé",
+        "en": "PoliceOps — an informed officer"
+      },
+      "intent": {
+        "fr": "Consulter les procédures et transmettre une information compréhensible.",
+        "en": "Consult procedures and convey comprehensible information."
+      },
+      "primary_path": "knowledge",
+      "stages": 5,
+      "tasks": 10,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        },
+        {
+          "repo": "Rejean-McCormick/SemantiK-Architect",
+          "slug": "SemantiK-Architect",
+          "scope": "scenario_context"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        },
+        {
+          "path": "publication",
+          "kind": "branch",
+          "ref": "sa",
+          "scope": "scenario_context"
+        },
+        {
+          "path": "publication",
+          "kind": "node",
+          "ref": "article",
+          "scope": "scenario_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-hospital-ops",
+      "order": 6,
+      "title": {
+        "fr": "HospitalOps — un hôpital qui parle ma langue",
+        "en": "HospitalOps — a hospital that speaks my language"
+      },
+      "intent": {
+        "fr": "Guider le patient, dans sa langue, et organiser ses déplacements.",
+        "en": "Guide patients in their language and coordinate travel."
+      },
+      "primary_path": "decision",
+      "stages": 6,
+      "tasks": 13,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        },
+        {
+          "repo": "Rejean-McCormick/MediKristal",
+          "slug": "MediKristal",
+          "scope": "scenario_context"
+        },
+        {
+          "repo": "Rejean-McCormick/SemantiK-Architect",
+          "slug": "SemantiK-Architect",
+          "scope": "scenario_context"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        },
+        {
+          "path": "publication",
+          "kind": "branch",
+          "ref": "sa",
+          "scope": "scenario_context"
+        },
+        {
+          "path": "publication",
+          "kind": "node",
+          "ref": "article",
+          "scope": "scenario_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-health-continuity",
+      "order": 7,
+      "title": {
+        "fr": "MediKristal — une médecine augmentée par la connaissance",
+        "en": "MediKristal — knowledge-supported medicine"
+      },
+      "intent": {
+        "fr": "Mobiliser les connaissances médicales sans remplacer le jugement clinique.",
+        "en": "Use medical knowledge without replacing clinical judgment."
+      },
+      "primary_path": "knowledge",
+      "stages": 5,
+      "tasks": 10,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        },
+        {
+          "repo": "Rejean-McCormick/MediKristal",
+          "slug": "MediKristal",
+          "scope": "scenario_context"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-credentials",
+      "order": 8,
+      "title": {
+        "fr": "EkoH — mes compétences deviennent utiles",
+        "en": "EkoH — put my skills to use"
+      },
+      "intent": {
+        "fr": "Mobiliser les compétences pertinentes avec consentement.",
+        "en": "Mobilize relevant skills with consent."
+      },
+      "primary_path": "decision",
+      "stages": 5,
+      "tasks": 10,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-vehicle-diagnostics",
+      "order": 9,
+      "title": {
+        "fr": "VehiculeDiag — comprendre avant de remplacer",
+        "en": "VehiculeDiag — understand before replacing"
+      },
+      "intent": {
+        "fr": "Structurer les connaissances pour orienter le diagnostic mécanique.",
+        "en": "Structure knowledge to guide vehicle diagnostics."
+      },
+      "primary_path": "knowledge",
+      "stages": 5,
+      "tasks": 10,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-recipes",
+      "order": 10,
+      "title": {
+        "fr": "Kristal Recipes — un atlas culinaire vivant",
+        "en": "Kristal Recipes — a living culinary atlas"
+      },
+      "intent": {
+        "fr": "Adapter les recettes et partager les connaissances culinaires.",
+        "en": "Adapt recipes and share culinary knowledge."
+      },
+      "primary_path": "knowledge",
+      "stages": 5,
+      "tasks": 10,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        },
+        {
+          "repo": "Rejean-McCormick/SemantiK-Architect",
+          "slug": "SemantiK-Architect",
+          "scope": "scenario_context"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        },
+        {
+          "path": "publication",
+          "kind": "branch",
+          "ref": "sa",
+          "scope": "scenario_context"
+        },
+        {
+          "path": "publication",
+          "kind": "node",
+          "ref": "article",
+          "scope": "scenario_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-math-atlas",
+      "order": 11,
+      "title": {
+        "fr": "Kristal Math — du jeune autodidacte à l’Université Laval",
+        "en": "Kristal Math — from a young independent thinker to Université Laval"
+      },
+      "intent": {
+        "fr": "Conserver l’attribution et les validations successives d’un raisonnement.",
+        "en": "Preserve attribution and successive reasoning reviews."
+      },
+      "primary_path": "knowledge",
+      "stages": 6,
+      "tasks": 13,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        },
+        {
+          "repo": "Rejean-McCormick/Kompiler",
+          "slug": "Kompiler",
+          "scope": "scenario_context"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        },
+        {
+          "path": "knowledge",
+          "kind": "branch",
+          "ref": "kompiler",
+          "scope": "scenario_context"
+        },
+        {
+          "path": "publication",
+          "kind": "node",
+          "ref": "article",
+          "scope": "scenario_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-news-evidence",
+      "order": 12,
+      "title": {
+        "fr": "Journalisme — une information qui conserve ses racines",
+        "en": "Journalism — information with traceable roots"
+      },
+      "intent": {
+        "fr": "Rattacher une publication à ses sources et à leur provenance.",
+        "en": "Connect a publication to its sources and provenance."
+      },
+      "primary_path": "publication",
+      "stages": 5,
+      "tasks": 10,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        },
+        {
+          "repo": "Rejean-McCormick/Mediatheque",
+          "slug": "Mediatheque",
+          "scope": "scenario_context"
+        },
+        {
+          "repo": "Rejean-McCormick/Konstellation",
+          "slug": "Konstellation",
+          "scope": "scenario_context"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "media",
+          "scope": "scenario_context"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "konst",
+          "scope": "scenario_context"
+        },
+        {
+          "path": "publication",
+          "kind": "node",
+          "ref": "kroot",
+          "scope": "scenario_context"
+        },
+        {
+          "path": "publication",
+          "kind": "node",
+          "ref": "kread",
+          "scope": "scenario_context"
+        },
+        {
+          "path": "publication",
+          "kind": "node",
+          "ref": "article",
+          "scope": "scenario_context"
+        }
+      ]
+    },
+    {
+      "world_key": "ksm-jeremie",
+      "order": 13,
+      "title": {
+        "fr": "Jérémie — dix minutes de liberté",
+        "en": "Jérémie — ten minutes of freedom"
+      },
+      "intent": {
+        "fr": "Concilier règles, médiation et expression artistique.",
+        "en": "Reconcile rules, mediation and artistic expression."
+      },
+      "primary_path": "decision",
+      "stages": 6,
+      "tasks": 12,
+      "apps": [
+        {
+          "repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+          "slug": "Koali-Scenario-Mosaic",
+          "scope": "presentation"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion",
+          "slug": "Konnaxion",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "slug": "Interaction-Kernel",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo",
+          "slug": "Orgo",
+          "scope": "native_chain"
+        },
+        {
+          "repo": "Rejean-McCormick/Konnaxion-Worlds",
+          "slug": "Konnaxion-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Orgo-Worlds",
+          "slug": "Orgo-Worlds",
+          "scope": "composition"
+        },
+        {
+          "repo": "Rejean-McCormick/Kristal-Framework",
+          "slug": "Kristal-Framework",
+          "scope": "projection"
+        },
+        {
+          "repo": "Rejean-McCormick/Mediatheque",
+          "slug": "Mediatheque",
+          "scope": "scenario_context"
+        }
+      ],
+      "relations": [
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-decision",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-out",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "orgo-work",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "ik-back",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "node",
+          "ref": "kn-impact",
+          "scope": "native_chain"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "kn-decision>ik-out",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-out>orgo-work",
+          "scope": "ksm_forward"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "orgo-work>ik-back",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "link",
+          "ref": "ik-back>kn-impact",
+          "scope": "ksm_return"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "kn-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "decision",
+          "kind": "branch",
+          "ref": "orgo-worlds",
+          "scope": "composition"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "kr",
+          "scope": "knowledge_context"
+        },
+        {
+          "path": "knowledge",
+          "kind": "node",
+          "ref": "media",
+          "scope": "scenario_context"
+        },
+        {
+          "path": "publication",
+          "kind": "node",
+          "ref": "article",
+          "scope": "scenario_context"
+        }
+      ]
+    }
+  ]
+}

@@ -668,6 +668,7 @@
       section.append(el('p','profile-copy',qualification?'États manuels lus dans le registre local. Pour modifier une évaluation, ouvre « Certification & profils » dans l’application Windows.':'Aucun verdict manuel n’est publié sur GitHub Pages. Ouvre l’aperçu depuis l’application Windows pour voir tes évaluations locales.'));
     }
     holder.append(section);
+    window.KSMAlignment?.app(holder,r.repo);
     document.querySelectorAll('.map-node,.constellation-item').forEach(x=>x.classList.toggle('selected',x.dataset.repo===activeRepo));
   }
   function selectRepo(repo,fromMap=false,keepTab=false){

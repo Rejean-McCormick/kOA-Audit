@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="kOA Graph — graphe des composants, qualification par preuve et Engineering Profiles.">
-<title>kOA Graph · Centre de pilotage</title><link rel="stylesheet" href="assets/atlas.css"><link rel="stylesheet" href="assets/focused-graph.css"><link rel="stylesheet" href="assets/graph-home.css?v=20261102-vertical"><style>
+<title>kOA Graph · Centre de pilotage</title><link rel="stylesheet" href="assets/atlas.css"><link rel="stylesheet" href="assets/focused-graph.css"><link rel="stylesheet" href="assets/ksm-scenario-alignment.css"><link rel="stylesheet" href="assets/graph-home.css?v=20261102-vertical"><style>
 .koa-public-docs-notice{margin:0 0 20px;padding:12px 16px;border:1px solid #3a7364;border-radius:12px;background:#14392f;color:#e1f5eb;line-height:1.6}
 .koa-public-docs-notice a{color:#a5f3d6;text-decoration:underline}
 
@@ -93,6 +93,7 @@
               </div>
               <aside id="focus-detail" class="focus-detail" aria-live="polite" aria-label="Détail du parcours / Path details"></aside>
             </div>
+            <section id="ksm-alignment-catalog" class="ksma-catalog" data-no-translate aria-live="polite"></section>
           </div>
         </div>
         <details class="focus-legacy"><summary>Autres vues du graphe : responsabilités, constellation, Kristal local / Other graph views</summary>
@@ -129,5 +130,5 @@ if (location.hostname.toLowerCase().endsWith('.github.io')) {
 }
 </script>
 <script>if(!location.hash){history.replaceState(null,'',location.pathname+location.search+'#cartographie');}</script>
-<script defer src="assets/koa-connections-bridge.js"></script><script defer src="assets/i18n.js"></script><script defer src="assets/atlas.js?v=20261212-central-observations-011"></script><script defer src="assets/focused-graph.js?v=20261102-vertical"></script><script>fetch('data/publication-current.json').then(r=>r.ok?r.json():null).then(x=>{if(x){document.getElementById('publication-stamp').textContent='UTC '+(x.deployed_at||x.published_at);}}).catch(()=>{});</script>
+<script defer src="assets/koa-connections-bridge.js"></script><script defer src="assets/i18n.js"></script><script defer src="assets/ksm-scenario-alignment.js"></script><script defer src="assets/atlas.js?v=20261212-central-observations-011"></script><script defer src="assets/focused-graph.js?v=20261102-vertical"></script><script>fetch('data/publication-current.json').then(r=>r.ok?r.json():null).then(x=>{if(x){document.getElementById('publication-stamp').textContent='UTC '+(x.deployed_at||x.published_at);}}).catch(()=>{});</script>
 </body></html>

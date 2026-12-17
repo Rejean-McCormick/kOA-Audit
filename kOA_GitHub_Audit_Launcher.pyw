@@ -55,7 +55,7 @@ class _NoConsolePreviewHandler(http.server.SimpleHTTPRequestHandler):
         No free-form evidence, file paths or notes are exported through JSON.
         """
         route = urlsplit(self.path).path
-        if (route not in ("/data/local-qualification.json", "/api/kristal/atlas", "/api/campaigns/summary", "/api/review/summary", "/api/validation/board")
+        if (route not in ("/data/local-qualification.json", "/api/kristal/atlas", "/api/campaigns/summary", "/api/review/summary", "/api/validation/board", "/api/ksm/scenario-alignment")
                 and not route.startswith(("/local/engineering/", "/local/campaigns", "/local/review", "/local/spec-tests/", "/local/snapshot-tests/"))):
             return super().do_GET()
         if (self.client_address[0] not in ("127.0.0.1", "::1")
@@ -64,6 +64,21 @@ class _NoConsolePreviewHandler(http.server.SimpleHTTPRequestHandler):
             self.send_error(403)
             return
         try:
+            if route == "/api/ksm/scenario-alignment":
+                if self.headers.get("Host") != f"127.0.0.1:{self.server.server_port}":
+                    self.send_error(403)
+                    return
+                from koa_audit import ksm_scenario_alignment
+                payload = json.dumps(ksm_scenario_alignment.observe(ROOT, getattr(self.server, "ksm_mosaic_root", None)), ensure_ascii=False).encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.send_header("Content-Length", str(len(payload)))
+                self.send_header("Cache-Control", "no-store")
+                self.send_header("X-Content-Type-Options", "nosniff")
+                self.send_header("Content-Security-Policy", "default-src 'none'")
+                self.end_headers()
+                self.wfile.write(payload)
+                return
             from koa_audit import profiles, qualification
             if route == "/data/local-qualification.json":
                 claims = qualification.load_state().get("claims", {})
