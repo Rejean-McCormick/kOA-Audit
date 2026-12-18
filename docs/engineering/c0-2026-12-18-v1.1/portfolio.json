@@ -1,0 +1,857 @@
+{
+  "format": "reposurveyor.portfolio.v1",
+  "project_count": 95,
+  "measurement_format": "reposurveyor.measurement.v1",
+  "classification": "heuristic source candidates, not original authorship",
+  "deduplication": "exact normalized text + language, across all supplied projects",
+  "gross_legacy_nonblank_source_lines": 2507786,
+  "candidate_code_nonblank_lines": 2340236,
+  "unique_candidate_nonblank_lines": 1944468,
+  "unique_candidate_file_count": 10206,
+  "within_project_duplicate_nonblank_lines": 248643,
+  "cross_project_duplicate_nonblank_lines": 147125,
+  "duplicate_candidate_nonblank_lines": 395768,
+  "shared_content_groups": 649,
+  "review_nonblank_text_lines": 178670,
+  "candidate_unmeasured_files": 0,
+  "categories": {
+    "application": {
+      "files": 10301,
+      "bytes": 106219325,
+      "measured_files": 10301,
+      "nonblank_text_lines": 2053412,
+      "unmeasured_text_files": 0
+    },
+    "test": {
+      "files": 2120,
+      "bytes": 14502737,
+      "measured_files": 2120,
+      "nonblank_text_lines": 286824,
+      "unmeasured_text_files": 0
+    },
+    "review": {
+      "files": 1052,
+      "bytes": 8950509,
+      "measured_files": 1052,
+      "nonblank_text_lines": 178670,
+      "unmeasured_text_files": 0
+    },
+    "third_party": {
+      "files": 28,
+      "bytes": 199853,
+      "measured_files": 28,
+      "nonblank_text_lines": 3640,
+      "unmeasured_text_files": 0
+    },
+    "generated": {
+      "files": 6269,
+      "bytes": 42677187,
+      "measured_files": 6269,
+      "nonblank_text_lines": 640068,
+      "unmeasured_text_files": 0
+    },
+    "archive": {
+      "files": 246,
+      "bytes": 11625329,
+      "measured_files": 241,
+      "nonblank_text_lines": 305930,
+      "unmeasured_text_files": 0
+    },
+    "documentation": {
+      "files": 19176,
+      "bytes": 103109960,
+      "measured_files": 19160,
+      "nonblank_text_lines": 1797927,
+      "unmeasured_text_files": 16
+    },
+    "content": {
+      "files": 17774,
+      "bytes": 977669099,
+      "measured_files": 17751,
+      "nonblank_text_lines": 19797789,
+      "unmeasured_text_files": 21
+    },
+    "configuration": {
+      "files": 2174,
+      "bytes": 9858542,
+      "measured_files": 1646,
+      "nonblank_text_lines": 365140,
+      "unmeasured_text_files": 5
+    },
+    "asset": {
+      "files": 2448,
+      "bytes": 622529938,
+      "measured_files": 0,
+      "nonblank_text_lines": 0,
+      "unmeasured_text_files": 0
+    },
+    "other": {
+      "files": 10883,
+      "bytes": 779897027,
+      "measured_files": 0,
+      "nonblank_text_lines": 0,
+      "unmeasured_text_files": 0
+    },
+    "excluded": {
+      "files": 202612,
+      "bytes": 31024429919,
+      "measured_files": 0,
+      "nonblank_text_lines": 0,
+      "unmeasured_text_files": 0
+    }
+  },
+  "languages": {
+    "Batch": {
+      "candidate_files": 379,
+      "candidate_nonblank_lines": 7313,
+      "unique_candidate_nonblank_lines": 6217
+    },
+    "CSS": {
+      "candidate_files": 204,
+      "candidate_nonblank_lines": 41334,
+      "unique_candidate_nonblank_lines": 37128
+    },
+    "Grammatical Framework": {
+      "candidate_files": 1451,
+      "candidate_nonblank_lines": 89519,
+      "unique_candidate_nonblank_lines": 84396
+    },
+    "HTML": {
+      "candidate_files": 421,
+      "candidate_nonblank_lines": 21834,
+      "unique_candidate_nonblank_lines": 20886
+    },
+    "Java": {
+      "candidate_files": 9,
+      "candidate_nonblank_lines": 1165,
+      "unique_candidate_nonblank_lines": 1165
+    },
+    "JavaScript": {
+      "candidate_files": 1304,
+      "candidate_nonblank_lines": 283194,
+      "unique_candidate_nonblank_lines": 253411
+    },
+    "Kotlin": {
+      "candidate_files": 21,
+      "candidate_nonblank_lines": 3879,
+      "unique_candidate_nonblank_lines": 3879
+    },
+    "Luau": {
+      "candidate_files": 260,
+      "candidate_nonblank_lines": 95803,
+      "unique_candidate_nonblank_lines": 95803
+    },
+    "PHP": {
+      "candidate_files": 867,
+      "candidate_nonblank_lines": 386252,
+      "unique_candidate_nonblank_lines": 315233
+    },
+    "PowerShell": {
+      "candidate_files": 218,
+      "candidate_nonblank_lines": 49099,
+      "unique_candidate_nonblank_lines": 47734
+    },
+    "Python": {
+      "candidate_files": 6032,
+      "candidate_nonblank_lines": 1187496,
+      "unique_candidate_nonblank_lines": 913844
+    },
+    "Rust": {
+      "candidate_files": 48,
+      "candidate_nonblank_lines": 12171,
+      "unique_candidate_nonblank_lines": 12171
+    },
+    "SCSS": {
+      "candidate_files": 12,
+      "candidate_nonblank_lines": 8568,
+      "unique_candidate_nonblank_lines": 8568
+    },
+    "SQL": {
+      "candidate_files": 29,
+      "candidate_nonblank_lines": 4079,
+      "unique_candidate_nonblank_lines": 3549
+    },
+    "Shell": {
+      "candidate_files": 45,
+      "candidate_nonblank_lines": 1144,
+      "unique_candidate_nonblank_lines": 1111
+    },
+    "Svelte": {
+      "candidate_files": 33,
+      "candidate_nonblank_lines": 4297,
+      "unique_candidate_nonblank_lines": 4297
+    },
+    "TypeScript": {
+      "candidate_files": 1088,
+      "candidate_nonblank_lines": 143089,
+      "unique_candidate_nonblank_lines": 135076
+    }
+  },
+  "projects": [
+    {
+      "identity": "LocalSnapshot/editorial-figure-engine",
+      "gross_legacy_nonblank_source_lines": 2299,
+      "candidate_code_nonblank_lines": 2527,
+      "unique_candidate_nonblank_lines": 2527,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "LocalSnapshot/EncyK-Publication-Orchestrator",
+      "gross_legacy_nonblank_source_lines": 2028,
+      "candidate_code_nonblank_lines": 2055,
+      "unique_candidate_nonblank_lines": 2055,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
+      "gross_legacy_nonblank_source_lines": 733,
+      "candidate_code_nonblank_lines": 1652,
+      "unique_candidate_nonblank_lines": 1652,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "LocalSnapshot/Kristal-GitHub-Bootstrap",
+      "gross_legacy_nonblank_source_lines": 4719,
+      "candidate_code_nonblank_lines": 5298,
+      "unique_candidate_nonblank_lines": 5298,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "LocalSnapshot/LevelUpDiag-Kristal-Navigation",
+      "gross_legacy_nonblank_source_lines": 2048,
+      "candidate_code_nonblank_lines": 2161,
+      "unique_candidate_nonblank_lines": 2161,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "LocalSnapshot/LevelUpDiag_EncyK",
+      "gross_legacy_nonblank_source_lines": 2935,
+      "candidate_code_nonblank_lines": 3692,
+      "unique_candidate_nonblank_lines": 3692,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "LocalSnapshot/LevelUpDiag_Skope",
+      "gross_legacy_nonblank_source_lines": 1076,
+      "candidate_code_nonblank_lines": 1214,
+      "unique_candidate_nonblank_lines": 1214,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "LocalSnapshot/RepoSurveyor",
+      "gross_legacy_nonblank_source_lines": 2104,
+      "candidate_code_nonblank_lines": 2396,
+      "unique_candidate_nonblank_lines": 2396,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "LocalSnapshot/SemantiK_Phrase_Ops_Console",
+      "gross_legacy_nonblank_source_lines": 4670,
+      "candidate_code_nonblank_lines": 10588,
+      "unique_candidate_nonblank_lines": 9900,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "LocalSnapshot/UCKK_Publisher",
+      "gross_legacy_nonblank_source_lines": 1791,
+      "candidate_code_nonblank_lines": 2573,
+      "unique_candidate_nonblank_lines": 2573,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "LocalSnapshot/UCKK_SecurityDiag",
+      "gross_legacy_nonblank_source_lines": 2274,
+      "candidate_code_nonblank_lines": 3216,
+      "unique_candidate_nonblank_lines": 3216,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "MA-Gustave/Ars-Magna-Defluens",
+      "gross_legacy_nonblank_source_lines": 4031,
+      "candidate_code_nonblank_lines": 6682,
+      "unique_candidate_nonblank_lines": 5512,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "MA-Gustave/GF_Observatory",
+      "gross_legacy_nonblank_source_lines": 1465,
+      "candidate_code_nonblank_lines": 2062,
+      "unique_candidate_nonblank_lines": 2062,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "MA-Gustave/GF_RGL_AI_Compendium",
+      "gross_legacy_nonblank_source_lines": 0,
+      "candidate_code_nonblank_lines": 0,
+      "unique_candidate_nonblank_lines": 0,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "MA-Gustave/GF_Wordbench",
+      "gross_legacy_nonblank_source_lines": 192754,
+      "candidate_code_nonblank_lines": 200912,
+      "unique_candidate_nonblank_lines": 199202,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Akor",
+      "gross_legacy_nonblank_source_lines": 2235,
+      "candidate_code_nonblank_lines": 2543,
+      "unique_candidate_nonblank_lines": 2290,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Arketype",
+      "gross_legacy_nonblank_source_lines": 49525,
+      "candidate_code_nonblank_lines": 49535,
+      "unique_candidate_nonblank_lines": 9407,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/BoKristal",
+      "gross_legacy_nonblank_source_lines": 459,
+      "candidate_code_nonblank_lines": 459,
+      "unique_candidate_nonblank_lines": 459,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/calendrier-catholique",
+      "gross_legacy_nonblank_source_lines": 3745,
+      "candidate_code_nonblank_lines": 4388,
+      "unique_candidate_nonblank_lines": 4388,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Daat",
+      "gross_legacy_nonblank_source_lines": 7538,
+      "candidate_code_nonblank_lines": 7815,
+      "unique_candidate_nonblank_lines": 7815,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/diK",
+      "gross_legacy_nonblank_source_lines": 20045,
+      "candidate_code_nonblank_lines": 20121,
+      "unique_candidate_nonblank_lines": 20121,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Ekole",
+      "gross_legacy_nonblank_source_lines": 24886,
+      "candidate_code_nonblank_lines": 13793,
+      "unique_candidate_nonblank_lines": 13444,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Ekole-Kalendar",
+      "gross_legacy_nonblank_source_lines": 2273,
+      "candidate_code_nonblank_lines": 2207,
+      "unique_candidate_nonblank_lines": 2207,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Ekole-Pastorale",
+      "gross_legacy_nonblank_source_lines": 114108,
+      "candidate_code_nonblank_lines": 114130,
+      "unique_candidate_nonblank_lines": 3902,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Ekole-Quebec",
+      "gross_legacy_nonblank_source_lines": 8283,
+      "candidate_code_nonblank_lines": 6994,
+      "unique_candidate_nonblank_lines": 4402,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/EncyKlopedia",
+      "gross_legacy_nonblank_source_lines": 12695,
+      "candidate_code_nonblank_lines": 13049,
+      "unique_candidate_nonblank_lines": 13049,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Grammatical-Framework-Albanian",
+      "gross_legacy_nonblank_source_lines": 6104,
+      "candidate_code_nonblank_lines": 84792,
+      "unique_candidate_nonblank_lines": 84604,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Grammatical-Framework-audit",
+      "gross_legacy_nonblank_source_lines": 8134,
+      "candidate_code_nonblank_lines": 8391,
+      "unique_candidate_nonblank_lines": 8391,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/HomePage-initkoa.org",
+      "gross_legacy_nonblank_source_lines": 34186,
+      "candidate_code_nonblank_lines": 33814,
+      "unique_candidate_nonblank_lines": 33618,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Iconik",
+      "gross_legacy_nonblank_source_lines": 9852,
+      "candidate_code_nonblank_lines": 10279,
+      "unique_candidate_nonblank_lines": 9707,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/initkoa-docs",
+      "gross_legacy_nonblank_source_lines": 682,
+      "candidate_code_nonblank_lines": 676,
+      "unique_candidate_nonblank_lines": 676,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Inkuisite",
+      "gross_legacy_nonblank_source_lines": 1646,
+      "candidate_code_nonblank_lines": 2237,
+      "unique_candidate_nonblank_lines": 2237,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Interaction-Kernel",
+      "gross_legacy_nonblank_source_lines": 1897,
+      "candidate_code_nonblank_lines": 1949,
+      "unique_candidate_nonblank_lines": 1645,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kamel",
+      "gross_legacy_nonblank_source_lines": 124108,
+      "candidate_code_nonblank_lines": 143948,
+      "unique_candidate_nonblank_lines": 143948,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Karacter",
+      "gross_legacy_nonblank_source_lines": 9253,
+      "candidate_code_nonblank_lines": 9813,
+      "unique_candidate_nonblank_lines": 9813,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Katalyse",
+      "gross_legacy_nonblank_source_lines": 3342,
+      "candidate_code_nonblank_lines": 3918,
+      "unique_candidate_nonblank_lines": 3918,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/KeyFlow",
+      "gross_legacy_nonblank_source_lines": 308,
+      "candidate_code_nonblank_lines": 318,
+      "unique_candidate_nonblank_lines": 318,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/KeyFlow-Diag",
+      "gross_legacy_nonblank_source_lines": 1052,
+      "candidate_code_nonblank_lines": 1763,
+      "unique_candidate_nonblank_lines": 1763,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Khorus",
+      "gross_legacy_nonblank_source_lines": 4031,
+      "candidate_code_nonblank_lines": 4159,
+      "unique_candidate_nonblank_lines": 4159,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kin-City",
+      "gross_legacy_nonblank_source_lines": 5621,
+      "candidate_code_nonblank_lines": 101935,
+      "unique_candidate_nonblank_lines": 101935,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Klinik",
+      "gross_legacy_nonblank_source_lines": 51114,
+      "candidate_code_nonblank_lines": 48954,
+      "unique_candidate_nonblank_lines": 30536,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "gross_legacy_nonblank_source_lines": 4179,
+      "candidate_code_nonblank_lines": 4215,
+      "unique_candidate_nonblank_lines": 4215,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit",
+      "gross_legacy_nonblank_source_lines": 281764,
+      "candidate_code_nonblank_lines": 15991,
+      "unique_candidate_nonblank_lines": 15991,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/kOA-Doc-Server",
+      "gross_legacy_nonblank_source_lines": 10033,
+      "candidate_code_nonblank_lines": 10667,
+      "unique_candidate_nonblank_lines": 10667,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/kOA-Linux-Koali",
+      "gross_legacy_nonblank_source_lines": 144235,
+      "candidate_code_nonblank_lines": 135369,
+      "unique_candidate_nonblank_lines": 135359,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/kOA-UI_Design-Definition",
+      "gross_legacy_nonblank_source_lines": 4792,
+      "candidate_code_nonblank_lines": 1987,
+      "unique_candidate_nonblank_lines": 1950,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/kOADiag",
+      "gross_legacy_nonblank_source_lines": 15890,
+      "candidate_code_nonblank_lines": 18085,
+      "unique_candidate_nonblank_lines": 18085,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Koali-Control-Panel",
+      "gross_legacy_nonblank_source_lines": 10541,
+      "candidate_code_nonblank_lines": 10638,
+      "unique_candidate_nonblank_lines": 9441,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Koali-Scenario-Mosaic",
+      "gross_legacy_nonblank_source_lines": 62504,
+      "candidate_code_nonblank_lines": 62255,
+      "unique_candidate_nonblank_lines": 14891,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Koali-Spaces",
+      "gross_legacy_nonblank_source_lines": 10256,
+      "candidate_code_nonblank_lines": 10969,
+      "unique_candidate_nonblank_lines": 10798,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kolor",
+      "gross_legacy_nonblank_source_lines": 1188,
+      "candidate_code_nonblank_lines": 2352,
+      "unique_candidate_nonblank_lines": 2352,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kompiler",
+      "gross_legacy_nonblank_source_lines": 8417,
+      "candidate_code_nonblank_lines": 9202,
+      "unique_candidate_nonblank_lines": 9202,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kompose",
+      "gross_legacy_nonblank_source_lines": 3147,
+      "candidate_code_nonblank_lines": 3835,
+      "unique_candidate_nonblank_lines": 3508,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Konductor",
+      "gross_legacy_nonblank_source_lines": 0,
+      "candidate_code_nonblank_lines": 0,
+      "unique_candidate_nonblank_lines": 0,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Konfid",
+      "gross_legacy_nonblank_source_lines": 6454,
+      "candidate_code_nonblank_lines": 6514,
+      "unique_candidate_nonblank_lines": 6171,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Konnaxion",
+      "gross_legacy_nonblank_source_lines": 151502,
+      "candidate_code_nonblank_lines": 133728,
+      "unique_candidate_nonblank_lines": 133728,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Konnaxion-Capsule-Manager",
+      "gross_legacy_nonblank_source_lines": 127444,
+      "candidate_code_nonblank_lines": 124959,
+      "unique_candidate_nonblank_lines": 124463,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Konnaxion-Worlds",
+      "gross_legacy_nonblank_source_lines": 10119,
+      "candidate_code_nonblank_lines": 11081,
+      "unique_candidate_nonblank_lines": 10802,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/KonnaxionDiag",
+      "gross_legacy_nonblank_source_lines": 8992,
+      "candidate_code_nonblank_lines": 9421,
+      "unique_candidate_nonblank_lines": 9421,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Konstellation",
+      "gross_legacy_nonblank_source_lines": 31273,
+      "candidate_code_nonblank_lines": 31465,
+      "unique_candidate_nonblank_lines": 31368,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Konstellation-Light",
+      "gross_legacy_nonblank_source_lines": 19301,
+      "candidate_code_nonblank_lines": 19485,
+      "unique_candidate_nonblank_lines": 18869,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Konstellation-Publisher",
+      "gross_legacy_nonblank_source_lines": 1173,
+      "candidate_code_nonblank_lines": 1573,
+      "unique_candidate_nonblank_lines": 1573,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kontainer",
+      "gross_legacy_nonblank_source_lines": 2319,
+      "candidate_code_nonblank_lines": 2319,
+      "unique_candidate_nonblank_lines": 2319,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kontexte",
+      "gross_legacy_nonblank_source_lines": 2815,
+      "candidate_code_nonblank_lines": 3403,
+      "unique_candidate_nonblank_lines": 3254,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kor",
+      "gross_legacy_nonblank_source_lines": 6758,
+      "candidate_code_nonblank_lines": 7368,
+      "unique_candidate_nonblank_lines": 7171,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/KorDiag",
+      "gross_legacy_nonblank_source_lines": 3331,
+      "candidate_code_nonblank_lines": 3962,
+      "unique_candidate_nonblank_lines": 3256,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kristal-Authoring-Kit",
+      "gross_legacy_nonblank_source_lines": 16787,
+      "candidate_code_nonblank_lines": 7075,
+      "unique_candidate_nonblank_lines": 7075,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kristal-Framework",
+      "gross_legacy_nonblank_source_lines": 10190,
+      "candidate_code_nonblank_lines": 7171,
+      "unique_candidate_nonblank_lines": 7171,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kristal-Integration-Pack",
+      "gross_legacy_nonblank_source_lines": 4552,
+      "candidate_code_nonblank_lines": 5112,
+      "unique_candidate_nonblank_lines": 5112,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kristal-Manager",
+      "gross_legacy_nonblank_source_lines": 33292,
+      "candidate_code_nonblank_lines": 33607,
+      "unique_candidate_nonblank_lines": 33603,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/kristal-public",
+      "gross_legacy_nonblank_source_lines": 26046,
+      "candidate_code_nonblank_lines": 2243,
+      "unique_candidate_nonblank_lines": 2243,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/KristalDiag",
+      "gross_legacy_nonblank_source_lines": 840,
+      "candidate_code_nonblank_lines": 840,
+      "unique_candidate_nonblank_lines": 840,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Kristalizer",
+      "gross_legacy_nonblank_source_lines": 2826,
+      "candidate_code_nonblank_lines": 3552,
+      "unique_candidate_nonblank_lines": 3552,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/LattiK",
+      "gross_legacy_nonblank_source_lines": 642,
+      "candidate_code_nonblank_lines": 1202,
+      "unique_candidate_nonblank_lines": 1202,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/LevelUpDiag",
+      "gross_legacy_nonblank_source_lines": 4253,
+      "candidate_code_nonblank_lines": 4275,
+      "unique_candidate_nonblank_lines": 4275,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/LevelUpDiag-kOA-Linux",
+      "gross_legacy_nonblank_source_lines": 3667,
+      "candidate_code_nonblank_lines": 4021,
+      "unique_candidate_nonblank_lines": 4016,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/LevelUpDiag-Orgo",
+      "gross_legacy_nonblank_source_lines": 6229,
+      "candidate_code_nonblank_lines": 6363,
+      "unique_candidate_nonblank_lines": 5681,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/LevelUpDiag_SemantiK-Architect",
+      "gross_legacy_nonblank_source_lines": 3124,
+      "candidate_code_nonblank_lines": 3650,
+      "unique_candidate_nonblank_lines": 3650,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Mediatheque",
+      "gross_legacy_nonblank_source_lines": 159025,
+      "candidate_code_nonblank_lines": 130662,
+      "unique_candidate_nonblank_lines": 130279,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Mediatheque-blank",
+      "gross_legacy_nonblank_source_lines": 1959,
+      "candidate_code_nonblank_lines": 936,
+      "unique_candidate_nonblank_lines": 936,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Mediatheque-Catho",
+      "gross_legacy_nonblank_source_lines": 1774,
+      "candidate_code_nonblank_lines": 2417,
+      "unique_candidate_nonblank_lines": 2417,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/MediKristal",
+      "gross_legacy_nonblank_source_lines": 9907,
+      "candidate_code_nonblank_lines": 9956,
+      "unique_candidate_nonblank_lines": 8660,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/MediKristal-LevelUpDiag-",
+      "gross_legacy_nonblank_source_lines": 2975,
+      "candidate_code_nonblank_lines": 3001,
+      "unique_candidate_nonblank_lines": 3001,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Orgo",
+      "gross_legacy_nonblank_source_lines": 50785,
+      "candidate_code_nonblank_lines": 51772,
+      "unique_candidate_nonblank_lines": 36937,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Orgo-Worlds",
+      "gross_legacy_nonblank_source_lines": 4199,
+      "candidate_code_nonblank_lines": 5633,
+      "unique_candidate_nonblank_lines": 4850,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Rejean-McCormick",
+      "gross_legacy_nonblank_source_lines": 0,
+      "candidate_code_nonblank_lines": 0,
+      "unique_candidate_nonblank_lines": 0,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/SemantiK-Architect",
+      "gross_legacy_nonblank_source_lines": 7585,
+      "candidate_code_nonblank_lines": 7819,
+      "unique_candidate_nonblank_lines": 7819,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/SemantiK_Runtime_Orchestrator",
+      "gross_legacy_nonblank_source_lines": 2303,
+      "candidate_code_nonblank_lines": 2303,
+      "unique_candidate_nonblank_lines": 2303,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/SenTient",
+      "gross_legacy_nonblank_source_lines": 44320,
+      "candidate_code_nonblank_lines": 44348,
+      "unique_candidate_nonblank_lines": 44326,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Skope",
+      "gross_legacy_nonblank_source_lines": 13061,
+      "candidate_code_nonblank_lines": 13820,
+      "unique_candidate_nonblank_lines": 13583,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Spek",
+      "gross_legacy_nonblank_source_lines": 15394,
+      "candidate_code_nonblank_lines": 14444,
+      "unique_candidate_nonblank_lines": 14158,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/UCKK",
+      "gross_legacy_nonblank_source_lines": 326512,
+      "candidate_code_nonblank_lines": 285639,
+      "unique_candidate_nonblank_lines": 284314,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/UCKK-Assets",
+      "gross_legacy_nonblank_source_lines": 5865,
+      "candidate_code_nonblank_lines": 5868,
+      "unique_candidate_nonblank_lines": 5868,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/UCKK-Ops-Console",
+      "gross_legacy_nonblank_source_lines": 5330,
+      "candidate_code_nonblank_lines": 24939,
+      "unique_candidate_nonblank_lines": 24939,
+      "candidate_unmeasured_files": 0
+    },
+    {
+      "identity": "Rejean-McCormick/Univers-Cite-Chretienne",
+      "gross_legacy_nonblank_source_lines": 83868,
+      "candidate_code_nonblank_lines": 77717,
+      "unique_candidate_nonblank_lines": 77717,
+      "candidate_unmeasured_files": 0
+    }
+  ]
+}
