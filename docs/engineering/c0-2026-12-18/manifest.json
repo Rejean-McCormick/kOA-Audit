@@ -1,0 +1,477 @@
+[
+  {
+    "repository": "LocalSnapshot/editorial-figure-engine",
+    "report": "LocalSnapshot--editorial-figure-engine/ENGINEERING_PROFILE.md",
+    "sha256": "7b4184593ac557d5ecb8886cf1045ac4e04535262ee71660096a530b679043e4"
+  },
+  {
+    "repository": "LocalSnapshot/EncyK-Publication-Orchestrator",
+    "report": "LocalSnapshot--EncyK-Publication-Orchestrator/ENGINEERING_PROFILE.md",
+    "sha256": "bca7414535817288a41c2326e1e60d3762eb698065dd88708125f9f8bc3ab973"
+  },
+  {
+    "repository": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
+    "report": "LocalSnapshot--Konnaxion-Universe-Worlds-Manager/ENGINEERING_PROFILE.md",
+    "sha256": "3ba68f17dbe0843ff060d0a540d92f00f976cdf5b9dad32c5df099614b7320f3"
+  },
+  {
+    "repository": "LocalSnapshot/Kristal-GitHub-Bootstrap",
+    "report": "LocalSnapshot--Kristal-GitHub-Bootstrap/ENGINEERING_PROFILE.md",
+    "sha256": "7b9282184e3adaf0d434764d7a59d5a38b875e2f587aff80fd6c646486076385"
+  },
+  {
+    "repository": "LocalSnapshot/LevelUpDiag-Kristal-Navigation",
+    "report": "LocalSnapshot--LevelUpDiag-Kristal-Navigation/ENGINEERING_PROFILE.md",
+    "sha256": "c3bc7c4c689bd2938e0bd7d6e0ae26dfb7c8f653bb0a41ecb225ab71c7bbac8d"
+  },
+  {
+    "repository": "LocalSnapshot/LevelUpDiag_EncyK",
+    "report": "LocalSnapshot--LevelUpDiag_EncyK/ENGINEERING_PROFILE.md",
+    "sha256": "52332f36150759103d6d0f3f91eda3c005ea60f039109928081184f918b561b3"
+  },
+  {
+    "repository": "LocalSnapshot/LevelUpDiag_Skope",
+    "report": "LocalSnapshot--LevelUpDiag_Skope/ENGINEERING_PROFILE.md",
+    "sha256": "e55501aa238d4ed7fa4db702f024081375137eca5d40820daf764910d6bbf3d6"
+  },
+  {
+    "repository": "LocalSnapshot/RepoSurveyor",
+    "report": "LocalSnapshot--RepoSurveyor/ENGINEERING_PROFILE.md",
+    "sha256": "1a0ef2a1d17bf8bad2c472eb21c0776984814730f4786476a590aaa511234bcc"
+  },
+  {
+    "repository": "LocalSnapshot/SemantiK_Phrase_Ops_Console",
+    "report": "LocalSnapshot--SemantiK_Phrase_Ops_Console/ENGINEERING_PROFILE.md",
+    "sha256": "5eda71b95daa5ed85ea97af0309f203388d2c48166fe6b4c1c4558d544ff5146"
+  },
+  {
+    "repository": "LocalSnapshot/UCKK_Publisher",
+    "report": "LocalSnapshot--UCKK_Publisher/ENGINEERING_PROFILE.md",
+    "sha256": "68d490051c683883460a1c5c7034944aa139fb1815217ff2b3220ea544d371a9"
+  },
+  {
+    "repository": "LocalSnapshot/UCKK_SecurityDiag",
+    "report": "LocalSnapshot--UCKK_SecurityDiag/ENGINEERING_PROFILE.md",
+    "sha256": "5c82ad1f972287ccd52a562b45b2b4c4150afcf1b11ea66f9c043275f0c1f7b8"
+  },
+  {
+    "repository": "MA-Gustave/Ars-Magna-Defluens",
+    "report": "MA-Gustave--Ars-Magna-Defluens/ENGINEERING_PROFILE.md",
+    "sha256": "2756715cb1227636ac4938869e5b25f0cc05f61a18c4721aa6cab7a589477f4a"
+  },
+  {
+    "repository": "MA-Gustave/GF_Observatory",
+    "report": "MA-Gustave--GF_Observatory/ENGINEERING_PROFILE.md",
+    "sha256": "8b84ad2c499c981daf4e940d991ba0ae2ecc5e8baf5a0e4fbb5ccd14fa8213c9"
+  },
+  {
+    "repository": "MA-Gustave/GF_RGL_AI_Compendium",
+    "report": "MA-Gustave--GF_RGL_AI_Compendium/ENGINEERING_PROFILE.md",
+    "sha256": "30732bfd29b5aa442202c4bb1869da1edf5cff56b223fd741f3d1d3b695c70cd"
+  },
+  {
+    "repository": "MA-Gustave/GF_Wordbench",
+    "report": "MA-Gustave--GF_Wordbench/ENGINEERING_PROFILE.md",
+    "sha256": "692d9f59f8c47acf787ed49bd185e2d8b1d3cadcb43f4d48802f3f64a0e0d9f9"
+  },
+  {
+    "repository": "Rejean-McCormick/Akor",
+    "report": "Rejean-McCormick--Akor/ENGINEERING_PROFILE.md",
+    "sha256": "4479dda2243763c7fad4577c027746e94fb3319aa2baf1014d176f5b57025546"
+  },
+  {
+    "repository": "Rejean-McCormick/Arketype",
+    "report": "Rejean-McCormick--Arketype/ENGINEERING_PROFILE.md",
+    "sha256": "488243c0d77f50c832bf0d1552b3bf1e596b22860480bbfc1719f75b03f78648"
+  },
+  {
+    "repository": "Rejean-McCormick/BoKristal",
+    "report": "Rejean-McCormick--BoKristal/ENGINEERING_PROFILE.md",
+    "sha256": "e88c0fe1e55b9a0df14b1089e7b1d7e0e6709a7eea1c9e4eb07b5b7abe2565b1"
+  },
+  {
+    "repository": "Rejean-McCormick/calendrier-catholique",
+    "report": "Rejean-McCormick--calendrier-catholique/ENGINEERING_PROFILE.md",
+    "sha256": "472ba274b7638b43877eed221de727a134099663e5dba1ee286dea77c4197a25"
+  },
+  {
+    "repository": "Rejean-McCormick/Daat",
+    "report": "Rejean-McCormick--Daat/ENGINEERING_PROFILE.md",
+    "sha256": "ea0a844166e2199bf772b424ecc3f0dd20635f916e876c3ff5e6defcd895a173"
+  },
+  {
+    "repository": "Rejean-McCormick/diK",
+    "report": "Rejean-McCormick--diK/ENGINEERING_PROFILE.md",
+    "sha256": "e14358cca8bf355e00e167dfabe9adb04bcc2290cf683c7fe9432f3039226bf1"
+  },
+  {
+    "repository": "Rejean-McCormick/Ekole",
+    "report": "Rejean-McCormick--Ekole/ENGINEERING_PROFILE.md",
+    "sha256": "d61948930702cc121d3f82f05c88a91501f470974a8b2413c9a43545b9564282"
+  },
+  {
+    "repository": "Rejean-McCormick/Ekole-Kalendar",
+    "report": "Rejean-McCormick--Ekole-Kalendar/ENGINEERING_PROFILE.md",
+    "sha256": "11f8a3029aeeb675bb8b6678d38c84981861c577f4b5ddfae092bebef7cc501a"
+  },
+  {
+    "repository": "Rejean-McCormick/Ekole-Pastorale",
+    "report": "Rejean-McCormick--Ekole-Pastorale/ENGINEERING_PROFILE.md",
+    "sha256": "6fbee434a3e49b24e45e527f87639bcb86c9ee0b4d1328fd22f3e6e093312358"
+  },
+  {
+    "repository": "Rejean-McCormick/Ekole-Quebec",
+    "report": "Rejean-McCormick--Ekole-Quebec/ENGINEERING_PROFILE.md",
+    "sha256": "d3f8c898d6f98bbad2ef7b8d02e9d5be0bffd8fa73de88c7b9be324c34c851bd"
+  },
+  {
+    "repository": "Rejean-McCormick/EncyKlopedia",
+    "report": "Rejean-McCormick--EncyKlopedia/ENGINEERING_PROFILE.md",
+    "sha256": "4e6116e684d64fa3e7ab94a0a641ea0848850b749bb4c8f0af63cf0792cf5ae6"
+  },
+  {
+    "repository": "Rejean-McCormick/Grammatical-Framework-Albanian",
+    "report": "Rejean-McCormick--Grammatical-Framework-Albanian/ENGINEERING_PROFILE.md",
+    "sha256": "59c748738aee6633e81234131c02d876fbc21ca1f2e8f453c2a00419c4c6d6b6"
+  },
+  {
+    "repository": "Rejean-McCormick/Grammatical-Framework-audit",
+    "report": "Rejean-McCormick--Grammatical-Framework-audit/ENGINEERING_PROFILE.md",
+    "sha256": "eb9e7c718a82282c9efbca7caf5973e0bc67c313a52f15bc992187498bf563fc"
+  },
+  {
+    "repository": "Rejean-McCormick/HomePage-initkoa.org",
+    "report": "Rejean-McCormick--HomePage-initkoa.org/ENGINEERING_PROFILE.md",
+    "sha256": "3eda6ffd517f4e4f672f0870ea96627ac8e23772da0be4b029f5bda26f6630c2"
+  },
+  {
+    "repository": "Rejean-McCormick/Iconik",
+    "report": "Rejean-McCormick--Iconik/ENGINEERING_PROFILE.md",
+    "sha256": "1894fa076ee3d52b4fe9aa1be779195897fc4756da7e0ff5cb41bccc4f971469"
+  },
+  {
+    "repository": "Rejean-McCormick/initkoa-docs",
+    "report": "Rejean-McCormick--initkoa-docs/ENGINEERING_PROFILE.md",
+    "sha256": "1ae86bbbda302d1f44a089e638cd1cab535e9d34c4faa405f41e4e2d530a565d"
+  },
+  {
+    "repository": "Rejean-McCormick/Inkuisite",
+    "report": "Rejean-McCormick--Inkuisite/ENGINEERING_PROFILE.md",
+    "sha256": "961463e4023a57a5d8c389dd9bf7231f8fd9c2f9c7567e1eb5fed31396478e4b"
+  },
+  {
+    "repository": "Rejean-McCormick/Interaction-Kernel",
+    "report": "Rejean-McCormick--Interaction-Kernel/ENGINEERING_PROFILE.md",
+    "sha256": "666c1bb3a134f3e3b049309522f80eff843e767f6ee876583b542c42c0b25d9f"
+  },
+  {
+    "repository": "Rejean-McCormick/Kamel",
+    "report": "Rejean-McCormick--Kamel/ENGINEERING_PROFILE.md",
+    "sha256": "2aa0e1a93966fe4c2fba65d1ebed96482d00d599153556db9765eeac655641a0"
+  },
+  {
+    "repository": "Rejean-McCormick/Karacter",
+    "report": "Rejean-McCormick--Karacter/ENGINEERING_PROFILE.md",
+    "sha256": "8ca934813be6cfdd115d0522bdf2f743563a45e8d256b1a0a3f45de70175e26d"
+  },
+  {
+    "repository": "Rejean-McCormick/Katalyse",
+    "report": "Rejean-McCormick--Katalyse/ENGINEERING_PROFILE.md",
+    "sha256": "9925f3460bb78900dd284bb5f5007f31a16580c87c06687a55c4b6d9175a967d"
+  },
+  {
+    "repository": "Rejean-McCormick/KeyFlow",
+    "report": "Rejean-McCormick--KeyFlow/ENGINEERING_PROFILE.md",
+    "sha256": "655823752ecd9b6cc801d3730cfadd2f18d336161016d20b00535a5c838b377b"
+  },
+  {
+    "repository": "Rejean-McCormick/KeyFlow-Diag",
+    "report": "Rejean-McCormick--KeyFlow-Diag/ENGINEERING_PROFILE.md",
+    "sha256": "f4fd712a434f33c244553c277860723d2da7a883b4c20d7707af9731bedc75d4"
+  },
+  {
+    "repository": "Rejean-McCormick/Khorus",
+    "report": "Rejean-McCormick--Khorus/ENGINEERING_PROFILE.md",
+    "sha256": "91386617a30ca52be145987f64819b52a164fc12ffce3897f6f454d6ab015150"
+  },
+  {
+    "repository": "Rejean-McCormick/Kin-City",
+    "report": "Rejean-McCormick--Kin-City/ENGINEERING_PROFILE.md",
+    "sha256": "8d6c2ca0c836a79d12fc0af689089febec06854e2d1f6c46019c5c398e4c0842"
+  },
+  {
+    "repository": "Rejean-McCormick/Klinik",
+    "report": "Rejean-McCormick--Klinik/ENGINEERING_PROFILE.md",
+    "sha256": "48a3c9d45bf6486464953ac7eb7235dd06990615eb6fd18a71126d5888f01e5d"
+  },
+  {
+    "repository": "Rejean-McCormick/kOA-Digital-Ecosystem",
+    "report": "Rejean-McCormick--kOA-Digital-Ecosystem/ENGINEERING_PROFILE.md",
+    "sha256": "6d9cacb9db285ab08e81e8ad5cca33ca9e77c03c8ef85f4966ff55a50fbe4c9c"
+  },
+  {
+    "repository": "Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit",
+    "report": "Rejean-McCormick--kOA-Digital-Ecosystem-GitHub-Audit/ENGINEERING_PROFILE.md",
+    "sha256": "4eb42e9f23e195f8bf2bf778a00e8df3adb8ce49d70df8772e78618d5ae11c36"
+  },
+  {
+    "repository": "Rejean-McCormick/kOA-Doc-Server",
+    "report": "Rejean-McCormick--kOA-Doc-Server/ENGINEERING_PROFILE.md",
+    "sha256": "8dc9235a745864ad903d4175017ab7b925b7fce90683fb1dd1cc7e88b7578a4f"
+  },
+  {
+    "repository": "Rejean-McCormick/kOA-Linux-Koali",
+    "report": "Rejean-McCormick--kOA-Linux-Koali/ENGINEERING_PROFILE.md",
+    "sha256": "576402505b363f4fc99d1e88f89f654602e2805379f95f3e82511b0e6f239fbd"
+  },
+  {
+    "repository": "Rejean-McCormick/kOA-UI_Design-Definition",
+    "report": "Rejean-McCormick--kOA-UI_Design-Definition/ENGINEERING_PROFILE.md",
+    "sha256": "b8cf585e3ce49cad34f0664527802f663cb9668b2613d65dc950fba44834b562"
+  },
+  {
+    "repository": "Rejean-McCormick/kOADiag",
+    "report": "Rejean-McCormick--kOADiag/ENGINEERING_PROFILE.md",
+    "sha256": "573ba58f613fe3ec1b8afeaafe893b9b452111cc9ff6b44d3b93a6aeab550c19"
+  },
+  {
+    "repository": "Rejean-McCormick/Koali-Control-Panel",
+    "report": "Rejean-McCormick--Koali-Control-Panel/ENGINEERING_PROFILE.md",
+    "sha256": "32dfcfa562957c4d8517dcaeee4788a63caf5f1b2287922ffaf3d37b8dfd5246"
+  },
+  {
+    "repository": "Rejean-McCormick/Koali-Scenario-Mosaic",
+    "report": "Rejean-McCormick--Koali-Scenario-Mosaic/ENGINEERING_PROFILE.md",
+    "sha256": "61ea2d11e6170234b3f3b911e34c8effe885b4c36198a629b11f249ad5e7199a"
+  },
+  {
+    "repository": "Rejean-McCormick/Koali-Spaces",
+    "report": "Rejean-McCormick--Koali-Spaces/ENGINEERING_PROFILE.md",
+    "sha256": "95e8a4006f24c779b4ee625be1533f83745f8b7ab568215d72e425a4e3480622"
+  },
+  {
+    "repository": "Rejean-McCormick/Kolor",
+    "report": "Rejean-McCormick--Kolor/ENGINEERING_PROFILE.md",
+    "sha256": "1bd69a9fa6aa8de45bc8e8e2905bdc744d5dc35e387644945fe359f5b064d84d"
+  },
+  {
+    "repository": "Rejean-McCormick/Kompiler",
+    "report": "Rejean-McCormick--Kompiler/ENGINEERING_PROFILE.md",
+    "sha256": "31779d61250b08a089b2932946c9c95e2bdd0b79f7787d457e6ac06ae5f3e5d1"
+  },
+  {
+    "repository": "Rejean-McCormick/Kompose",
+    "report": "Rejean-McCormick--Kompose/ENGINEERING_PROFILE.md",
+    "sha256": "13510e02191f1a714e9d82609c8786f3803adc48bda6433d99b873e340bceb1d"
+  },
+  {
+    "repository": "Rejean-McCormick/Konductor",
+    "report": "Rejean-McCormick--Konductor/ENGINEERING_PROFILE.md",
+    "sha256": "e3ea8513c451bd59adf3a06edd57ae42a01f48421cd8b6dfe589e197d922da6a"
+  },
+  {
+    "repository": "Rejean-McCormick/Konfid",
+    "report": "Rejean-McCormick--Konfid/ENGINEERING_PROFILE.md",
+    "sha256": "7d320233b90f95b0aefbc746839e00c45ce2329567ff29bc01eecd5913f74d9c"
+  },
+  {
+    "repository": "Rejean-McCormick/Konnaxion",
+    "report": "Rejean-McCormick--Konnaxion/ENGINEERING_PROFILE.md",
+    "sha256": "41afa0b888d575b11a99a954d01982a2b828922158314754614afc22d3c24131"
+  },
+  {
+    "repository": "Rejean-McCormick/Konnaxion-Capsule-Manager",
+    "report": "Rejean-McCormick--Konnaxion-Capsule-Manager/ENGINEERING_PROFILE.md",
+    "sha256": "a08057a0412cf0ad734c9f4896d364932c44fc1d20d611e341cad03c2d6f519b"
+  },
+  {
+    "repository": "Rejean-McCormick/Konnaxion-Worlds",
+    "report": "Rejean-McCormick--Konnaxion-Worlds/ENGINEERING_PROFILE.md",
+    "sha256": "dc54d3ed3204233e266852b431f649b84e7911495153114c6f8a080d1f306571"
+  },
+  {
+    "repository": "Rejean-McCormick/KonnaxionDiag",
+    "report": "Rejean-McCormick--KonnaxionDiag/ENGINEERING_PROFILE.md",
+    "sha256": "bc69361d17a2ae1a478709d0cbf81ab49430b0da1fdb80cbe6549a75946dd718"
+  },
+  {
+    "repository": "Rejean-McCormick/Konstellation",
+    "report": "Rejean-McCormick--Konstellation/ENGINEERING_PROFILE.md",
+    "sha256": "0022cebad058781cb83b2b08ca07de22881a64e85eabaa5af01c538b402d3120"
+  },
+  {
+    "repository": "Rejean-McCormick/Konstellation-Light",
+    "report": "Rejean-McCormick--Konstellation-Light/ENGINEERING_PROFILE.md",
+    "sha256": "1c606e627703d875119234c2dd8d2f95247a108aa4d94c11b5d6fc6b5b9315cf"
+  },
+  {
+    "repository": "Rejean-McCormick/Konstellation-Publisher",
+    "report": "Rejean-McCormick--Konstellation-Publisher/ENGINEERING_PROFILE.md",
+    "sha256": "e99bce4debbeff27f707904b1ce8ddcce7931a0dabcc62bbec8a22eafe15bdfc"
+  },
+  {
+    "repository": "Rejean-McCormick/Kontainer",
+    "report": "Rejean-McCormick--Kontainer/ENGINEERING_PROFILE.md",
+    "sha256": "87ab113533e8d78123a6045eeaa5e53facf8752a4e12ab973b2657df73485e82"
+  },
+  {
+    "repository": "Rejean-McCormick/Kontexte",
+    "report": "Rejean-McCormick--Kontexte/ENGINEERING_PROFILE.md",
+    "sha256": "fa43df48173e2e7c9b302f62d69cb5293aa39487d5d39e722fbf09884b4be992"
+  },
+  {
+    "repository": "Rejean-McCormick/Kor",
+    "report": "Rejean-McCormick--Kor/ENGINEERING_PROFILE.md",
+    "sha256": "5d202305e5ee6cf4ce68c490b91689a9811a25e0ae76769a8acd79b2f02709ba"
+  },
+  {
+    "repository": "Rejean-McCormick/KorDiag",
+    "report": "Rejean-McCormick--KorDiag/ENGINEERING_PROFILE.md",
+    "sha256": "254499b733ec824e4c8621f1215be12e55848ceed71686c0c4d12be812e5ee7f"
+  },
+  {
+    "repository": "Rejean-McCormick/Kristal-Authoring-Kit",
+    "report": "Rejean-McCormick--Kristal-Authoring-Kit/ENGINEERING_PROFILE.md",
+    "sha256": "55a7a89c363bbcaf7f3e36c6ceb0582a9b42006fe839097fafaab894c1533e2c"
+  },
+  {
+    "repository": "Rejean-McCormick/Kristal-Framework",
+    "report": "Rejean-McCormick--Kristal-Framework/ENGINEERING_PROFILE.md",
+    "sha256": "917605e17cd9d3f1896b5dbb310bc9b736eb4dbd746961d210aeb4675e0546ca"
+  },
+  {
+    "repository": "Rejean-McCormick/Kristal-Integration-Pack",
+    "report": "Rejean-McCormick--Kristal-Integration-Pack/ENGINEERING_PROFILE.md",
+    "sha256": "ee6097df59bc0fe0d9c052b9648a8a07bf682a894634379ed166059c01fa340e"
+  },
+  {
+    "repository": "Rejean-McCormick/Kristal-Manager",
+    "report": "Rejean-McCormick--Kristal-Manager/ENGINEERING_PROFILE.md",
+    "sha256": "7ee2849e9f085c8e29836bff4cd4cb7e401272195bb8317c5a33b6c3afbaebeb"
+  },
+  {
+    "repository": "Rejean-McCormick/kristal-public",
+    "report": "Rejean-McCormick--kristal-public/ENGINEERING_PROFILE.md",
+    "sha256": "57186417bbde09d9ca590c6b305a5a30186656c6ba1ce77ac83f438fc0082d1c"
+  },
+  {
+    "repository": "Rejean-McCormick/KristalDiag",
+    "report": "Rejean-McCormick--KristalDiag/ENGINEERING_PROFILE.md",
+    "sha256": "6bedd89f57a23ca3d4b32174c155e97a9905f3fa4608026e2c8852588e32442e"
+  },
+  {
+    "repository": "Rejean-McCormick/Kristalizer",
+    "report": "Rejean-McCormick--Kristalizer/ENGINEERING_PROFILE.md",
+    "sha256": "2c5429e3788a327a519b210b926851e9d68dc5675374ef989913ecb9b04e137f"
+  },
+  {
+    "repository": "Rejean-McCormick/LattiK",
+    "report": "Rejean-McCormick--LattiK/ENGINEERING_PROFILE.md",
+    "sha256": "3042445dd0d79253ead8cfd824820139e28583b06f4c1b06a53060662a76c8d3"
+  },
+  {
+    "repository": "Rejean-McCormick/LevelUpDiag",
+    "report": "Rejean-McCormick--LevelUpDiag/ENGINEERING_PROFILE.md",
+    "sha256": "942fe0e33cb0c111f852817b98837d5c338286ec84126feb37d9d290134a3cd4"
+  },
+  {
+    "repository": "Rejean-McCormick/LevelUpDiag-kOA-Linux",
+    "report": "Rejean-McCormick--LevelUpDiag-kOA-Linux/ENGINEERING_PROFILE.md",
+    "sha256": "02995bfca40f7e2cb7371e8449df06d81a6a0fc27a7755c546525e1081cdb2ea"
+  },
+  {
+    "repository": "Rejean-McCormick/LevelUpDiag-Orgo",
+    "report": "Rejean-McCormick--LevelUpDiag-Orgo/ENGINEERING_PROFILE.md",
+    "sha256": "371f8e9787cd8d5d412baaa4350fa4d9ad5f68a90f6490d113d2f7e6b1ebd7db"
+  },
+  {
+    "repository": "Rejean-McCormick/LevelUpDiag_SemantiK-Architect",
+    "report": "Rejean-McCormick--LevelUpDiag_SemantiK-Architect/ENGINEERING_PROFILE.md",
+    "sha256": "ee776ce1da794e822a70ddb5c07826c509b558cbe0ae8720acd5d05749100595"
+  },
+  {
+    "repository": "Rejean-McCormick/Mediatheque",
+    "report": "Rejean-McCormick--Mediatheque/ENGINEERING_PROFILE.md",
+    "sha256": "f796347dd4dd1c3ef4d5975c375fb35157fef183cada9b9d58b491d43f763662"
+  },
+  {
+    "repository": "Rejean-McCormick/Mediatheque-blank",
+    "report": "Rejean-McCormick--Mediatheque-blank/ENGINEERING_PROFILE.md",
+    "sha256": "a0fae3ca710b6b2cd183937a7aca8b896c1f3cc276b8d0daaf098161e60839eb"
+  },
+  {
+    "repository": "Rejean-McCormick/Mediatheque-Catho",
+    "report": "Rejean-McCormick--Mediatheque-Catho/ENGINEERING_PROFILE.md",
+    "sha256": "e8e9d890aca17eb172d97cacd9121316335fd2057b60b6b0318d2fbf72e42417"
+  },
+  {
+    "repository": "Rejean-McCormick/MediKristal",
+    "report": "Rejean-McCormick--MediKristal/ENGINEERING_PROFILE.md",
+    "sha256": "f2512eba5262757d8815f99d4c08fc9025ad52c01fe31ed2431dc4c16d747d86"
+  },
+  {
+    "repository": "Rejean-McCormick/MediKristal-LevelUpDiag-",
+    "report": "Rejean-McCormick--MediKristal-LevelUpDiag-/ENGINEERING_PROFILE.md",
+    "sha256": "85e2ef52e5f58f07ca03cff6168d3b673b9a127231362f3b3352ed8786541e36"
+  },
+  {
+    "repository": "Rejean-McCormick/Orgo",
+    "report": "Rejean-McCormick--Orgo/ENGINEERING_PROFILE.md",
+    "sha256": "a2cf388762035424f69b5f04d4ffe207f14075d4b4e629fe3f56135ee216934e"
+  },
+  {
+    "repository": "Rejean-McCormick/Orgo-Worlds",
+    "report": "Rejean-McCormick--Orgo-Worlds/ENGINEERING_PROFILE.md",
+    "sha256": "03c706d51f72b732074691e9a49745b0a69e7bba6f2762d0852b44704e8e0740"
+  },
+  {
+    "repository": "Rejean-McCormick/Rejean-McCormick",
+    "report": "Rejean-McCormick--Rejean-McCormick/ENGINEERING_PROFILE.md",
+    "sha256": "c3c5db34039fd5913e346326b78bf7f339571961821bb30283e69b6e96487f3b"
+  },
+  {
+    "repository": "Rejean-McCormick/SemantiK-Architect",
+    "report": "Rejean-McCormick--SemantiK-Architect/ENGINEERING_PROFILE.md",
+    "sha256": "486f6a3d35e41a62c4864d7b002f2f07fbf7536a07bcdcc67157d14ad4551514"
+  },
+  {
+    "repository": "Rejean-McCormick/SemantiK_Runtime_Orchestrator",
+    "report": "Rejean-McCormick--SemantiK_Runtime_Orchestrator/ENGINEERING_PROFILE.md",
+    "sha256": "cf3e3babaea57c76fe220e4e5a3517fba357a65960cf30ad6626bb2e36346eeb"
+  },
+  {
+    "repository": "Rejean-McCormick/SenTient",
+    "report": "Rejean-McCormick--SenTient/ENGINEERING_PROFILE.md",
+    "sha256": "9c2c2c4821935a8d739d2d88b74cad55f45baa3f71cb298d9402aa4c896af2af"
+  },
+  {
+    "repository": "Rejean-McCormick/Skope",
+    "report": "Rejean-McCormick--Skope/ENGINEERING_PROFILE.md",
+    "sha256": "ebe8d120784bc4176399ae04bf0bc177cf42c88ffadce128cc49d40e080150b4"
+  },
+  {
+    "repository": "Rejean-McCormick/Spek",
+    "report": "Rejean-McCormick--Spek/ENGINEERING_PROFILE.md",
+    "sha256": "8ea30ddc84f521ab8d56549b9467f1ddbb2f805576260838a6dfa0d2c88413fc"
+  },
+  {
+    "repository": "Rejean-McCormick/UCKK",
+    "report": "Rejean-McCormick--UCKK/ENGINEERING_PROFILE.md",
+    "sha256": "bdb1a5b8fa0ce9905c76ad40e20d2b71a97510e2b1304383caf12419347fbae1"
+  },
+  {
+    "repository": "Rejean-McCormick/UCKK-Assets",
+    "report": "Rejean-McCormick--UCKK-Assets/ENGINEERING_PROFILE.md",
+    "sha256": "21f680a02502192f5f237adac90fefa2abb8229dd720094bf3d4b4bf722bf88d"
+  },
+  {
+    "repository": "Rejean-McCormick/UCKK-Ops-Console",
+    "report": "Rejean-McCormick--UCKK-Ops-Console/ENGINEERING_PROFILE.md",
+    "sha256": "4e0424918bfffd15f7ebca452096bb9a774e040d2dea7947e42e1d85faf7323a"
+  },
+  {
+    "repository": "Rejean-McCormick/Univers-Cite-Chretienne",
+    "report": "Rejean-McCormick--Univers-Cite-Chretienne/ENGINEERING_PROFILE.md",
+    "sha256": "7f1df1c9b007dbf6a5a6f022ec846410d7afee622ad02c81697f7fe680b8999d"
+  }
+]
