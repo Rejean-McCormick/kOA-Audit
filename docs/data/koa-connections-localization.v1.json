@@ -1,0 +1,502 @@
+{
+  "format": "koa.connections.localization.v1",
+  "classification": "editorial_translation_of_pinned_public_reference",
+  "repositories": {
+    "repo:Rejean-McCormick/Akor": {
+      "en": "Collaborative educational missions and role-based learning experiences; real operational Tasks remain owned by Orgo.",
+      "fr": "Missions pédagogiques collaboratives et apprentissage par rôles ; les tâches opérationnelles réelles restent sous la responsabilité d’Orgo."
+    },
+    "repo:Rejean-McCormick/Arketype": {
+      "en": "Non-normative modeling and template material for Kristal authoring; cannot define canonical identity.",
+      "fr": "Matériel de modélisation et modèles non normatifs pour la création de Kristals ; ne définit pas l’identité canonique."
+    },
+    "repo:Rejean-McCormick/Daat": {
+      "en": "Versioned external semantic mapping, identity and policy-boundary adapters with owner-injected security gates.",
+      "fr": "Adaptateurs versionnés de correspondance sémantique externe, d’identité et de frontières de politiques, avec contrôles de sécurité fournis par les propriétaires."
+    },
+    "repo:Rejean-McCormick/Ekole": {
+      "en": "Curriculum-neutral learning engine and student/teacher experience; institution and Moodle data stay separate.",
+      "fr": "Moteur d’apprentissage indépendant du programme et expérience élève-enseignant ; les données de l’établissement et de Moodle restent séparées."
+    },
+    "repo:Rejean-McCormick/Ekole-Pastorale": {
+      "en": "Independent pastoral content pack and learning material consumed by the neutral Ekole engine.",
+      "fr": "Corpus indépendant de matériel et de contenus pédagogiques pastoraux exploité par le moteur neutre Ékole."
+    },
+    "repo:Rejean-McCormick/EncyKlopedia": {
+      "en": "Read-only multilingual encyclopedia and public derived knowledge exploration; not a source acquirer.",
+      "fr": "Encyclopédie multilingue en lecture seule et exploration publique de connaissances dérivées ; n’acquiert pas les sources."
+    },
+    "repo:Rejean-McCormick/HomePage-initkoa.org": {
+      "en": "Public initiative website and editorial discovery routes; no normative authority over product software.",
+      "fr": "Site public de l’initiative et parcours de découverte éditoriale ; aucune autorité normative sur les logiciels des produits."
+    },
+    "repo:Rejean-McCormick/Interaction-Kernel": {
+      "en": "Opt-in typed envelope and cross-owner contract profiles; no ownership of participant business state.",
+      "fr": "Enveloppes typées à adoption volontaire et profils de contrats entre propriétaires ; ne possède pas l’état métier des participants."
+    },
+    "repo:Rejean-McCormick/Karacter": {
+      "en": "Author-controlled fictional character design and narrative creative studio, not clinical or semantic canon.",
+      "fr": "Conception de personnages fictifs et atelier narratif sous le contrôle de l’auteur ; ne constitue pas un référentiel clinique ou sémantique canonique."
+    },
+    "repo:Rejean-McCormick/Koali-Control-Panel": {
+      "en": "Operator and developer workflow UI for safe local build and platform admission preparation.",
+      "fr": "Interface des opérateurs et développeurs pour préparer les builds locaux et les admissions sur la plateforme de façon sûre."
+    },
+    "repo:Rejean-McCormick/Koali-Scenario-Mosaic": {
+      "en": "Bilingual scenario mosaic and explanatory public interface; does not own real workflow effects.",
+      "fr": "Mosaïque bilingue de scénarios et interface publique explicative ; ne possède pas les effets des processus réels."
+    },
+    "repo:Rejean-McCormick/Koali-Spaces": {
+      "en": "Optional product presentation shell, navigation and Space lifecycle, separate from business state.",
+      "fr": "Cadre de présentation facultatif des produits, navigation et cycle de vie des espaces, séparés de l’état métier."
+    },
+    "repo:Rejean-McCormick/Kolor": {
+      "en": "Character-sheet, palette and visual studio with reviewed media exports for educational content.",
+      "fr": "Atelier visuel de fiches de personnages et de palettes, avec exports de médias révisés pour les contenus pédagogiques."
+    },
+    "repo:Rejean-McCormick/Kompiler": {
+      "en": "Local context-pack compiler from pinned derived, permitted knowledge views.",
+      "fr": "Compilateur local de packs de contexte à partir de vues dérivées de connaissances autorisées et figées."
+    },
+    "repo:Rejean-McCormick/Kompose": {
+      "en": "Educational scenario composition, lesson-plan preview and simulation; no direct Orgo Tasks.",
+      "fr": "Composition de scénarios pédagogiques, aperçu de plans de cours et simulation ; ne crée pas directement de tâches Orgo."
+    },
+    "repo:Rejean-McCormick/Konductor": {
+      "en": "Bounded agent jobs, checkpoints, operator review and mediated external action requests.",
+      "fr": "Travaux d’agents à portée limitée, points de contrôle, revue opérateur et demandes d’actions externes encadrées."
+    },
+    "repo:Rejean-McCormick/Konfid": {
+      "en": "Scoped identity/policy decisions requiring verification at each product effect-point enforcement port.",
+      "fr": "Décisions d’identité et de politique à portée définie, qui doivent être vérifiées à chaque point d’application des effets du produit."
+    },
+    "repo:Rejean-McCormick/Konnaxion": {
+      "en": "Civic decisions, participation, finalization and accountability state, never Orgo Case/Task ownership.",
+      "fr": "Décisions civiques, participation, finalisation et état de reddition de comptes ; ne possède jamais les dossiers ni les tâches Orgo."
+    },
+    "repo:Rejean-McCormick/Konnaxion-Capsule-Manager": {
+      "en": "Scoped capsule deployment orchestration, platform admission and privileged agent handoff.",
+      "fr": "Orchestration de déploiements de capsules à portée définie, admission sur la plateforme et transmission aux agents privilégiés."
+    },
+    "repo:Rejean-McCormick/Konnaxion-Worlds": {
+      "en": "World and Universe release/context authority for the Konnaxion civic domain.",
+      "fr": "Autorité des contextes et versions des Worlds et Universes du domaine civique Konnaxion."
+    },
+    "repo:Rejean-McCormick/KonnaxionDiag": {
+      "en": "Independent diagnostics over pinned Konnaxion and capsule/deployment revisions.",
+      "fr": "Diagnostics indépendants sur les révisions figées de Konnaxion et de ses capsules ou déploiements."
+    },
+    "repo:Rejean-McCormick/Konstellation": {
+      "en": "Navigation and read-only exploration of approved semantic collections and source views.",
+      "fr": "Navigation et exploration en lecture seule des collections sémantiques approuvées et de leurs vues de sources."
+    },
+    "repo:Rejean-McCormick/Konstellation-Light": {
+      "en": "Lightweight static or offline read-only exploration of pinned knowledge artifacts.",
+      "fr": "Exploration légère, statique ou hors ligne, en lecture seule, d’artefacts de connaissance figés."
+    },
+    "repo:Rejean-McCormick/Konstellation-Publisher": {
+      "en": "Publication transaction rehearsal and safe packaging; not implicit live deployment permission.",
+      "fr": "Répétition des transactions de publication et préparation sûre des paquets ; aucune autorisation implicite de déploiement réel."
+    },
+    "repo:Rejean-McCormick/Kontainer": {
+      "en": "Integrity-checked, optionally encrypted portable knowledge and artifact containers.",
+      "fr": "Conteneurs portables de connaissances et d’artefacts, vérifiés en intégrité et chiffrés facultativement."
+    },
+    "repo:Rejean-McCormick/Kontexte": {
+      "en": "Reusable culturally scoped pedagogical situations for composition and supervised simulations.",
+      "fr": "Situations pédagogiques réutilisables à contexte culturel défini, destinées à la composition et aux simulations supervisées."
+    },
+    "repo:Rejean-McCormick/Kristal-Authoring-Kit": {
+      "en": "Local semantic authoring workspace, profile-bound validation and deterministic Kristal build tooling.",
+      "fr": "Atelier local de création sémantique, validation selon un profil et outils de construction déterministe des Kristals."
+    },
+    "repo:Rejean-McCormick/Kristal-Framework": {
+      "en": "Canonical Kristal semantic identity, KQ/KP/KA/KS rules and versioned conformance profile.",
+      "fr": "Identité sémantique canonique des Kristals, règles KQ/KP/KA/KS et profil de conformité versionné."
+    },
+    "repo:Rejean-McCormick/Kristal-Integration-Pack": {
+      "en": "Versioned derived read views and consumer adapters without canonical state ownership.",
+      "fr": "Vues dérivées versionnées en lecture seule et adaptateurs pour les consommateurs, sans propriété de l’état canonique."
+    },
+    "repo:Rejean-McCormick/Kristal-Manager": {
+      "en": "Local instance inventory, coordination and eligible synchronization scope; not an implicit publisher.",
+      "fr": "Inventaire local des instances, coordination et périmètre admissible de synchronisation ; n’est pas un éditeur implicite."
+    },
+    "repo:Rejean-McCormick/KristalDiag": {
+      "en": "Independent semantic build/release diagnostics on exact pinned source and verifier revisions.",
+      "fr": "Diagnostics indépendants des builds et versions sémantiques, sur les révisions exactes et figées des sources et vérificateurs."
+    },
+    "repo:Rejean-McCormick/Kristalizer": {
+      "en": "Reviewed mapping, identity candidate reconciliation and staged authoring import proposals.",
+      "fr": "Propositions révisées de correspondance, rapprochement des identités candidates et import préparatoire pour la création."
+    },
+    "repo:Rejean-McCormick/LevelUpDiag-Orgo": {
+      "en": "Independent tests and diagnostics of Orgo operational effects and task lifecycles.",
+      "fr": "Tests et diagnostics indépendants des effets opérationnels Orgo et du cycle de vie des tâches."
+    },
+    "repo:Rejean-McCormick/LevelUpDiag-kOA-Linux": {
+      "en": "Independent platform profile and release-readiness diagnostics; no permission to deploy.",
+      "fr": "Diagnostics indépendants des profils de plateforme et de la préparation des versions ; n’autorise pas le déploiement."
+    },
+    "repo:Rejean-McCormick/LevelUpDiag_SemantiK-Architect": {
+      "en": "Independent tests and language-runtime qualification for SemantiK Architect profiles.",
+      "fr": "Tests indépendants et qualification de l’environnement d’exécution linguistique des profils SemantiK Architect."
+    },
+    "repo:Rejean-McCormick/MediKristal": {
+      "en": "Medical-domain knowledge/pathways and local domain decisions; requires independent clinical authorization.",
+      "fr": "Connaissances et parcours du domaine médical, ainsi que décisions locales du domaine ; exige une autorisation clinique indépendante."
+    },
+    "repo:Rejean-McCormick/MediKristal-LevelUpDiag-": {
+      "en": "Engineering verification of MediKristal domain software, not medical certification.",
+      "fr": "Vérification technique du logiciel MediKristal, et non certification médicale."
+    },
+    "repo:Rejean-McCormick/Mediatheque": {
+      "en": "Durable source, snapshot, representation and file custody with instance-scoped source receipts.",
+      "fr": "Conservation durable des sources, instantanés, représentations et fichiers, avec reçus de source propres à chaque instance."
+    },
+    "repo:Rejean-McCormick/Mediatheque-blank": {
+      "en": "Isolated source library instance template using the shared Mediatheque custody engine.",
+      "fr": "Modèle d’instance isolée de bibliothèque de sources utilisant le moteur de conservation commun de Médiathèque."
+    },
+    "repo:Rejean-McCormick/Orgo": {
+      "en": "Durable operational Signals, Workflows, Cases, Tasks, outbox, real effects and terminal reconciliation.",
+      "fr": "Signaux, processus, dossiers, tâches et file d’envoi durables ; effets réels et rapprochement des états terminaux."
+    },
+    "repo:Rejean-McCormick/Orgo-Worlds": {
+      "en": "Operational World context and release definitions under the Orgo domain owner.",
+      "fr": "Contexte des Worlds opérationnels et définitions de leurs versions sous l’autorité du domaine Orgo."
+    },
+    "repo:Rejean-McCormick/SemantiK-Architect": {
+      "en": "Typed semantic-to-language planning and faithful grammatical realization under pinned runtime sets.",
+      "fr": "Planification typée du passage du sens à la langue et réalisation grammaticale fidèle, selon des ensembles d’exécution figés."
+    },
+    "repo:Rejean-McCormick/SemantiK_Runtime_Orchestrator": {
+      "en": "Versioned linguistic RuntimeSet qualification sequencing, promotion and rollback without source truth ownership.",
+      "fr": "Ordonnancement des qualifications, promotion et retour arrière des ensembles d’exécution linguistiques versionnés, sans propriété de la vérité source."
+    },
+    "repo:Rejean-McCormick/SenTient": {
+      "en": "Experimental extraction and evidence-derived semantic candidates subject to explicit review.",
+      "fr": "Extraction expérimentale et candidats sémantiques dérivés de preuves, soumis à une revue explicite."
+    },
+    "repo:Rejean-McCormick/Skope": {
+      "en": "Research scope selection and integrated EncyK source acquisition for noncanonical candidate/evidence packages.",
+      "fr": "Définition du périmètre de recherche et acquisition intégrée de sources EncyK pour les lots de candidats et de preuves non canoniques."
+    },
+    "repo:Rejean-McCormick/Spek": {
+      "en": "Reviewed editorial and semantic publishing layout, distinct from canonical source authorization.",
+      "fr": "Mise en page éditoriale et sémantique révisée, distincte de l’autorisation des sources canoniques."
+    },
+    "repo:Rejean-McCormick/UCKK-Assets": {
+      "en": "Independent institutional educational media and asset packs with provenance and usage rights.",
+      "fr": "Médias et lots de ressources pédagogiques institutionnelles indépendants, avec provenance et droits d’utilisation."
+    },
+    "repo:Rejean-McCormick/UCKK-Ops-Console": {
+      "en": "Institutional learning/Moodle operations and approval console, not a canonical semantic owner.",
+      "fr": "Console des opérations pédagogiques institutionnelles et Moodle, ainsi que des approbations ; ne possède pas le référentiel sémantique canonique."
+    },
+    "repo:Rejean-McCormick/diK": {
+      "en": "Multilingual lexical dictionaries and reviewed semantic language bindings, separate from KQ/KP identity.",
+      "fr": "Dictionnaires lexicaux multilingues et liaisons sémantiques-linguistiques révisées, séparés de l’identité KQ/KP."
+    },
+    "repo:Rejean-McCormick/initkoa-docs": {
+      "en": "MkDocs documentation portal aggregating approved owner wiki and final-system read-only documentation.",
+      "fr": "Portail documentaire MkDocs regroupant les wikis approuvés des propriétaires et la documentation du système cible en lecture seule."
+    },
+    "repo:Rejean-McCormick/kOA-Digital-Ecosystem": {
+      "en": "C0 coordination, final-system design, evidence and contract traceability; no product state authority.",
+      "fr": "Coordination C0, conception du système cible et traçabilité des preuves et des contrats ; aucune autorité sur l’état des produits."
+    },
+    "repo:Rejean-McCormick/kOA-Linux-Koali": {
+      "en": "Platform profiles, release admission, runtime policies and host-specific deployment authorization.",
+      "fr": "Profils de plateforme, admission des versions, politiques d’exécution et autorisations de déploiement propres aux hôtes."
+    },
+    "repo:Rejean-McCormick/kristal-public": {
+      "en": "Authorized immutable public knowledge collection and read release hosting.",
+      "fr": "Collection publique de connaissances immuables et hébergement des versions de lecture autorisées."
+    }
+  },
+  "paths": {
+    "path:decision": {
+      "title": {
+        "en": "Decision → Work → Return",
+        "fr": "Décision → Travail → Retour"
+      },
+      "description": {
+        "en": "A civic decision is delivered to Orgo; results return without merging the two owners’ states.",
+        "fr": "Une décision civique est transmise à Orgo; ses résultats reviennent sans fusionner les états des deux propriétaires."
+      }
+    },
+    "path:knowledge": {
+      "title": {
+        "en": "Sources → Kristal → Reading",
+        "fr": "Sources → Kristal → Lecture"
+      },
+      "description": {
+        "en": "Source evidence and references cross separate ownership boundaries before being read in an authorized context.",
+        "fr": "Des sources et des références traversent des frontières distinctes avant d’être lues dans un contexte autorisé."
+      }
+    },
+    "path:publication": {
+      "title": {
+        "en": "Knowledge → Publication",
+        "fr": "Connaissance → Publication"
+      },
+      "description": {
+        "en": "An authorized selection feeds editorial composition; language realization remains an independent optional input.",
+        "fr": "Une sélection autorisée alimente une composition éditoriale; la réalisation linguistique demeure une entrée facultative indépendante."
+      }
+    },
+    "path:koali": {
+      "title": {
+        "en": "Koali → Ecosystem → UCKK",
+        "fr": "Koali → Écosystème → UCKK"
+      },
+      "description": {
+        "en": "Koali brings autonomous systems together; an approved resource may be published to UCKK through explicit governed exchange, preserving evidence, rights and receipts. This is a composition path, not a monolith or automatically qualified publication.",
+        "fr": "Koali articule des systèmes autonomes; une ressource approuvée peut être publiée vers UCKK par un échange explicite, avec preuves, droits et retour. Ce chemin est un scénario de composition, pas un monolithe ni une publication automatiquement qualifiée."
+      }
+    }
+  },
+  "chains": {
+    "chain:FC-01": {
+      "title": {
+        "en": "Bounded research and noncanonical acquisition",
+        "fr": "Recherche à portée définie et acquisition non canonique"
+      },
+      "description": {
+        "en": "A reviewed source/candidate batch with provenance and exact export digest",
+        "fr": "Lot révisé de sources et de candidats, avec provenance et empreinte d’export exacte."
+      }
+    },
+    "chain:FC-02": {
+      "title": {
+        "en": "Durable source, snapshot and representation custody",
+        "fr": "Conservation durable des sources, instantanés et représentations"
+      },
+      "description": {
+        "en": "Custody receipt and immutable source/snapshot/representation references under library ACL",
+        "fr": "Reçu de conservation et références immuables des sources, instantanés et représentations, selon les droits d’accès de la bibliothèque."
+      }
+    },
+    "chain:FC-03": {
+      "title": {
+        "en": "Mapping, reviewed external alignment and lexicon",
+        "fr": "Correspondances, alignement externe révisé et lexique"
+      },
+      "description": {
+        "en": "Versioned reversible mapping proposal, lexical catalog and explicit approval state",
+        "fr": "Proposition de correspondance versionnée et réversible, catalogue lexical et état d’approbation explicite."
+      }
+    },
+    "chain:FC-04": {
+      "title": {
+        "en": "Canonical Kristal authoring and conformance",
+        "fr": "Création canonique de Kristals et conformité"
+      },
+      "description": {
+        "en": "Validated local Kristal state and reproducible candidate build, not a public release",
+        "fr": "État Kristal local validé et construction reproductible d’un candidat, non une publication publique."
+      }
+    },
+    "chain:FC-05": {
+      "title": {
+        "en": "Independent qualification and immutable knowledge publication",
+        "fr": "Qualification indépendante et publication immuable de connaissances"
+      },
+      "description": {
+        "en": "Immutable authorized release reference or an explicit denial, with qualification and publication receipts separate",
+        "fr": "Référence immuable d’une version autorisée ou refus explicite, avec reçus distincts de qualification et de publication."
+      }
+    },
+    "chain:FC-06": {
+      "title": {
+        "en": "Read-only knowledge consumers and context views",
+        "fr": "Consommation en lecture seule des connaissances et vues de contexte"
+      },
+      "description": {
+        "en": "Provenance-preserving rebuildable read view, context pack or encyclopedia navigation without canonical write",
+        "fr": "Vue de lecture, pack de contexte ou navigation encyclopédique reconstructibles, préservant la provenance sans écriture canonique."
+      }
+    },
+    "chain:FC-07": {
+      "title": {
+        "en": "Civic participation and finalized decisions",
+        "fr": "Participation civique et décisions finalisées"
+      },
+      "description": {
+        "en": "Finalized owner DecisionRecord with legitimacy and accountable follow-up reference",
+        "fr": "DecisionRecord finalisé par son propriétaire, avec légitimité et référence de suivi responsable."
+      }
+    },
+    "chain:FC-08": {
+      "title": {
+        "en": "Durable operational execution and accountability",
+        "fr": "Exécution opérationnelle durable et reddition de comptes"
+      },
+      "description": {
+        "en": "Receiver-owned Case/Task and reconciled terminal effects; optional civic accountability",
+        "fr": "Dossiers et tâches sous l’autorité du destinataire, effets terminaux rapprochés ; reddition de comptes civique facultative."
+      }
+    },
+    "chain:FC-09": {
+      "title": {
+        "en": "World and Universe context releases",
+        "fr": "Versions des contextes Worlds et Universes"
+      },
+      "description": {
+        "en": "Approved owner WorldRelease with active context reference and safe rollback",
+        "fr": "WorldRelease approuvée par son propriétaire, avec référence du contexte actif et retour arrière sûr."
+      }
+    },
+    "chain:FC-10": {
+      "title": {
+        "en": "Pedagogical situations, plans and supervised missions",
+        "fr": "Situations pédagogiques, plans et missions supervisées"
+      },
+      "description": {
+        "en": "Reviewed learning plan, simulated capsule or separately approved real-work intent",
+        "fr": "Plan d’apprentissage révisé, capsule simulée ou intention de travail réel approuvée séparément."
+      }
+    },
+    "chain:FC-11": {
+      "title": {
+        "en": "Neutral education engine and institutional projections",
+        "fr": "Moteur éducatif neutre et projections institutionnelles"
+      },
+      "description": {
+        "en": "Rebuildable learning experience and permissioned Moodle/institution receipt",
+        "fr": "Expérience d’apprentissage reconstructible et reçu institutionnel ou Moodle soumis aux permissions."
+      }
+    },
+    "chain:FC-12": {
+      "title": {
+        "en": "Faithful multilingual realization and grammar runtime",
+        "fr": "Réalisation multilingue fidèle et environnement grammatical"
+      },
+      "description": {
+        "en": "Faithful language realization with RuntimeSet/locale trace or an explicit missing-language verdict",
+        "fr": "Réalisation linguistique fidèle avec trace de l’ensemble d’exécution et de la langue, ou constat explicite de langue indisponible."
+      }
+    },
+    "chain:FC-13": {
+      "title": {
+        "en": "Editorial documents and reviewed multilingual publication",
+        "fr": "Documents éditoriaux et publication multilingue révisée"
+      },
+      "description": {
+        "en": "Reviewed accessible editorial artifact with version, provenance and publication approval",
+        "fr": "Artefact éditorial accessible et révisé, avec version, provenance et approbation de publication."
+      }
+    },
+    "chain:FC-14": {
+      "title": {
+        "en": "Scoped identity, policy and actual enforcement",
+        "fr": "Identité à portée définie, politiques et application effective"
+      },
+      "description": {
+        "en": "Bound allow/deny decision and separate effect-point enforcement receipt",
+        "fr": "Décision d’autorisation ou de refus liée à sa portée, et reçu distinct du point d’application de l’effet."
+      }
+    },
+    "chain:FC-15": {
+      "title": {
+        "en": "Bounded agentic planning and approved owner effects",
+        "fr": "Planification d’agents encadrée et effets propriétaires approuvés"
+      },
+      "description": {
+        "en": "Inspectible plan, approved typed external request and terminal owner receipt when relevant",
+        "fr": "Plan inspectable, demande externe typée et approuvée, et reçu terminal du propriétaire lorsqu’il est pertinent."
+      }
+    },
+    "chain:FC-16": {
+      "title": {
+        "en": "Build, runtime admission, deploy and rollback",
+        "fr": "Construction, admission à l’exécution, déploiement et retour arrière"
+      },
+      "description": {
+        "en": "Measured host lifecycle and recovery receipt distinct from content publication and UI activation",
+        "fr": "Cycle de vie mesuré de l’hôte et reçu de récupération, distincts de la publication du contenu et de l’activation de l’interface."
+      }
+    },
+    "chain:FC-17": {
+      "title": {
+        "en": "Optional Koali Space app navigation",
+        "fr": "Navigation facultative des applications dans Koali Spaces"
+      },
+      "description": {
+        "en": "Admitted, accessible product surface with honest ready/degraded state",
+        "fr": "Surface produit admise et accessible, avec état prêt ou dégradé déclaré fidèlement."
+      }
+    },
+    "chain:FC-18": {
+      "title": {
+        "en": "Independent diagnostics and time-scoped evidence",
+        "fr": "Diagnostics indépendants et preuves à portée temporelle"
+      },
+      "description": {
+        "en": "Scoped diagnostic verdict and safe evidence metadata, not a release or deploy permission",
+        "fr": "Verdict diagnostique circonscrit et métadonnées de preuve sûres, non une permission de version ou de déploiement."
+      }
+    },
+    "chain:FC-19": {
+      "title": {
+        "en": "Portable integrity packages and static reading",
+        "fr": "Paquets portables à intégrité vérifiée et lecture statique"
+      },
+      "description": {
+        "en": "Verified offline package with manifest, read-only import and versioned rollback path",
+        "fr": "Paquet hors ligne vérifié par manifeste, import en lecture seule et retour arrière versionné."
+      }
+    },
+    "chain:FC-20": {
+      "title": {
+        "en": "Medical knowledge under separate safety governance",
+        "fr": "Connaissance médicale sous gouvernance de sécurité distincte"
+      },
+      "description": {
+        "en": "Scoped informational or domain pathway feature subject to clinical/privacy policies",
+        "fr": "Fonctionnalité informationnelle ou parcours de domaine à portée définie, soumis aux politiques cliniques et de confidentialité."
+      }
+    },
+    "chain:FC-21": {
+      "title": {
+        "en": "Licensed characters, palettes and educational media",
+        "fr": "Personnages, palettes et médias pédagogiques sous licence"
+      },
+      "description": {
+        "en": "Versioned attributable media with reviewed rights and optional content-pack reference",
+        "fr": "Média versionné et attribuable, avec droits révisés et référence facultative au lot de contenus."
+      }
+    },
+    "chain:FC-22": {
+      "title": {
+        "en": "Public discovery, docs portal and explanatory scenarios",
+        "fr": "Découverte publique, portail documentaire et scénarios explicatifs"
+      },
+      "description": {
+        "en": "Accessible dated public page linking to canonical owner and accurately classified functional requirements",
+        "fr": "Page publique accessible et datée, liée au propriétaire canonique et aux exigences fonctionnelles correctement classifiées."
+      }
+    },
+    "chain:FC-23": {
+      "title": {
+        "en": "Typed owner-to-owner and third-party exchange",
+        "fr": "Échanges typés entre propriétaires et avec des tiers"
+      },
+      "description": {
+        "en": "Receiver-owned admission and terminal effect receipt, or an explicit rejection",
+        "fr": "Admission et reçu d’effet terminal sous l’autorité du destinataire, ou rejet explicite."
+      }
+    },
+    "chain:FC-24": {
+      "title": {
+        "en": "Observability, incident containment and owner recovery",
+        "fr": "Observabilité, confinement des incidents et récupération par le propriétaire"
+      },
+      "description": {
+        "en": "Owner-scoped incident trace, recovered or openly degraded state and accurate public-safe status",
+        "fr": "Trace d’incident à portée propriétaire, état rétabli ou ouvertement dégradé, et statut public exact."
+      }
+    }
+  }
+}

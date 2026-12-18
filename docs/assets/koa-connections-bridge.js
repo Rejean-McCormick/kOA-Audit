@@ -1,31 +1,33 @@
-/* Optional, nonintrusive contextual backlink for the public audit application profile. */
+/* Language-preserving contextual backlink from the public Audit graph. */
 (() => {
   'use strict';
-  const appData = fetch('data/koa-connections.json', { cache:'no-store' }).then(r=>r.ok?r.json():null).catch(()=>null);
-  const language = () => document.documentElement.lang === 'en' ? 'en' : 'fr';
-  const links = document.querySelectorAll('a[data-koa-connections-link]');
-  links.forEach(link => link.addEventListener('click',()=>{
-    link.href = `connections.html?lang=${language()}`;
-  }));
+  const appData=fetch('data/koa-connections.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const language=()=>document.documentElement.lang==='en'?'en':'fr';
+  const home=['127.0.0.1','localhost','[::1]'].includes(location.hostname)?'http://127.0.0.1:21120':'https://initkoa.org';
+  const updateLinks=()=>document.querySelectorAll('a[data-koa-connections-link]').forEach(a=>{
+    a.href='connections.html?lang='+language();
+  });
+  updateLinks();
+  window.addEventListener('koa:languagechange',updateLinks);
   appData.then(data=>{
-    if (!data || !Array.isArray(data.repositories)) return;
-    const detail = document.getElementById('detail');
-    if (!detail) return;
-    const apply = () => {
-      const heading=detail.querySelector('h3');
-      const actions=detail.querySelector('.detail-links');
-      if (!heading || !actions || actions.querySelector('[data-koa-context]')) return;
+    if(!data||!Array.isArray(data.repositories))return;
+    const detail=document.getElementById('detail');
+    if(!detail)return;
+    const apply=()=>{
+      const heading=detail.querySelector('h3'),actions=detail.querySelector('.detail-links');
+      if(!heading||!actions)return;
       const name=heading.textContent.trim().toLowerCase();
-      const repo=data.repositories.find(r=>r.name.toLowerCase()===name || r.audit_slug?.toLowerCase()===name);
-      if (!repo) return;
-      const a=document.createElement('a');
-      a.href=`https://initkoa.org/connections?repo=${encodeURIComponent(repo.name)}`;
-      a.target='_blank';a.rel='noopener noreferrer';a.className='secondary-link';
-      a.dataset.koaContext='true';
-      a.textContent=language()==='en'?'↗ Explore context in The kOA Initiative':'↗ Explorer le contexte dans The kOA Initiative';
-      actions.append(a);
+      const repo=data.repositories.find(r=>r.name.toLowerCase()===name||r.audit_slug?.toLowerCase()===name);
+      let a=actions.querySelector('[data-koa-context]');
+      if(!repo){a?.remove();return;}
+      if(!a){a=document.createElement('a');a.target='_blank';a.rel='noopener noreferrer';a.className='secondary-link';a.dataset.koaContext='true';actions.append(a);}
+      const url=home+(language()==='fr'?'/fr/connections':'/connections')+'?'+new URLSearchParams({type:'applications',q:repo.name});
+      const label=language()==='en'?'↗ Explore context in The kOA Initiative':'↗ Explorer le contexte dans The kOA Initiative';
+      if(a.href!==url)a.href=url;
+      if(a.textContent!==label)a.textContent=label;
     };
-    const observer=new MutationObserver(apply);observer.observe(detail,{childList:true,subtree:true});
+    new MutationObserver(apply).observe(detail,{childList:true,subtree:true});
+    window.addEventListener('koa:languagechange',apply);
     apply();
   });
 })();

@@ -1,0 +1,3 @@
+.bridge-related-button{display:inline-flex;align-self:flex-start;background:var(--panel);color:var(--text);font:inherit;font-size:.85rem;border:1px solid var(--border);border-radius:.5rem;padding:.4rem .65rem;margin-top:.7rem;cursor:pointer}
+#bridge-selection:not(:empty){display:flex;align-items:center;gap:1rem;padding:.65rem .8rem;margin:.5rem 0;border:1px solid var(--border);border-radius:.5rem}
+#bridge-selection .bridge-related-button{margin-top:0}

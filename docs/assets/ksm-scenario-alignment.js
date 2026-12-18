@@ -33,6 +33,8 @@
     const links=node('div','ksma-links');
     links.append(anchor(local?t('Voir dans Mosaic local','Open local Mosaic'):t('Voir le scénario','View scenario'),publicURL(w,local)));
     if(local)links.append(anchor(t('Mosaic public','Public Mosaic'),publicURL(w)));
+    const initiative=(local?'http://127.0.0.1:21120':'https://initkoa.org')+(lang()==='fr'?'/fr/connections':'/connections')+'?type=worlds&world='+encodeURIComponent(w.world_key);
+    links.append(anchor(t('Connexions initkOA','initkOA Connections'),initiative));
     el.append(links);return el;
   }
   function heading(holder,title){
