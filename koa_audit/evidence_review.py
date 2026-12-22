@@ -197,7 +197,7 @@ def _page(title: str, content: str) -> str:
             '.actions a{display:inline-block;margin:5px 9px 5px 0}.track{height:9px;background:#e0ebe8;border-radius:8px;overflow:hidden}'
             '.fill{height:100%;background:#1e6864}table{border-collapse:collapse;width:100%;background:white}'
             'th,td{padding:11px;border-bottom:1px solid #e1eae8;text-align:left}'
-            '</style></head><body><header><strong>kOA · REVUE HISTORIQUE PRIVÉE</strong>'
+            '</style></head><body><header><strong><a href="http://127.0.0.1:47653/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Wormhole" title="Ouvrir Wormhole">kOA</a> · REVUE HISTORIQUE PRIVÉE</strong>'
             '<nav><a href="/index.html">Centre de pilotage</a><a href="/local/review">49 applications</a>'
             '<a href="/local/campaigns">Campagnes</a></nav></header>'+content+'</body></html>')
 

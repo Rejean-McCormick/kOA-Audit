@@ -938,7 +938,7 @@ def render_local_page(route: str, store: Path | None = None) -> str:
     def page(title: str, body: str) -> str:
         return ("<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' "
                 "content='width=device-width,initial-scale=1'><title>"+escape(title)+" · kOA</title>"+css+
-                "</head><body><header><a href='/index.html'>← Carte des applications</a>"
+                "</head><body><header><a href='http://127.0.0.1:47653/' target='_blank' rel='noopener noreferrer' aria-label='Ouvrir Wormhole' title='Ouvrir Wormhole'><strong>kOA</strong></a><a href='/index.html'>← Carte des applications</a>"
                 "<a href='/local/campaigns'>Campagnes de conformité</a>"
                 "<span class='chip'>Données privées · PC local seulement</span></header><main>"+body+"</main></body></html>")
     parts = route.strip("/").split("/")

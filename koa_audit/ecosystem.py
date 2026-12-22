@@ -156,7 +156,7 @@ def _profile_html(repo: dict) -> str:
     title=_e(repo['name'])
     back=f"../index.html?app={quote(repo['slug'],safe='')}#apps"
     return f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Engineering Profile — {title}</title>
-<link rel="stylesheet" href="../assets/profile-report.css"></head><body><header><a href="{back}">← Retour à la carte kOA</a><span>kOA · ENGINEERING PROFILE</span></header>
+<link rel="stylesheet" href="../assets/profile-report.css"></head><body><header><a href="http://127.0.0.1:47653/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Wormhole" title="Ouvrir Wormhole"><strong>kOA</strong></a><a href="{back}">← Retour à la carte kOA</a><span>ENGINEERING PROFILE</span></header>
 <main><div class="eyebrow">RAPPORT D'INGÉNIERIE · SNAPSHOT</div><h1>{title}</h1><p class="lead">Mesures déterministes issues d'un instantané fourni. Ce rapport public reprend les données autorisées du profil complet, sans chemins de fichiers ni contenu source.</p>
 <div class="info"><span>Source : {_e(data['source_model'])}</span><span>Capture (heure locale de l’index, fuseau non indiqué) : {_e(data['snapshot_index_date'] or 'Non précisée')}</span><span>Tests exécutés : non</span><span>Complexité cyclomatique : non mesurée</span></div>
 <section><h2>Surface d’ingénierie</h2><table>{rows}</table></section><section><h2>Langages</h2><table>{languages}</table><p>« Lignes non vides » n’est pas une mesure de code pur et peut inclure des commentaires.</p></section>

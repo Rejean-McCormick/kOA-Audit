@@ -183,8 +183,8 @@ class _NoConsolePreviewHandler(http.server.SimpleHTTPRequestHandler):
                            "<meta name='viewport' content='width=device-width,initial-scale=1'>"
                            "<title>Engineering Profile · " + html.escape(slug) + "</title>"
                            "<link rel='stylesheet' href='/assets/profile-report.css'></head>"
-                           "<body><header><a href='/index.html?app=" + slug + "#apps'>← Revenir à la carte</a>"
-                           "<span>kOA · PROFIL ORIGINAL LOCAL</span></header><main>"
+                           "<body><header><a href='http://127.0.0.1:47653/' target='_blank' rel='noopener noreferrer' aria-label='Ouvrir Wormhole' title='Ouvrir Wormhole'><strong>kOA</strong></a><a href='/index.html?app=" + slug + "#apps'>← Revenir à la carte</a>"
+                           "<span>PROFIL ORIGINAL LOCAL</span></header><main>"
                            "<h1>Engineering Profile — " + html.escape(slug) + "</h1>"
                            "<p class='lead'>Profil Markdown original, consultable localement. "
                            "Ce document et son contenu ne sont pas publiés sur GitHub Pages.</p>"
@@ -448,7 +448,11 @@ class AuditLauncher:
         outer.pack(fill="both", expand=True)
         header = ttk.Frame(outer)
         header.pack(fill="x", pady=(0, 10))
-        ttk.Label(header, text="kOA  /  Centre de pilotage", style="Title.TLabel").pack(anchor="w")
+        ttk.Button(
+            header, text="kOA · Ouvrir Wormhole", takefocus=True,
+            command=lambda: webbrowser.open_new_tab("http://127.0.0.1:47653/"),
+        ).pack(side="left", padx=(0, 12))
+        ttk.Label(header, text="Centre de pilotage", style="Title.TLabel").pack(anchor="w")
         ttk.Label(header, text="Carte des 49 dépôts · Engineering Profiles cliquables · qualification par preuve · audit local optionnel",
                   style="Muted.TLabel").pack(anchor="w", pady=(3, 0))
 
