@@ -35,4 +35,4 @@ The previous Konnaxion measurements from September remain separate as historical
 
 A heuristic signal count can help prioritize review, but **0 signals ≠ 0 vulnerabilities** and **many signals ≠ poor code**. An application may be large and well tested yet have more potential matches due to its code volume. Treat security, architecture, complexity, testing, and feature completion as **different dimensions**.
 
-For a decision about an individual practice, use [Repository Profiles and Checklist](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Repository-Profiles-and-Checklist).
+For a decision about an individual practice, use [Repository Profiles and Checklist](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Repository-Profiles-and-Checklist).

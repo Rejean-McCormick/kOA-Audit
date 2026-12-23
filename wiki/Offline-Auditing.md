@@ -28,7 +28,7 @@ The scanner records filenames, paths, line numbers, rule IDs, and limited metada
 | `PARTIAL` | Parts of the working tree could not be fully inspected |
 | `NOT_DETERMINED` / `NOT_PERFORMED_OFFLINE` | This audit did not establish the answer |
 
-These are **observation statuses**, never release/security approval. For a real finding, use [Triage and Evidence](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Triage-and-Evidence).
+These are **observation statuses**, never release/security approval. For a real finding, use [Triage and Evidence](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Triage-and-Evidence).
 
 ## Outputs
 

@@ -15,7 +15,7 @@
 
 ## Public dashboard / Tableau de bord public
 
-**[Open the kOA Graph home dashboard / Ouvrir l’accueil de kOA Graph](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** — official GitHub Pages entry point for the public application directory, graph and dated documentation. Public information is limited to published, evidence-scoped content; private local assessments and campaign records are not exposed.
+**[Open the kOA Graph home dashboard / Ouvrir l’accueil de kOA Graph](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations)** — official GitHub Pages entry point for the public application directory, graph and dated documentation. Public information is limited to published, evidence-scoped content; private local assessments and campaign records are not exposed.
 
 
 ## v0.22.0 — Private bridge with Diagnostic du kOA Digital Ecosystem
@@ -359,3 +359,7 @@ The local dashboard automatically recognises the ten verified documentary stage 
 ## A18 — Private qualification readiness
 
 The local observatory accepts an explicitly confirmed minimized readiness projection from kOADiag. It remains historical, PARTIAL / NOT_EVALUATED; no green or E2E certification. See [A18 private readiness observatory](docs/ALIGNMENT-OBSERVATORY-A18.md).
+
+<!-- koa-public-audit-links:begin -->
+**Public audit / Audit public** — [Validations / Validation dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations) · [Dernier audit / Latest audit](https://rejean-mccormick.github.io/kOA-Graph/audits/latest/)
+<!-- koa-public-audit-links:end -->

@@ -45,4 +45,4 @@ Offline mode can only inspect local configuration, not platform alert status. Th
 
 ## GitHub Wiki is not showing the new pages
 
-The Wiki and Pages are separate. Saving files under `wiki/` in the main repo does **not** publish them into the GitHub Wiki. Follow [Wiki Publishing](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Wiki-Publishing).
+The Wiki and Pages are separate. Saving files under `wiki/` in the main repo does **not** publish them into the GitHub Wiki. Follow [Wiki Publishing](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Wiki-Publishing).

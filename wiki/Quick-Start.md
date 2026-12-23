@@ -41,4 +41,4 @@ Use the **Verification + ZIP** tab if you already have a report and need to vali
 
 ## If the launcher stays invisible
 
-Run `DIAGNOSTIC_LAUNCHER.cmd` in the extracted folder. See [Troubleshooting](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Troubleshooting).
+Run `DIAGNOSTIC_LAUNCHER.cmd` in the extracted folder. See [Troubleshooting](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Troubleshooting).

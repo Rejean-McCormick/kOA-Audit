@@ -60,7 +60,7 @@ This is separate from the extracted app and survives reinstalling the ZIP. Back 
 
 ## How this connects to the audit
 
-If you select an existing `audit.json` in the dashboard tab, the profiles view can display that repository's last observed status, file counts, and findings. It does **not** rerun the scan or infer pattern compliance. See [Offline Auditing](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Offline-Auditing) for status interpretation.
+If you select an existing `audit.json` in the dashboard tab, the profiles view can display that repository's last observed status, file counts, and findings. It does **not** rerun the scan or infer pattern compliance. See [Offline Auditing](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Offline-Auditing) for status interpretation.
 
 ## Qualification stages are independent of the 86 practices
 

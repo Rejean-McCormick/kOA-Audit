@@ -8,16 +8,16 @@ The application provides **offline, read-only observation** of a reference inven
 
 | Goal | Guide |
 | --- | --- |
-| Open the app on Windows | [Quick Start](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Quick-Start) |
-| Find and inspect local repositories | [Offline Auditing](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Offline-Auditing) |
-| Interpret an audit finding | [Triage and Evidence](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Triage-and-Evidence) |
-| Track engineering and security profiles | [Repository Profiles and Checklist](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Repository-Profiles-and-Checklist) |
-| View and publish aggregate metrics | [Dashboard and Publishing](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Dashboard-and-Publishing) |
-| Import previous kOA diagnostics | [Historical Diagnostics](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Historical-Diagnostics) |
-| Understand boundaries and formats | [Architecture and Trust Boundaries](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Architecture-and-Trust-Boundaries) |
-| Use command-line functions | [CLI Reference](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/CLI-Reference) |
-| Fix launch or preview problems | [Troubleshooting](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Troubleshooting) |
-| Publish these wiki pages | [Wiki Publishing](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Wiki-Publishing) |
+| Open the app on Windows | [Quick Start](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Quick-Start) |
+| Find and inspect local repositories | [Offline Auditing](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Offline-Auditing) |
+| Interpret an audit finding | [Triage and Evidence](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Triage-and-Evidence) |
+| Track engineering and security profiles | [Repository Profiles and Checklist](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Repository-Profiles-and-Checklist) |
+| View and publish aggregate metrics | [Dashboard and Publishing](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Dashboard-and-Publishing) |
+| Import previous kOA diagnostics | [Historical Diagnostics](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Historical-Diagnostics) |
+| Understand boundaries and formats | [Architecture and Trust Boundaries](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Architecture-and-Trust-Boundaries) |
+| Use command-line functions | [CLI Reference](https://github.com/Rejean-McCormick/kOA-Audit/wiki/CLI-Reference) |
+| Fix launch or preview problems | [Troubleshooting](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Troubleshooting) |
+| Publish these wiki pages | [Wiki Publishing](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Wiki-Publishing) |
 
 ## The central principle
 
@@ -33,4 +33,8 @@ The application provides **offline, read-only observation** of a reference inven
 - Windows desktop launcher: `kOA_GitHub_Audit_Launcher.pyw`.
 - Browser dashboard: `docs/index.html` (logo and `#1e6864` brand color).
 
-The [README](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/blob/main/README.md) provides the short overview. This Wiki is the detailed user and maintainer reference.
+The [README](https://github.com/Rejean-McCormick/kOA-Audit/blob/main/README.md) provides the short overview. This Wiki is the detailed user and maintainer reference.
+
+<!-- koa-public-audit-links:begin -->
+**Public audit / Audit public** — [Validations / Validation dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations) · [Dernier audit / Latest audit](https://rejean-mccormick.github.io/kOA-Graph/audits/latest/)
+<!-- koa-public-audit-links:end -->

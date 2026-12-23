@@ -7,7 +7,7 @@
 3. Dans PowerShell, vérifier `git --version`, `gh --version` puis `gh auth status`. Si GitHub CLI est absent : `winget install --id GitHub.cli -e`, rouvrir PowerShell puis `gh auth login`. Git doit aussi être authentifié pour pousser sur le dépôt d'audit. Le compte doit avoir les droits Git et Actions nécessaires.
 4. Lancer `kOA_GitHub_Audit_Launcher.pyw`. Dans Outils avancés → Audit local, vérifier la racine (`C:\mycode` si applicable), la profondeur, Dépôts max = 0 et le dossier des rapports (sous `reports/`).
 5. Cliquer **Scanner, actualiser et publier** et confirmer. Le même bouton existe sous Sources et publication.
-6. Vérifier le workflow sur https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/actions ; approuver si demandé. Après succès, actualiser https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/observations.html avec Ctrl+F5.
+6. Vérifier le workflow sur https://github.com/Rejean-McCormick/kOA-Audit/actions ; approuver si demandé. Après succès, actualiser https://rejean-mccormick.github.io/kOA-Graph/observations.html avec Ctrl+F5.
 
 ## Périmètre
 

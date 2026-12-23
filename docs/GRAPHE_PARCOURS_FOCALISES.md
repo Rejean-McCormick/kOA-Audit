@@ -27,7 +27,7 @@ Ce sont des statuts **de relation**, pas des certificats globaux d'application.
 2. Pousser ce dépôt, puis installer/pousser le code de lecture dans **kOA-Digital-Ecosystem-GitHub-Audit**.
 3. Exécuter **kOA Graph - publication datee FR EN** avec :
    `mode=selected`, `repositories=kOA-Digital-Ecosystem`, `preview_only=false`.
-4. Ouvrir `https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie`.
+4. Ouvrir `https://rejean-mccormick.github.io/kOA-Graph/index.html#cartographie`.
 
 **Ne pas choisir `republish` pour une première activation** : ce mode ne
 recollecte pas le nouveau fichier source. Les autres dépôts conservent leurs
