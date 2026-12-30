@@ -1,0 +1,263 @@
+{
+  "format": "koa.audit.quality-policy.v1",
+  "repositories": {
+    "kOA-Audit": {
+      "required_paths": [],
+      "forbidden_imports": [],
+      "json_invariants": []
+    },
+    "kOA-Graph": {
+      "required_paths": [],
+      "forbidden_imports": [],
+      "json_invariants": []
+    },
+    "kOA-Digital-Ecosystem": {
+      "required_paths": [],
+      "forbidden_imports": [],
+      "json_invariants": []
+    },
+    "kOADiag": {
+      "required_paths": [],
+      "forbidden_imports": [],
+      "json_invariants": []
+    },
+    "kOA-Doc-Server": {
+      "required_paths": [],
+      "forbidden_imports": [],
+      "json_invariants": []
+    },
+    "HomePage-initkoa.org": {
+      "required_paths": [],
+      "forbidden_imports": [],
+      "json_invariants": []
+    },
+    "Koali-Scenario-Mosaic": {
+      "required_paths": [],
+      "forbidden_imports": [],
+      "json_invariants": []
+    },
+    "Kristal-Manager": {
+      "required_paths": [],
+      "forbidden_imports": [],
+      "json_invariants": []
+    },
+    "kOA-Wormhole": {
+      "required_paths": [],
+      "forbidden_imports": [],
+      "json_invariants": []
+    }
+  },
+  "cross_repository": [],
+  "cases": [
+    {
+      "repo": "kOA-Audit",
+      "id": "python-coverage",
+      "axis": "coverage",
+      "enabled": false,
+      "mode": "coverage",
+      "executable": "python",
+      "source": "koa_audit",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ],
+      "timeout_seconds": 600,
+      "expected_exit": 0,
+      "min_tests": 1
+    },
+    {
+      "repo": "kOA-Graph",
+      "id": "python-coverage",
+      "axis": "coverage",
+      "enabled": false,
+      "mode": "coverage",
+      "executable": "python",
+      "source": "koa_graph",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ],
+      "timeout_seconds": 600,
+      "expected_exit": 0,
+      "min_tests": 1
+    },
+    {
+      "repo": "kOA-Digital-Ecosystem",
+      "id": "python-coverage",
+      "axis": "coverage",
+      "enabled": false,
+      "mode": "coverage",
+      "executable": "python",
+      "source": ".",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ],
+      "timeout_seconds": 600,
+      "expected_exit": 0,
+      "min_tests": 1
+    },
+    {
+      "repo": "kOADiag",
+      "id": "python-coverage",
+      "axis": "coverage",
+      "enabled": false,
+      "mode": "coverage",
+      "executable": "python",
+      "source": ".",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ],
+      "timeout_seconds": 600,
+      "expected_exit": 0,
+      "min_tests": 1
+    },
+    {
+      "repo": "kOA-Doc-Server",
+      "id": "python-coverage",
+      "axis": "coverage",
+      "enabled": false,
+      "mode": "coverage",
+      "executable": "python",
+      "source": "koa_docserver",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ],
+      "timeout_seconds": 600,
+      "expected_exit": 0,
+      "min_tests": 1
+    },
+    {
+      "repo": "kOA-Wormhole",
+      "id": "python-coverage",
+      "axis": "coverage",
+      "enabled": false,
+      "mode": "coverage",
+      "executable": "python",
+      "source": ".",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ],
+      "timeout_seconds": 600,
+      "expected_exit": 0,
+      "min_tests": 1
+    },
+    {
+      "repo": "Kristal-Manager",
+      "id": "pytest-coverage-full-history",
+      "axis": "coverage",
+      "enabled": false,
+      "mode": "coverage",
+      "executable": "python",
+      "source": "kristal_manager",
+      "args": [
+        "-m",
+        "pytest",
+        "-q",
+        "tests"
+      ],
+      "timeout_seconds": 900,
+      "expected_exit": 0,
+      "min_tests": 1
+    },
+    {
+      "repo": "kOA-Graph",
+      "id": "graph-validation-timing",
+      "axis": "performance",
+      "enabled": false,
+      "mode": "benchmark",
+      "executable": "python",
+      "args": [
+        "-m",
+        "koa_graph.validate",
+        "docs"
+      ],
+      "repeats": 3,
+      "max_median_ms": null,
+      "timeout_seconds": 120,
+      "expected_exit": 0
+    },
+    {
+      "repo": "kOA-Graph",
+      "id": "graph-validation-python-network-fault",
+      "axis": "resilience",
+      "enabled": false,
+      "mode": "python_network_fault",
+      "executable": "python",
+      "args": [
+        "-m",
+        "koa_graph.validate",
+        "docs"
+      ],
+      "timeout_seconds": 120,
+      "expected_exit": 0
+    },
+    {
+      "repo": "kOA-Graph",
+      "id": "static-site-validation",
+      "axis": "operability",
+      "enabled": false,
+      "mode": "smoke",
+      "executable": "python",
+      "args": [
+        "-m",
+        "koa_graph.validate",
+        "docs"
+      ],
+      "timeout_seconds": 120,
+      "expected_exit": 0
+    },
+    {
+      "repo": "HomePage-initkoa.org",
+      "id": "frontend-test-entry-example",
+      "axis": "coverage",
+      "enabled": false,
+      "mode": "test",
+      "executable": "node",
+      "args": [
+        "--test"
+      ],
+      "timeout_seconds": 300,
+      "expected_exit": 0,
+      "note": "Example only; replace with verified actual test and coverage command. Node --test may discover zero tests.",
+      "min_tests": 1
+    },
+    {
+      "repo": "Koali-Scenario-Mosaic",
+      "id": "frontend-test-entry-example",
+      "axis": "coverage",
+      "enabled": false,
+      "mode": "test",
+      "executable": "node",
+      "args": [
+        "--test"
+      ],
+      "timeout_seconds": 300,
+      "expected_exit": 0,
+      "note": "Example only; replace with verified actual test and coverage command. Node --test may discover zero tests.",
+      "min_tests": 1
+    }
+  ],
+  "evidence_imports": []
+}

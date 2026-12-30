@@ -1,0 +1,26 @@
+rules:
+  - id: koa-python-dynamic-eval
+    languages: [python]
+    severity: WARNING
+    message: Review dynamic code evaluation and input provenance.
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: exec(...)
+  - id: koa-python-shell-true
+    languages: [python]
+    severity: WARNING
+    message: Review shell invocation and argument provenance.
+    patterns:
+      - pattern-either:
+          - pattern: subprocess.run(..., shell=True, ...)
+          - pattern: subprocess.Popen(..., shell=True, ...)
+  - id: koa-js-dynamic-eval
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: Review dynamic evaluation and trust boundary.
+    pattern: eval(...)
+  - id: koa-js-innerhtml
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: Review HTML insertion and sanitization; not necessarily a vulnerability.
+    pattern: $ELEMENT.innerHTML = $VALUE

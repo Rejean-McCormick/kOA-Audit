@@ -1,0 +1,15 @@
+{
+  "security": ["gitleaks", "semgrep", "trivy", "grype"],
+  "dependencies_and_inventory": ["syft", "trivy", "grype"],
+  "complexity_modularity": ["native", "dependency-cruiser"],
+  "exact_redundancy": ["native"],
+  "maintainability": ["native", "ruff", "sonar-import"],
+  "knowledge": ["native", "docs-human-review"],
+  "coverage": ["coverage-import", "test-evidence"],
+  "architecture_and_intentions": ["C0-contract-review", "dependency-cruiser", "human-ai-review"],
+  "resilience": ["fault-injection-evidence", "kOADiag"],
+  "performance": ["benchmark-evidence"],
+  "data_integrity": ["invariant-and-migration-evidence"],
+  "anomaly_closure": ["human-decision", "crystal-reference"],
+  "operability": ["restore-and-observability-evidence"]
+}
