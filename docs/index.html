@@ -8,6 +8,13 @@
 /* Sidebar cleanup — keep a single green logo in the header. */
 .rail > a.brand { display:none; }
 .rail { padding-top:18px; }
+/* Public GitHub Actions snapshot */
+.ci-summary{overflow-wrap:anywhere;margin:20px clamp(16px,3vw,54px) 0}
+.ci-summary summary{cursor:pointer;font-weight:650}
+.ci-summary li{margin:.35rem 0}
+.ci-summary code{white-space:nowrap}
+.ci-en,html[lang^="en"] .ci-fr{display:none}
+html[lang^="en"] .ci-en{display:inline}
 </style></head>
 <body>
 <div class="layout">
@@ -23,6 +30,10 @@
       <div class="topactions"><nav class="koa-bridge-toplinks" aria-label="Cross-site navigation" data-no-translate><a href="connections.html" data-koa-connections-link><span class="fr">Connexions</span><span class="en">Connections</span></a><a href="https://initkoa.org/initiative" target="_blank" rel="noopener noreferrer"><span class="fr">The kOA Initiative ↗</span><span class="en">The kOA Initiative ↗</span></a></nav><a class="small-button" href="publications/index.html">Publications / Releases</a><a class="small-button" href="validations.html">Qualifications / Test results</a><span id="publication-stamp" style="font-size:11px;color:#52756c"></span><div class="lang-switch" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true" title="Français">FR</button><button type="button" data-lang="en" aria-pressed="false" title="English">EN</button></div><span class="indicator"></span><span id="load-status">Chargement de l’inventaire</span><button class="small-button" id="refresh" type="button">↻ Actualiser</button></div>
     </header>
     <main>
+        <div class="koa-public-docs-notice ci-summary" data-no-translate>
+          <strong><span class="ci-fr">GitHub Actions · 14 réussites sur 14 contrôles vérifiés dans 10 dépôts</span><span class="ci-en" lang="en">GitHub Actions · 14 of 14 checks passed across 10 repositories</span></strong>
+          <div><span class="ci-fr">Relevé du 31 décembre 2026 à 15:05 UTC sur la branche main.</span><span class="ci-en" lang="en">Snapshot taken on December 31, 2026 at 15:05 UTC on the main branch.</span> <a href="https://rejean-mccormick.github.io/kOA-Graph/#github-actions"><span class="ci-fr">Voir les exécutions dans kOA-Graph</span><span class="ci-en" lang="en">View runs in kOA-Graph</span></a> · <a href="observations.html"><span class="ci-fr">Observations de l’audit</span><span class="ci-en" lang="en">Audit observations</span></a></div>
+        </div>
       <section class="validation-first section" data-workspace="validations" id="validations" aria-label="Validations vérifiables par application">
         <div class="heading"><div><div class="eyebrow">VALIDATIONS · PREUVES DATÉES</div><h1 class="validation-title">Fonctions, technologies <em>et preuves.</em></h1><p>Une fiche technique lisible : ce que le système permet de faire, comment il est construit, les tests définis et les validations réellement démontrées. Les contrôles vérifiés affichent simplement « ✓ Validé » et donnent accès à leur preuve.</p></div><div class="validation-live" id="validation-source">Connexion au registre local…</div></div>
         <div class="validation-metrics" id="validation-metrics" aria-live="polite"></div>
