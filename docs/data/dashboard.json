@@ -265,6 +265,68 @@
         "observed": 54,
         "unknown": 1
       }
+    },
+    {
+      "ambiguous": 4,
+      "at": "2026-12-31T15:13:14Z",
+      "controls": {
+        "codeql": 3,
+        "dependabot": 24,
+        "dependency_manifests": 131,
+        "workflows": 107
+      },
+      "coverage_truncated": false,
+      "declared": 49,
+      "discovered": 416,
+      "engineering_profiles": 12,
+      "findings": {
+        "LARGE_FILE_NOT_INSPECTED": 1515,
+        "PRIVATE_KEY_MATERIAL": 6,
+        "PYTHON_PICKLE_LOAD": 29,
+        "PYTHON_SHELL_TRUE": 25,
+        "PYTHON_SSL_VERIFY_DISABLED": 8,
+        "SENSITIVE_FILENAME": 16,
+        "WORKFLOW_UNPINNED_ACTION": 930
+      },
+      "flows": {
+        "inspected_bytes_mb": 787
+      },
+      "historical_records": 0,
+      "inventory_scanned": 45,
+      "missing": 0,
+      "mode": "LOCAL_OBSERVE",
+      "other_rule_categories": 2,
+      "quality": {
+        "clean": 164,
+        "heavy": 93,
+        "light": 70,
+        "moderate": 80
+      },
+      "scanned": 407,
+      "size": {
+        "bytes_inspected": 787361722,
+        "files_enumerated": 207608,
+        "files_inspected": 72144,
+        "median_repo_files": 80,
+        "size_buckets": {
+          "large": 58,
+          "medium": 66,
+          "micro": 242,
+          "xlarge": 41
+        }
+      },
+      "statuses": {
+        "INSPECTED_NO_PATTERN_MATCH": 160,
+        "OBSERVED_INFORMATIONAL": 38,
+        "PARTIAL": 200,
+        "REVIEW": 9,
+        "UNKNOWN": 0
+      },
+      "structuring": {
+        "initial": 318,
+        "structured": 67,
+        "tooled": 22
+      }
     }
   ]
 }
