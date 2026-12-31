@@ -313,8 +313,8 @@
     }
   ],
   "cross_repository": {
-    "run_id": "20261231T170131Z-9aef1fc0",
-    "ended_at": "2026-12-31T17:03:11+00:00",
+    "run_id": "20261231T205349Z-96355ba4",
+    "ended_at": "2026-12-31T20:55:00+00:00",
     "verdict": "PARTIAL",
     "version": "6.0.3",
     "repositories_present": 54,
@@ -322,7 +322,7 @@
     "routes_detected": 599,
     "relations": 85,
     "levels_consistent": 15,
-    "summary_sha256": "dbaf3355254cbe9fd7bb5ff48b48ea655bf9ab899f939b61aa46f88737752a35"
+    "summary_sha256": "a63465708ec6bff8ddd96d14701372b7842bc15320ca679777bcf7a354122753"
   },
   "additional_observations": [
     {

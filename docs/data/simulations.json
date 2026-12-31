@@ -417,18 +417,18 @@
     "trivy_repositories": 17
   },
   "diagnostic": {
-    "campaign": "20261231T170131Z-9aef1fc0",
+    "campaign": "20261231T205349Z-96355ba4",
     "checks": [
       {
         "flow": "Konnaxion→Orgo",
         "mode": "autonome",
-        "status": "REPONSE_NON_TERMINALE",
+        "status": "REVISION_INCOMPATIBLE",
         "verdict": "PARTIAL"
       },
       {
         "flow": "Orgo→Konnaxion",
         "mode": "autonome",
-        "status": "PAIRE_ATTESTEE_NON_E2E",
+        "status": "REVISION_INCOMPATIBLE",
         "verdict": "PARTIAL"
       },
       {
@@ -440,33 +440,105 @@
       {
         "flow": "Konnaxion→Orgo",
         "mode": "integre",
-        "status": "PARCOURS_DECLARE_NON_PROUVE",
-        "verdict": "PARTIAL"
+        "status": "PARCOURS_CORROBORE",
+        "verdict": "PASS"
       },
       {
         "flow": "Orgo→Konnaxion",
         "mode": "integre",
-        "status": "PARCOURS_DECLARE_NON_PROUVE",
-        "verdict": "PARTIAL"
+        "status": "PARCOURS_CORROBORE",
+        "verdict": "PASS"
       },
       {
         "flow": "journey",
         "mode": "integre",
-        "status": "PREUVES_INSUFFISANTES",
-        "verdict": "PARTIAL"
+        "status": "EVIDENCE_COMPLETE",
+        "verdict": "PASS"
       }
     ],
-    "ended": "2026-12-31T17:03:11+00:00",
-    "passed": 54,
-    "report": "https://github.com/Rejean-McCormick/kOADiag/blob/4346732/docs/observations/20261231T170131Z-9aef1fc0.md",
-    "revision": "4346732",
-    "runtime": {
-      "Konnaxion": "4128fd30473eab1ae002bcb888210539b98324cc",
-      "Orgo": "eab28748818803c3cfe56360f59eae36250fa809"
+    "closure": "VALIDATIONS_RESTANTES",
+    "ended": "2026-12-31T20:55:00+00:00",
+    "inventory": {
+      "complete": true,
+      "declared": 54,
+      "eligible_files": 23704,
+      "empty_repo_surfaces": 0,
+      "missing_repositories": [],
+      "oversized_files": 0,
+      "partial_repositories": [],
+      "present": 54,
+      "scan_scope": "code/configuration (hors dossiers exclus)",
+      "scanned_files": 23704,
+      "truncated": 0,
+      "unreadable_files": 0,
+      "unselected_files": 0
     },
-    "summary_sha256": "dbaf3355254cbe9fd7bb5ff48b48ea655bf9ab899f939b61aa46f88737752a35",
+    "levels": {
+      "BLOCKED": 0,
+      "CONFIG_ERROR": 0,
+      "ERROR": 0,
+      "FAIL": 0,
+      "INFRA_ERROR": 0,
+      "PARTIAL": 3,
+      "PASS": 2,
+      "SKIP": 3,
+      "WARN": 7
+    },
+    "observations": [
+      {
+        "attempts": 1,
+        "case": "archived",
+        "decision": "succeeded",
+        "impact": "succeeded",
+        "integrated_web": false,
+        "kit": "PASS",
+        "konnaxion": "dd885405521297dc443f6c3484667c997f77fbff",
+        "mode": "autonome",
+        "observations": 8,
+        "observed_at": "2026-12-31T20:46:26.000817+00:00",
+        "orgo_admission": "2fd06ec9cff1756b33e4c4e9517ed53b214ec38b",
+        "orgo_final": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
+        "receipt_matched": true,
+        "sources": {
+          "Konnaxion": "b90913c5d73952e9a85375c48a8eac0af2f758479c0b43a1e7314e940d1d2a39",
+          "Orgo": "581d08a7864981d360c1a25a7c6dd2eef06553990c2d585e161bc4c3de9c50a7"
+        },
+        "task": "COMPLETED"
+      },
+      {
+        "attempts": 1,
+        "case": "archived",
+        "decision": "succeeded",
+        "impact": "succeeded",
+        "integrated_web": true,
+        "kit": "PASS",
+        "konnaxion": "dd885405521297dc443f6c3484667c997f77fbff",
+        "mode": "integre",
+        "observations": 8,
+        "observed_at": "2026-12-31T20:52:44.584398+00:00",
+        "orgo_admission": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
+        "orgo_final": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
+        "receipt_matched": true,
+        "sources": {
+          "Konnaxion": "196349eb4621ba0d7a9d3333c6a1a003c2b18aa72a8ec57170413f8ca8d2f41c",
+          "Orgo": "b3836e101ba61f178a2c9b8d0abdd0d26ba4f49de857ddfa0e51593596592e16"
+        },
+        "task": "COMPLETED"
+      }
+    ],
+    "passed": 57,
+    "relations": 85,
+    "report": "https://github.com/Rejean-McCormick/kOADiag/blob/f294894460cede9fd2124f10fce4695fd63cf9db/docs/observations/20261231T205349Z-96355ba4.md",
+    "revision": "f71b063d",
+    "routes": 599,
+    "runtime": {
+      "Konnaxion": "dd885405521297dc443f6c3484667c997f77fbff",
+      "Orgo": "2b274ae0346f8f687a6a75e05367808b0ecfee68"
+    },
+    "summary_sha256": "a63465708ec6bff8ddd96d14701372b7842bc15320ca679777bcf7a354122753",
     "tests": 342,
-    "total": 60
+    "total": 60,
+    "verdict": "PARTIAL"
   },
   "diagnostic_component_tests": {
     "Konnaxion": {
@@ -475,7 +547,7 @@
     },
     "Orgo": {
       "integration_passed": 40,
-      "revision": "2fd06ec9cff1756b33e4c4e9517ed53b214ec38b"
+      "revision": "2b274ae0346f8f687a6a75e05367808b0ecfee68"
     }
   },
   "format": "koa.public-simulation.v1",
@@ -485,6 +557,13 @@
       "Orgo": "ready"
     },
     "installed_next": "15.5.27",
+    "isolated_integrated": {
+      "api_checks": 2,
+      "before_and_after": true,
+      "decision_origin": "owner_kit",
+      "orgo_case_and_task_updates": true,
+      "web_checks": 2
+    },
     "isolated_konnaxion": {
       "health": 200,
       "home": 200,
@@ -509,6 +588,13 @@
       "revision": "97014dfd5b9a522beeb3b1965f536e6092851d16",
       "run_id": 53018933167,
       "url": "https://github.com/Rejean-McCormick/Koali-Spaces/actions/runs/53018933167"
+    },
+    "KoaliPorts": {
+      "branch": "main",
+      "repository": "Koali-Spaces",
+      "revision": "8df1def15b35223ab45869d20441f547234dda2e",
+      "run_id": 53036051547,
+      "url": "https://github.com/Rejean-McCormick/Koali-Spaces/actions/runs/53036051547"
     },
     "Kompiler": {
       "branch": "main",
@@ -552,12 +638,19 @@
       "run_id": 53016775185,
       "url": "https://github.com/Rejean-McCormick/Orgo/actions/runs/53016775185"
     },
+    "OrgoReceipt": {
+      "branch": "master",
+      "repository": "Orgo",
+      "revision": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
+      "run_id": 53036334645,
+      "url": "https://github.com/Rejean-McCormick/Orgo/actions/runs/53036334645"
+    },
     "Orgo_standard": {
       "branch": "master",
       "repository": "Orgo",
-      "revision": "2fd06ec9cff1756b33e4c4e9517ed53b214ec38b",
-      "run_id": 53016774954,
-      "url": "https://github.com/Rejean-McCormick/Orgo/actions/runs/53016774954"
+      "revision": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
+      "run_id": 53036334791,
+      "url": "https://github.com/Rejean-McCormick/Orgo/actions/runs/53036334791"
     },
     "VotingMachine": {
       "branch": "main",
@@ -576,9 +669,9 @@
     "kOADiag": {
       "branch": "main",
       "repository": "kOADiag",
-      "revision": "f71b063dd8cdbac19250ee8aa4b4df78f24f56b3",
-      "run_id": 53028323440,
-      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53028323440"
+      "revision": "f294894460cede9fd2124f10fce4695fd63cf9db",
+      "run_id": 53036920936,
+      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53036920936"
     },
     "simulation": {
       "branch": "main",
