@@ -417,25 +417,25 @@
     "trivy_repositories": 17
   },
   "diagnostic": {
-    "campaign": "20261231T205349Z-96355ba4",
+    "campaign": "20261231T212857Z-c5972283",
     "checks": [
       {
         "flow": "Konnaxion→Orgo",
         "mode": "autonome",
-        "status": "REVISION_INCOMPATIBLE",
-        "verdict": "PARTIAL"
+        "status": "PARCOURS_CORROBORE",
+        "verdict": "PASS"
       },
       {
         "flow": "Orgo→Konnaxion",
         "mode": "autonome",
-        "status": "REVISION_INCOMPATIBLE",
-        "verdict": "PARTIAL"
+        "status": "PARCOURS_CORROBORE",
+        "verdict": "PASS"
       },
       {
         "flow": "journey",
         "mode": "autonome",
-        "status": "PREUVES_INSUFFISANTES",
-        "verdict": "PARTIAL"
+        "status": "EVIDENCE_COMPLETE",
+        "verdict": "PASS"
       },
       {
         "flow": "Konnaxion→Orgo",
@@ -457,7 +457,8 @@
       }
     ],
     "closure": "VALIDATIONS_RESTANTES",
-    "ended": "2026-12-31T20:55:00+00:00",
+    "contracts_without_runtime": 14,
+    "ended": "2026-12-31T21:30:21+00:00",
     "inventory": {
       "complete": true,
       "declared": 54,
@@ -484,6 +485,7 @@
       "SKIP": 3,
       "WARN": 7
     },
+    "links_pending_review": 45,
     "observations": [
       {
         "attempts": 1,
@@ -495,13 +497,13 @@
         "konnaxion": "dd885405521297dc443f6c3484667c997f77fbff",
         "mode": "autonome",
         "observations": 8,
-        "observed_at": "2026-12-31T20:46:26.000817+00:00",
-        "orgo_admission": "2fd06ec9cff1756b33e4c4e9517ed53b214ec38b",
+        "observed_at": "2026-12-31T21:28:02.169886+00:00",
+        "orgo_admission": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
         "orgo_final": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
         "receipt_matched": true,
         "sources": {
-          "Konnaxion": "b90913c5d73952e9a85375c48a8eac0af2f758479c0b43a1e7314e940d1d2a39",
-          "Orgo": "581d08a7864981d360c1a25a7c6dd2eef06553990c2d585e161bc4c3de9c50a7"
+          "Konnaxion": "24a4b6131e57291138a6b9dd687cc5e73012f1511206cf0b320ad84713b54f0c",
+          "Orgo": "d48d802e94c3377b899af049d3c6de39acd95742ea9d5ebf9bbe689e3a72c9e7"
         },
         "task": "COMPLETED"
       },
@@ -526,16 +528,17 @@
         "task": "COMPLETED"
       }
     ],
-    "passed": 57,
+    "partial_checks": 104,
+    "passed": 60,
     "relations": 85,
-    "report": "https://github.com/Rejean-McCormick/kOADiag/blob/f294894460cede9fd2124f10fce4695fd63cf9db/docs/observations/20261231T205349Z-96355ba4.md",
-    "revision": "f71b063d",
+    "report": "https://github.com/Rejean-McCormick/kOADiag/blob/6525a0562be771abd6f0d8df9606507ba3a35f18/docs/observations/20261231T212857Z-c5972283.md",
+    "revision": "f2948944",
     "routes": 599,
     "runtime": {
       "Konnaxion": "dd885405521297dc443f6c3484667c997f77fbff",
       "Orgo": "2b274ae0346f8f687a6a75e05367808b0ecfee68"
     },
-    "summary_sha256": "a63465708ec6bff8ddd96d14701372b7842bc15320ca679777bcf7a354122753",
+    "summary_sha256": "0ddaa29c0132ecd8f4cada657be4bca2b12451633fcc9329dccd68d09ad2f855",
     "tests": 342,
     "total": 60,
     "verdict": "PARTIAL"
@@ -669,9 +672,9 @@
     "kOADiag": {
       "branch": "main",
       "repository": "kOADiag",
-      "revision": "f294894460cede9fd2124f10fce4695fd63cf9db",
-      "run_id": 53036920936,
-      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53036920936"
+      "revision": "6525a0562be771abd6f0d8df9606507ba3a35f18",
+      "run_id": 53041581721,
+      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53041581721"
     },
     "simulation": {
       "branch": "main",
