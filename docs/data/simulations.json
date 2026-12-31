@@ -184,6 +184,7 @@
         "frontend/Dockerfile.capsule": "870e9b5d386145969c7f3133c42b997ffaec7626fb6a43f8bcc51a88c908ece0"
       },
       "distinct_advisories_by_package_and_version": 59,
+      "frontend_revision": "64cd3c08cb2fd5f558c44ef0e4cfb20dfe848c67",
       "images": {
         "backend": {
           "bytes": 456927593,
@@ -254,6 +255,32 @@
           "same_source_high": 64,
           "smoke": "failed: runtime TypeScript missing"
         },
+        "final": {
+          "bytes": 2705871245,
+          "critical": 14,
+          "critical_app": 4,
+          "critical_base": 10,
+          "critical_high_by_type": {
+            "apk": 86,
+            "binary": 16,
+            "npm": 127
+          },
+          "critical_high_relevant": {
+            "django": 0,
+            "next": 0,
+            "pillow": 0
+          },
+          "direct_dev_installed": 0,
+          "high": 215,
+          "manifest_digest": "sha256:52dff268209c0dd4d89fe5d2a9242f0c62c6b751eadd0cb08e9103fc43c89b8f",
+          "npm_name_version_pairs": 702,
+          "package_versions": {
+            "next": "15.5.29"
+          },
+          "same_distinct": 10,
+          "same_source_high": 10,
+          "smoke": "passed: non-root, sharp, 5 HTTP probes"
+        },
         "frontend": {
           "bytes": 3016512661,
           "critical": 28,
@@ -301,7 +328,44 @@
           },
           "same_distinct": 59,
           "same_source_high": 64
+        },
+        "release": {
+          "bytes": 2659307934,
+          "critical": 10,
+          "critical_packages": {
+            "cross-spawn": 1,
+            "libcrypto3": 3,
+            "libssl3": 3,
+            "node": 1,
+            "tar": 1,
+            "zlib": 1
+          },
+          "direct_dev": 0,
+          "high": 132,
+          "locations": {
+            "Critical/lib": 7,
+            "Critical/usr": 3,
+            "High/app": 1,
+            "High/lib": 79,
+            "High/usr": 52
+          },
+          "manifest_digest": "sha256:40f8d88505885fc68764059eed1078190743c5adb16099171d3ea9f3349a410a",
+          "npm_pairs": 292,
+          "same_distinct": 4,
+          "semantic_release_count": 0,
+          "smoke": "passed: non-root, sharp, 5 HTTP probes",
+          "source_high": 4,
+          "source_high_packages": {
+            "minimatch": 3,
+            "zod": 1
+          }
         }
+      },
+      "release_revision": "a4f2437fe451017602133e6b46689dbe24c10457",
+      "release_source_sha256": {
+        "Dockerfile.capsule": "870e9b5d386145969c7f3133c42b997ffaec7626fb6a43f8bcc51a88c908ece0",
+        "package.json": "0f97b030fb5d78a83728af65f48ba02f388b8776bd14b3d82e12507b7fa635e1",
+        "pnpm-lock.yaml": "29198b2e2230e5c0ac7139d44eb49deb2ae5e4aa2107698b92e63a65f000491e"
       },
       "runtime_privilege_review": {
         "changed": "frontend/Dockerfile.capsule",
@@ -309,7 +373,46 @@
         "remaining": 5
       },
       "source_high_matches": 64,
-      "source_revision": "4691627d616034e41c8dd746a547fcde06fc0fd3"
+      "source_revision": "4691627d616034e41c8dd746a547fcde06fc0fd3",
+      "specialized_backend_tests": {
+        "backend_unchanged_at": "a4f2437fe451017602133e6b46689dbe24c10457",
+        "corrected_fixture_revision": "dd885405521297dc443f6c3484667c997f77fbff",
+        "django": "5.2.20",
+        "image": "sha256:b6d9097a2097f133eab3ac64835a5667af66ce2e16907d4e3444a9515f8f0feb",
+        "log_sha256": "c6ad1f4cfb28f58d4974674684d9131827a8816d0e0bbc32e311857ceab67b92",
+        "passed": 58,
+        "postgres": "15.20",
+        "profiles": {
+          "catalog": {
+            "failed": 0,
+            "passed": 10,
+            "settings": "konnaxion.ekoh.catalog.qualification_settings",
+            "skipped": 0
+          },
+          "dossier": {
+            "failed": 0,
+            "passed": 22,
+            "settings": "konnaxion.ekoh.tests.dossier_qualification_settings",
+            "skipped": 0
+          },
+          "http": {
+            "alias_log_sha256": "6ca29c1585691ba14d5ce2c532b2630cb8c48c31babd01c84f463f1787787b50",
+            "aliases_replayed": 8,
+            "corrected_fixture_sha256": "c8fa65cf0dda5e6d64abe32b7096bc475fab54ffe42e36b282e863dfbcd5604f",
+            "distinct_methods": 10,
+            "failed": 0,
+            "initial_passed": 23,
+            "legacy_replay_sha256": "f3b1d4a766ad4ba58d4f2688e764ab4aea59c0e075b63db82eb76b8ff32f28bd",
+            "passed": 26,
+            "repaired_passed": 3,
+            "settings": "konnaxion.ekoh.tests.http_qualification_settings",
+            "skipped": 0
+          }
+        },
+        "python": "3.12.10",
+        "revision": "64cd3c08cb2fd5f558c44ef0e4cfb20dfe848c67",
+        "skipped_before": 58
+      }
     },
     "trivy_repositories": 17
   },
@@ -365,6 +468,16 @@
     "tests": 342,
     "total": 60
   },
+  "diagnostic_component_tests": {
+    "Konnaxion": {
+      "offline_passed": 8,
+      "revision": "64cd3c08cb2fd5f558c44ef0e4cfb20dfe848c67"
+    },
+    "Orgo": {
+      "integration_passed": 40,
+      "revision": "2fd06ec9cff1756b33e4c4e9517ed53b214ec38b"
+    }
+  },
   "format": "koa.public-simulation.v1",
   "koali_readiness": {
     "api": {
@@ -410,6 +523,20 @@
       "revision": "4691627d616034e41c8dd746a547fcde06fc0fd3",
       "run_id": 53017457019,
       "url": "https://github.com/Rejean-McCormick/Konnaxion/actions/runs/53017457019"
+    },
+    "KonnaxionImage": {
+      "branch": "main",
+      "repository": "Konnaxion",
+      "revision": "64cd3c08cb2fd5f558c44ef0e4cfb20dfe848c67",
+      "run_id": 53029812603,
+      "url": "https://github.com/Rejean-McCormick/Konnaxion/actions/runs/53029812603"
+    },
+    "KonnaxionRelease": {
+      "branch": "main",
+      "repository": "Konnaxion",
+      "revision": "dd885405521297dc443f6c3484667c997f77fbff",
+      "run_id": 53032079886,
+      "url": "https://github.com/Rejean-McCormick/Konnaxion/actions/runs/53032079886"
     },
     "KonnaxionRuntime": {
       "branch": "main",
