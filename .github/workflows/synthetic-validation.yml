@@ -80,6 +80,54 @@ jobs:
           cp ../scripts/pmo/test_pmo_scope.py tests/
           KONFID_DATABASE_URL="sqlite:///$RUNNER_TEMP/synthetic.db" python -m pytest -rs tests
 
+  postgres:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+        env:
+          POSTGRES_DB: konfid_test
+          POSTGRES_USER: konfid
+          POSTGRES_PASSWORD: test-only
+        ports:
+          - 5432/tcp
+        options: >-
+          --health-cmd "pg_isready -U konfid -d konfid_test"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Rejean-McCormick/Konfid
+          ref: c7de603fd9a0e4436b9ee3eb02e77079d2ccc21b
+          path: Konfid
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify migrations, concurrent audit writes and distinct outbox claims
+        working-directory: Konfid
+        env:
+          KONFID_DATABASE_URL: postgresql+psycopg://konfid:test-only@127.0.0.1:${{ job.services.postgres.ports[5432] }}/konfid_test
+          KONFID_ENV: test
+          KONFID_DEV_MODE: 'true'
+          KONFID_POLICY_MODE: local
+        run: |
+          python -m pip install -c constraints/production-linux.txt -e '.[test,postgres]'
+          cp ../scripts/pmo/test_pmo_scope.py tests/
+          python -B ../scripts/pmo/verify_postgres.py "$RUNNER_TEMP"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-postgres
+          path: ${{ runner.temp }}/postgres.json
+          if-no-files-found: error
+          retention-days: 30
+
   work:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
