@@ -34,7 +34,45 @@
       "copy": 20,
       "reference": 1
     },
-    "registry_sha256": "1a8e898a927ecfc7be72e9323d23043a3f7b2449d05a07432aa45822a356dee5"
+    "registry_sha256": "1a8e898a927ecfc7be72e9323d23043a3f7b2449d05a07432aa45822a356dee5",
+    "review": [
+      {
+        "baseline": "4c26203ac85bb04ed0d0a108af7dce5ddd84d44f",
+        "baseline_sha256": "127a96fa699cdf75bef0f95296057e1c915e3cdcd0dbda358386479440cb9b3a",
+        "category": "scope_and_candidate_boundaries",
+        "current_sha256": "eb687a0c3d390d5e3719a4ca9ffacde0a02256d1597234bbac5765cd1cc2006c",
+        "kind": "reference",
+        "path": "docs/2-Technical-Reference/40-integration/contract-map.md",
+        "repo": "kOA-Digital-Ecosystem"
+      },
+      {
+        "baseline": "18c97b826e751017353ee422d504e5aa970ab544",
+        "baseline_sha256": "3e925e02214f574b243de412c1e0186c8cc6f395d355e01ff0e896cfdded0e8f",
+        "category": "spelling_only",
+        "current_sha256": "b1aa620e890acb648aef9b97f5ac02cf143498161857648a1c2c74b927ee7704",
+        "kind": "reference",
+        "path": "docs/2-Technical-Reference/40-integration/orchestration-c0/interfaces.json",
+        "repo": "kOA-Digital-Ecosystem"
+      },
+      {
+        "baseline": "b34e8c73743397ff5b13a2187d75cdcef99e6655",
+        "baseline_sha256": "b347adc84834cf46e8d624beadcbae61577cded44fb3d3e4c1146218e30e92ff",
+        "category": "spelling_only",
+        "current_sha256": "0bef5e0992be65963ea9f7ae1e666807d41746c9d85fe34b5bbbf2e420bd2fa3",
+        "kind": "reference",
+        "path": "docs/2-Technical-Reference/90-reference/adr/adr-0010-interaction-kernel-boundary.md",
+        "repo": "kOA-Digital-Ecosystem"
+      },
+      {
+        "baseline": "6bc937706a2fd865bc7b1d1a273208c04e19db50",
+        "baseline_sha256": "5044cf04b7f25ca2b20907cd0db8a563f5da34781e760d4876c6f02d690644db",
+        "category": "scope_and_candidate_boundaries",
+        "current_sha256": "6c4cfaf6fc8487a4e83a20f39978c2420b3586b2219ff5347f4e3d4835cd0c17",
+        "kind": "reference",
+        "path": "docs/2-Technical-Reference/10-system/authority-map.md",
+        "repo": "kOA-Digital-Ecosystem"
+      }
+    ]
   },
   "date": "2026-12-31",
   "dependency_checks": {
@@ -125,9 +163,225 @@
       }
     },
     "grype_repositories": 16,
+    "images": {
+      "backend_revision": "6143b317d0b191b2b50805e574c9d036a60756a5",
+      "candidate_backend_tests": {
+        "passed": 296,
+        "skipped": 58,
+        "warnings": 63
+      },
+      "candidate_dockerfile_checks": [
+        "DS-0026"
+      ],
+      "candidate_packages": {
+        "django@5.2.20": {},
+        "pillow@13.0.0": {
+          "Medium": 1
+        }
+      },
+      "candidate_source_sha256": {
+        "backend/requirements/base.txt": "ed6b20631f5c4dfc9e09dd42a6f221ec3e5359ce440a837455400f24a22e66ec",
+        "frontend/Dockerfile.capsule": "870e9b5d386145969c7f3133c42b997ffaec7626fb6a43f8bcc51a88c908ece0"
+      },
+      "distinct_advisories_by_package_and_version": 59,
+      "images": {
+        "backend": {
+          "bytes": 456927593,
+          "critical": 39,
+          "critical_high_by_type": {
+            "binary": 50,
+            "deb": 338,
+            "python": 83
+          },
+          "critical_high_relevant": {
+            "django": 2,
+            "next": 0,
+            "pillow": 78
+          },
+          "high": 432,
+          "manifest_digest": "sha256:90da0f49aac91b47fadad8f6a0e1a91ba997336daa0868b131bd65eecbbcc0ef",
+          "package_versions": {
+            "django": "5.2.17",
+            "pillow": "11.2.1"
+          },
+          "same_distinct": 0,
+          "same_source_high": 0
+        },
+        "backend-build": {
+          "bytes": 402532705,
+          "critical": 30,
+          "critical_high_by_type": {
+            "binary": 34,
+            "deb": 193,
+            "python": 83
+          },
+          "critical_high_relevant": {
+            "django": 2,
+            "next": 0,
+            "pillow": 78
+          },
+          "high": 280,
+          "manifest_digest": "sha256:528e83d51e6bdae484e108f042285a21ecc12996386adfaf9cdafd262a368f24",
+          "package_versions": {
+            "django": "5.2.17",
+            "pillow": "11.2.1"
+          },
+          "same_distinct": 0,
+          "same_source_high": 0
+        },
+        "candidate": {
+          "bytes": 3064565980,
+          "critical": 17,
+          "critical_high_by_type": {
+            "apk": 86,
+            "binary": 16,
+            "go-module": 38,
+            "npm": 185
+          },
+          "critical_high_relevant": {
+            "django": 0,
+            "next": 0,
+            "pillow": 0
+          },
+          "direct_dev_installed": 0,
+          "high": 308,
+          "manifest_digest": "sha256:64ed8a4d8944b62be0ea77e122d52ee8b42b25adf78099aacddd0d0b80bb2a94",
+          "npm_name_version_pairs": 1466,
+          "package_versions": {
+            "next": "15.5.29"
+          },
+          "same_distinct": 59,
+          "same_source_high": 64,
+          "smoke": "failed: runtime TypeScript missing"
+        },
+        "frontend": {
+          "bytes": 3016512661,
+          "critical": 28,
+          "critical_high_by_type": {
+            "apk": 86,
+            "binary": 16,
+            "go-module": 76,
+            "npm": 262
+          },
+          "critical_high_relevant": {
+            "django": 0,
+            "next": 2,
+            "pillow": 0
+          },
+          "direct_dev_installed": 70,
+          "high": 412,
+          "manifest_digest": "sha256:3b130e72d448fb3309d106859d807c074c30dcfb898342e8c6f1e35df0468515",
+          "npm_name_version_pairs": 1465,
+          "package_versions": {
+            "next": "15.5.27"
+          },
+          "same_distinct": 59,
+          "same_source_high": 64
+        },
+        "frontend-build": {
+          "bytes": 3016589115,
+          "critical": 25,
+          "critical_high_by_type": {
+            "apk": 86,
+            "binary": 16,
+            "go-module": 38,
+            "npm": 262
+          },
+          "critical_high_relevant": {
+            "django": 0,
+            "next": 2,
+            "pillow": 0
+          },
+          "direct_dev_installed": 70,
+          "high": 377,
+          "manifest_digest": "sha256:64275c6001ad8c1c152e4c325bf3bf64cb2281d7f69d4c9562d62e966aa6234b",
+          "npm_name_version_pairs": 1465,
+          "package_versions": {
+            "next": "15.5.27"
+          },
+          "same_distinct": 59,
+          "same_source_high": 64
+        }
+      },
+      "runtime_privilege_review": {
+        "changed": "frontend/Dockerfile.capsule",
+        "initial": 6,
+        "remaining": 5
+      },
+      "source_high_matches": 64,
+      "source_revision": "4691627d616034e41c8dd746a547fcde06fc0fd3"
+    },
     "trivy_repositories": 17
   },
+  "diagnostic": {
+    "campaign": "20261231T170131Z-9aef1fc0",
+    "checks": [
+      {
+        "flow": "Konnaxion→Orgo",
+        "mode": "autonome",
+        "status": "REPONSE_NON_TERMINALE",
+        "verdict": "PARTIAL"
+      },
+      {
+        "flow": "Orgo→Konnaxion",
+        "mode": "autonome",
+        "status": "PAIRE_ATTESTEE_NON_E2E",
+        "verdict": "PARTIAL"
+      },
+      {
+        "flow": "journey",
+        "mode": "autonome",
+        "status": "PREUVES_INSUFFISANTES",
+        "verdict": "PARTIAL"
+      },
+      {
+        "flow": "Konnaxion→Orgo",
+        "mode": "integre",
+        "status": "PARCOURS_DECLARE_NON_PROUVE",
+        "verdict": "PARTIAL"
+      },
+      {
+        "flow": "Orgo→Konnaxion",
+        "mode": "integre",
+        "status": "PARCOURS_DECLARE_NON_PROUVE",
+        "verdict": "PARTIAL"
+      },
+      {
+        "flow": "journey",
+        "mode": "integre",
+        "status": "PREUVES_INSUFFISANTES",
+        "verdict": "PARTIAL"
+      }
+    ],
+    "ended": "2026-12-31T17:03:11+00:00",
+    "passed": 54,
+    "report": "https://github.com/Rejean-McCormick/kOADiag/blob/4346732/docs/observations/20261231T170131Z-9aef1fc0.md",
+    "revision": "4346732",
+    "runtime": {
+      "Konnaxion": "4128fd30473eab1ae002bcb888210539b98324cc",
+      "Orgo": "eab28748818803c3cfe56360f59eae36250fa809"
+    },
+    "summary_sha256": "dbaf3355254cbe9fd7bb5ff48b48ea655bf9ab899f939b61aa46f88737752a35",
+    "tests": 342,
+    "total": 60
+  },
   "format": "koa.public-simulation.v1",
+  "koali_readiness": {
+    "api": {
+      "Konnaxion": "ready",
+      "Orgo": "ready"
+    },
+    "installed_next": "15.5.27",
+    "isolated_konnaxion": {
+      "health": 200,
+      "home": 200,
+      "next": "15.5.29"
+    },
+    "web": {
+      "Konnaxion": 500,
+      "Orgo": "ready"
+    }
+  },
   "runs": {
     "Katalyse": {
       "branch": "main",
@@ -156,6 +410,13 @@
       "revision": "4691627d616034e41c8dd746a547fcde06fc0fd3",
       "run_id": 53017457019,
       "url": "https://github.com/Rejean-McCormick/Konnaxion/actions/runs/53017457019"
+    },
+    "KonnaxionRuntime": {
+      "branch": "main",
+      "repository": "Konnaxion",
+      "revision": "6143b317d0b191b2b50805e574c9d036a60756a5",
+      "run_id": 53028630591,
+      "url": "https://github.com/Rejean-McCormick/Konnaxion/actions/runs/53028630591"
     },
     "Orgo": {
       "branch": "master",
@@ -188,16 +449,16 @@
     "kOADiag": {
       "branch": "main",
       "repository": "kOADiag",
-      "revision": "4346732a288e0315a755a52ccea85da90f0466f7",
-      "run_id": 53004939553,
-      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53004939553"
+      "revision": "f71b063dd8cdbac19250ee8aa4b4df78f24f56b3",
+      "run_id": 53028323440,
+      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53028323440"
     },
     "simulation": {
       "branch": "main",
       "repository": "kOA-Audit",
-      "revision": "c387a2efa66506741ae6844424d334c07ce3f422",
-      "run_id": 53017621662,
-      "url": "https://github.com/Rejean-McCormick/kOA-Audit/actions/runs/53017621662"
+      "revision": "a938f1894dc6317c82950331713f4ebe231aa28d",
+      "run_id": 53027512383,
+      "url": "https://github.com/Rejean-McCormick/kOA-Audit/actions/runs/53027512383"
     }
   },
   "scope": "synthetic_and_local_observations",
@@ -232,6 +493,21 @@
       "passed": 50
     },
     "output_sha256": "66c3ea237bd16cf1a810e5a6b871050d4880ad47e1bd2065c00f8d5b1b633f0e",
+    "postgres": {
+      "concurrency": [
+        "test_postgres_concurrent_audit_writers_preserve_single_chain",
+        "test_postgres_outbox_workers_claim_distinct_rows"
+      ],
+      "failed": 0,
+      "local_extra_replays": 10,
+      "migration_round_trip": "passed",
+      "passed": 73,
+      "revision": "c7de603fd9a0e4436b9ee3eb02e77079d2ccc21b",
+      "schema_head": "b8146d382c19",
+      "scope_sha256": "94dc02b1ad2bcb072c37a9ede6ee2e9de019c448e8bcad1b466c7f1947af19b2",
+      "server_version": "18.7",
+      "skipped": 0
+    },
     "reference_rmse": 0,
     "revisions": {
       "Katalyse": "06dc6d35247139fa4e57e8cd8fc4384a7214fa7b",
@@ -247,6 +523,47 @@
       40,
       25
     ],
+    "tradeoff": {
+      "cases_per_phase": 20,
+      "contradicted": [
+        "error",
+        "rework"
+      ],
+      "input_sha256": "e7fe3985717de475f460afb7eda2359c3a6654d09c966e47b68bf3f2f2f71120",
+      "metrics": {
+        "error": [
+          5.0,
+          20.0
+        ],
+        "minutes": [
+          40.0,
+          25.0
+        ],
+        "rework": [
+          10.0,
+          30.0
+        ]
+      },
+      "output_sha256": "a0cc9514cb19bb2f1a538a890ce0c7d43ef2e87d854581ba327567aaab34f7bc",
+      "overall_improvement_supported": false,
+      "phases": [
+        "before",
+        "after"
+      ],
+      "rejected_batches": 2,
+      "rejected_forms": 6,
+      "revisions": {
+        "Katalyse": "06dc6d35247139fa4e57e8cd8fc4384a7214fa7b",
+        "KeyFlow": "833e24cc287c99de912ede0a5e0684c7a929a613"
+      },
+      "rule_controls": {
+        "faster_with_stable_quality": true,
+        "unchanged": false
+      },
+      "schema": "koa.synthetic-tradeoff.v1",
+      "validated_rows": 40,
+      "worker_output_sha256": "a0cc9514cb19bb2f1a538a890ce0c7d43ef2e87d854581ba327567aaab34f7bc"
+    },
     "unobserved_dimensions": 9
   }
 }
