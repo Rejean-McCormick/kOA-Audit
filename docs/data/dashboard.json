@@ -226,6 +226,45 @@
         "structured": 35,
         "tooled": 13
       }
+    },
+    {
+      "alerts": {
+        "code_scanning": {
+          "complete": false,
+          "observed_minimum": 0
+        },
+        "dependabot": {
+          "complete": false,
+          "observed_minimum": 0
+        },
+        "secret_scanning": {
+          "complete": false,
+          "observed_minimum": 0
+        }
+      },
+      "at": "2026-12-31T15:04:47Z",
+      "ci": {
+        "failure": 2,
+        "success": 37
+      },
+      "codeql_unknown": 55,
+      "declared": 55,
+      "flows": {
+        "runs_visible": 39,
+        "workflows_visible": 41
+      },
+      "historical_records": 0,
+      "mode": "OBSERVE",
+      "observed": 54,
+      "quality": {
+        "alerts_complete": 0,
+        "alerts_partial": 3
+      },
+      "unknown": 1,
+      "visibility": {
+        "observed": 54,
+        "unknown": 1
+      }
     }
   ]
 }
