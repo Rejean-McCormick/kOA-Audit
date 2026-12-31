@@ -1,0 +1,132 @@
+name: Synthetic capability and access checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/pmo/**
+      - .github/workflows/synthetic-validation.yml
+  pull_request:
+    paths:
+      - scripts/pmo/**
+      - .github/workflows/synthetic-validation.yml
+
+permissions:
+  contents: read
+
+jobs:
+  capability:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Rejean-McCormick/KeyFlow
+          ref: 833e24cc287c99de912ede0a5e0684c7a929a613
+          path: KeyFlow
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Rejean-McCormick/Katalyse
+          ref: 06dc6d35247139fa4e57e8cd8fc4384a7214fa7b
+          path: Katalyse
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: python -m pip install -r scripts/pmo/forms-requirements.txt
+      - name: Compare validated answers and in-memory service output
+        run: |
+          mkdir -p "$RUNNER_TEMP/proof"
+          python -B scripts/pmo/verify_forms.py --keyflow KeyFlow --katalyse Katalyse > "$RUNNER_TEMP/proof/forms.json"
+          python -B scripts/pmo/verify_service.py --keyflow KeyFlow --katalyse Katalyse > "$RUNNER_TEMP/proof/service.json"
+          python -B scripts/pmo/verify_results.py "$RUNNER_TEMP/proof"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-capability
+          path: ${{ runner.temp }}/proof/*.json
+          if-no-files-found: error
+          retention-days: 30
+
+  access:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Rejean-McCormick/Konfid
+          ref: c7de603fd9a0e4436b9ee3eb02e77079d2ccc21b
+          path: Konfid
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check authorization and disclosure in disposable SQLite
+        working-directory: Konfid
+        run: |
+          python -m pip install -e '.[test]'
+          cp ../scripts/pmo/test_pmo_scope.py tests/
+          KONFID_DATABASE_URL="sqlite:///$RUNNER_TEMP/synthetic.db" python -m pytest -rs tests
+
+  work:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Rejean-McCormick/Orgo
+          ref: eab28748818803c3cfe56360f59eae36250fa809
+          path: Orgo
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Check case and task scope with synthetic repositories
+        working-directory: Orgo
+        run: |
+          npm ci --workspace=api --ignore-scripts --no-audit --no-fund
+          npm run db:generate --workspace=api
+          cp ../scripts/pmo/pmosim.test.ts apps/api/test/unit/
+          npm test --workspace=api
+
+  contracts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Rejean-McCormick/kOA-Digital-Ecosystem
+          ref: 80e276299b13dc3c14d76f0a76cfb44faedc4119
+          path: kOA-Digital-Ecosystem
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Rejean-McCormick/Interaction-Kernel
+          ref: 8cecf9a0093ca46545e44b446261518aa53cbf3c
+          path: Interaction-Kernel
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Rejean-McCormick/Daat
+          ref: b38a2f634f03ef70d4f0a5967d79a34f85d3df2f
+          path: Daat
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Compare declared digests against the pinned Git blobs
+        run: python -B scripts/pmo/contract_check.py .
