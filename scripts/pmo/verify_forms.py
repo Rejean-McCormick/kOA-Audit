@@ -11,8 +11,11 @@ import os
 from pathlib import Path
 import platform
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
+from unittest.mock import patch
 
 
 REVISIONS = {
@@ -145,7 +148,7 @@ def observe(katalyse, rows):
     sys.path.insert(0, str(katalyse / 'backend'))
     from katalyse.jobs import run_tool
     from katalyse.security import Fault, digest
-    from katalyse.integrations.ik import catalog
+    from katalyse.integrations import ik
 
     checks = []
     def check(label, passed):
@@ -163,9 +166,44 @@ def observe(katalyse, rows):
 
     locked = katalyse / 'contracts/upstream/interaction-kernel'
     entries = json.loads((locked / 'lock.json').read_bytes())['files']
-    profiles = catalog()
+    profiles = ik.catalog()
     check('Contrats IK vérifiés sur leurs octets, sans adoption automatique',
           len(entries) == 35 and bool(profiles['profiles']) and not profiles['adopted'])
+    with tempfile.TemporaryDirectory() as tmp:
+        clone = Path(tmp) / 'contracts'
+        shutil.copytree(locked, clone)
+        path = clone / entries[0]['path']
+        path.write_bytes(path.read_bytes() + b'\n')
+        with patch.object(ik, 'BASE', clone):
+            try:
+                ik.catalog()
+            except Fault as err:
+                check('Une copie modifiée du contrat est refusée',
+                      err.status == 503 and err.code == 'CONTRACT_MISMATCH')
+            else:
+                raise AssertionError('Modified contract accepted')
+
+    # Plan a follow-up in the fictional calendar. No reservations or external writes.
+    def at(hour):
+        return f'2026-01-05T{hour:02d}:00:00Z'
+
+    def interval(start, end):
+        return {'start': at(start), 'end': at(end)}
+
+    plan = run_tool('exchange.windows', {
+        **interval(9, 17),
+        'busy': [interval(15, 18), interval(11, 13), interval(10, 12), interval(6, 8)],
+    })
+    check('Créneaux de suivi calculés sans double comptage des conflits',
+          plan['windows'] == [
+              {'start': '2026-01-05T09:00:00+00:00', 'end': '2026-01-05T10:00:00+00:00'},
+              {'start': '2026-01-05T13:00:00+00:00', 'end': '2026-01-05T15:00:00+00:00'},
+          ])
+    reject('Créneau sans fuseau horaire refusé', 'exchange.windows',
+           {**interval(9, 17), 'start': '2026-01-05T09:00:00'})
+    reject('Créneau inversé refusé', 'exchange.windows', interval(17, 9))
+    check('Journée occupée sans créneau disponible',
+          run_tool('exchange.windows', {**interval(9, 17), 'busy': [interval(8, 18)]})['windows'] == [])
 
     first, second = rows
     check('Réponse absente, réponse négative et zéro restent distincts',

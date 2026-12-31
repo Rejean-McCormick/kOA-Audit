@@ -43,9 +43,12 @@ jobs:
       - name: Compare validated answers and in-memory service output
         run: |
           mkdir -p "$RUNNER_TEMP/proof"
-          python -B scripts/pmo/verify_forms.py --keyflow KeyFlow --katalyse Katalyse > "$RUNNER_TEMP/proof/forms.json"
+          python -B -m coverage run --branch --include='*/katalyse/studios/exchange.py,*/katalyse/integrations/ik.py' scripts/pmo/verify_forms.py --keyflow KeyFlow --katalyse Katalyse > "$RUNNER_TEMP/proof/forms.json"
+          python -B -m coverage json -o "$RUNNER_TEMP/coverage.json"
+          python -B -c 'import json, os, pathlib; root=pathlib.Path(os.environ["RUNNER_TEMP"]); data=json.loads((root/"coverage.json").read_bytes()); print(data["totals"]); (root/"proof/coverage.json").write_text(json.dumps(data["totals"]))'
           python -B scripts/pmo/verify_service.py --keyflow KeyFlow --katalyse Katalyse > "$RUNNER_TEMP/proof/service.json"
           python -B scripts/pmo/verify_results.py "$RUNNER_TEMP/proof"
+          python -B scripts/pmo/measure.py Katalyse "$RUNNER_TEMP/proof/forms.json" > "$RUNNER_TEMP/proof/timing.json"
       - uses: actions/upload-artifact@v4
         with:
           name: synthetic-capability
