@@ -1,0 +1,252 @@
+{
+  "audit": {
+    "captured": 8648,
+    "credentials_signals": {
+      "declared_digest": 127,
+      "metric_identifier": 1,
+      "recomputed_boundary_id": 17,
+      "rejected_test_fixture": 1,
+      "template_identifier": 5
+    },
+    "exact_source_duplicate_groups": 40,
+    "excluded": 14064,
+    "partial": 29,
+    "quality_axes": 13,
+    "quality_finished_at": "2026-12-31T18:26:43.784146+00:00",
+    "recheck_finished_at": "2026-12-31T18:24:10.117578+00:00",
+    "repositories": 17,
+    "review_available": 124,
+    "semgrep_signals": 3,
+    "unknown": 68,
+    "verified_restores": 17
+  },
+  "contracts": {
+    "checked": {
+      "catalog": 2,
+      "contract": 53,
+      "copy": 20,
+      "reference": 5
+    },
+    "entries": 36,
+    "matched": {
+      "catalog": 2,
+      "contract": 53,
+      "copy": 20,
+      "reference": 1
+    },
+    "registry_sha256": "1a8e898a927ecfc7be72e9323d23043a3f7b2449d05a07432aa45822a356dee5"
+  },
+  "date": "2026-12-31",
+  "dependency_checks": {
+    "comparisons": {
+      "Koali-Spaces": {
+        "grype_after": {
+          "Critical": 2,
+          "High": 16,
+          "Low": 5,
+          "Medium": 24
+        },
+        "grype_before": {
+          "Critical": 7,
+          "High": 27,
+          "Low": 6,
+          "Medium": 37
+        },
+        "revision": "97014dfd5b9a522beeb3b1965f536e6092851d16",
+        "trivy_after": {},
+        "trivy_before": {
+          "CRITICAL": 1,
+          "HIGH": 8,
+          "MEDIUM": 9
+        }
+      },
+      "Kompiler": {
+        "grype_after": {
+          "Medium": 2
+        },
+        "grype_before": {
+          "Critical": 1,
+          "Medium": 2
+        },
+        "revision": "d9bd340b7b7d26248df080a49f04578412af72fd",
+        "trivy_after": {
+          "MEDIUM": 2
+        },
+        "trivy_before": {
+          "CRITICAL": 1,
+          "MEDIUM": 2
+        }
+      },
+      "Konnaxion": {
+        "grype_after": {
+          "High": 64,
+          "Low": 16,
+          "Medium": 65
+        },
+        "grype_before": {
+          "Critical": 8,
+          "High": 133,
+          "Low": 19,
+          "Medium": 115
+        },
+        "revision": "4691627d616034e41c8dd746a547fcde06fc0fd3",
+        "trivy_after": {
+          "LOW": 2,
+          "MEDIUM": 6
+        },
+        "trivy_before": {
+          "CRITICAL": 5,
+          "HIGH": 59,
+          "LOW": 4,
+          "MEDIUM": 46
+        }
+      },
+      "Orgo": {
+        "grype_after": {
+          "High": 1,
+          "Medium": 8
+        },
+        "grype_before": {
+          "Critical": 4,
+          "High": 10,
+          "Low": 1,
+          "Medium": 24
+        },
+        "revision": "2fd06ec9cff1756b33e4c4e9517ed53b214ec38b",
+        "trivy_after": {
+          "MEDIUM": 8
+        },
+        "trivy_before": {
+          "CRITICAL": 4,
+          "HIGH": 9,
+          "LOW": 1,
+          "MEDIUM": 24
+        }
+      }
+    },
+    "grype_repositories": 16,
+    "trivy_repositories": 17
+  },
+  "format": "koa.public-simulation.v1",
+  "runs": {
+    "Katalyse": {
+      "branch": "main",
+      "repository": "Katalyse",
+      "revision": "06dc6d35247139fa4e57e8cd8fc4384a7214fa7b",
+      "run_id": 53015047116,
+      "url": "https://github.com/Rejean-McCormick/Katalyse/actions/runs/53015047116"
+    },
+    "Koali-Spaces": {
+      "branch": "main",
+      "repository": "Koali-Spaces",
+      "revision": "97014dfd5b9a522beeb3b1965f536e6092851d16",
+      "run_id": 53018933167,
+      "url": "https://github.com/Rejean-McCormick/Koali-Spaces/actions/runs/53018933167"
+    },
+    "Kompiler": {
+      "branch": "main",
+      "repository": "Kompiler",
+      "revision": "d9bd340b7b7d26248df080a49f04578412af72fd",
+      "run_id": 53015867672,
+      "url": "https://github.com/Rejean-McCormick/Kompiler/actions/runs/53015867672"
+    },
+    "Konnaxion": {
+      "branch": "main",
+      "repository": "Konnaxion",
+      "revision": "4691627d616034e41c8dd746a547fcde06fc0fd3",
+      "run_id": 53017457019,
+      "url": "https://github.com/Rejean-McCormick/Konnaxion/actions/runs/53017457019"
+    },
+    "Orgo": {
+      "branch": "master",
+      "repository": "Orgo",
+      "revision": "2fd06ec9cff1756b33e4c4e9517ed53b214ec38b",
+      "run_id": 53016775185,
+      "url": "https://github.com/Rejean-McCormick/Orgo/actions/runs/53016775185"
+    },
+    "Orgo_standard": {
+      "branch": "master",
+      "repository": "Orgo",
+      "revision": "2fd06ec9cff1756b33e4c4e9517ed53b214ec38b",
+      "run_id": 53016774954,
+      "url": "https://github.com/Rejean-McCormick/Orgo/actions/runs/53016774954"
+    },
+    "VotingMachine": {
+      "branch": "main",
+      "repository": "VotingMachine",
+      "revision": "433d539342924e6d5481e794517064f1e53618ea",
+      "run_id": 53010038459,
+      "url": "https://github.com/Rejean-McCormick/VotingMachine/actions/runs/53010038459"
+    },
+    "coordination": {
+      "branch": "main",
+      "repository": "kOA-Digital-Ecosystem",
+      "revision": "80e276299b13dc3c14d76f0a76cfb44faedc4119",
+      "run_id": 53014384157,
+      "url": "https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/actions/runs/53014384157"
+    },
+    "kOADiag": {
+      "branch": "main",
+      "repository": "kOADiag",
+      "revision": "4346732a288e0315a755a52ccea85da90f0466f7",
+      "run_id": 53004939553,
+      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53004939553"
+    },
+    "simulation": {
+      "branch": "main",
+      "repository": "kOA-Audit",
+      "revision": "c387a2efa66506741ae6844424d334c07ce3f422",
+      "run_id": 53017621662,
+      "url": "https://github.com/Rejean-McCormick/kOA-Audit/actions/runs/53017621662"
+    }
+  },
+  "scope": "synthetic_and_local_observations",
+  "simulation": {
+    "counts": {
+      "form_checks": 19,
+      "katalyse_backend": 48,
+      "katalyse_forms": 103,
+      "katalyse_navigation": 10,
+      "keyflow": 16,
+      "observation_checks": 22
+    },
+    "coverage": {
+      "branches": 12,
+      "modules": 2,
+      "statements": 33
+    },
+    "ik_locks": 35,
+    "konfid": {
+      "passed": 71,
+      "skipped": 2
+    },
+    "local_measurement": {
+      "batch_size": 100,
+      "batches": 30,
+      "max_ms": 7.623,
+      "median_ms": 4.3585,
+      "platform": "Windows"
+    },
+    "observed_dimensions": 1,
+    "orgo": {
+      "passed": 50
+    },
+    "output_sha256": "66c3ea237bd16cf1a810e5a6b871050d4880ad47e1bd2065c00f8d5b1b633f0e",
+    "reference_rmse": 0,
+    "revisions": {
+      "Katalyse": "06dc6d35247139fa4e57e8cd8fc4384a7214fa7b",
+      "KeyFlow": "833e24cc287c99de912ede0a5e0684c7a929a613"
+    },
+    "selected_local_suites": {
+      "Daat": 182,
+      "Kompiler": 49,
+      "Konnaxion": 40
+    },
+    "service_checks": 14,
+    "synthetic_minutes": [
+      40,
+      25
+    ],
+    "unobserved_dimensions": 9
+  }
+}

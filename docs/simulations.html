@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr" data-koa-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>kOA · Simulations et preuves locales</title><style>
+    *{box-sizing:border-box}
+    body{font:1rem/1.55 system-ui,sans-serif;background:var(--koa-canvas,#101827);color:var(--koa-text,#edf1f7);margin:0}
+    main{max-width:1040px;margin:auto;padding:clamp(16px,4vw,42px)}
+    a{color:var(--koa-status-info,#a9d9ff);text-underline-offset:3px}
+    a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+    nav{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
+    header{border-bottom:1px solid var(--koa-muted,#516078);padding:24px 0}
+    h1{font-size:clamp(1.85rem,4.4vw,3rem);letter-spacing:-.035em;line-height:1.1;margin:.3rem 0 1rem}
+    h2{font-size:1.45rem;line-height:1.25;margin:2.2rem 0 .75rem}
+    h3{font-size:1.1rem;margin:1.25rem 0 .4rem}
+    p{margin:.6rem 0 1rem;max-width:85ch}
+    time,small,.muted{color:var(--koa-muted,#c5cfdf)}
+    .metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--koa-muted,#516078);margin:1.5rem 0}
+    .metrics div{padding:1rem;background:var(--koa-surface,#192438)}
+    .metrics strong{display:block;font-size:1.7rem;font-variant-numeric:tabular-nums}
+    table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+    th,td{padding:.8rem;vertical-align:top;border-bottom:1px solid var(--koa-muted,#516078)}
+    thead th{background:var(--koa-surface,#192438);font-size:.92rem}
+    td:first-child,th:first-child{padding-left:.55rem}
+    .warn{color:var(--koa-status-warning,#f0d39a);font-weight:600}
+    .ok{color:var(--koa-status-success,#8deab9)}
+    code{font-size:.89rem;overflow-wrap:anywhere}
+    details{padding:.6rem 0;border-bottom:1px solid var(--koa-muted,#516078)}
+    summary{cursor:pointer;font-weight:600}
+    footer{padding-top:2rem}
+    @media(max-width:660px){
+      .metrics{grid-template-columns:1fr}
+      .metrics div{display:flex;align-items:baseline;gap:.7rem;padding:.6rem}
+      .metrics strong{font-size:1.35rem}
+      table,tbody,tr,td,th{display:block}
+      thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+      tbody tr{border-bottom:1px solid var(--koa-muted,#516078);padding:.6rem 0}
+      tbody td,tbody th{padding:.25rem 0;border:none}
+      tbody td[data-label]{display:flex;justify-content:space-between;gap:1rem}
+      td[data-label]::before{content:attr(data-label);color:var(--koa-muted,#c5cfdf)}
+    }
+    </style></head>
+<body><main>
+<nav aria-label="Navigation">
+<a href="index.html#validations">kOA-Audit</a>
+<a href="validations.html">Qualifications</a>
+<a href="data/simulations.json">JSON</a>
+<a href="simulations-en.html" lang="en">English</a>
+</nav>
+<header>
+<time datetime="2026-12-31">31 décembre 2026</time>
+<h1>Simulations et preuves locales</h1>
+<p>Le scénario suit une procédure fictive, de la saisie des réponses au calcul puis à la préparation du suivi. Les résultats portent sur des copies locales et des services de test. Les questions et les scores officiels de PMO 5.0 ne sont pas utilisés.</p>
+<nav><a href="#scenario">Scénario</a><a href="#architecture">Architecture</a><a href="#security">Sécurité</a><a href="#limits">Limites</a></nav>
+</header>
+<div class="metrics">
+<div><strong>17</strong>dépôts examinés</div>
+<div><strong>8 648</strong>fichiers vérifiés et recopiés</div>
+<div><strong>4 / 4</strong>contrôles GitHub réussis</div>
+</div>
+<section id="scenario"><h2>Du formulaire au suivi</h2>
+<p>Les deux durées fictives de 40 et 25 minutes correspondent exactement aux valeurs attendues. Le calcul direct et le service Katalyse produisent la même empreinte. Une capacité sur dix est documentée. Les neuf autres restent sans preuve.</p>
+<p><a href="https://github.com/Rejean-McCormick/kOA-Audit/actions/runs/53017621662">Exécution GitHub et résultats téléchargeables</a> · <a href="https://github.com/Rejean-McCormick/kOA-Audit/tree/c387a2efa66506741ae6844424d334c07ce3f422/scripts/pmo">Scripts et paramètres de reproduction</a></p>
+<table><thead><tr><th>Contrôle</th><th>Résultat et périmètre</th></tr></thead><tbody>
+<tr><th scope="row">KeyFlow · Katalyse</th><td>177 tests natifs et 41 contrôles de simulation réussis. La réponse absente, la réponse négative et le zéro restent distincts. Le formulaire refuse le consentement absent ou refusé. Le suivi propose deux créneaux sans créer de réservation.</td></tr>
+<tr><th scope="row">Service Katalyse</th><td>14 contrôles réussis sur SQLite en mémoire. Refus des accès hors organisation, reprise sans doublon et rejet des données différentes avec la même clé. Une copie altérée du contrat IK est refusée.</td></tr>
+<tr><th scope="row">Konfid</th><td>71 réussites, 2 tests PostgreSQL ignorés. La vue simulée bloque l’export et refuse la lecture après retrait du consentement ou si le groupe est incomplet. Le seuil de cinq est propre au scénario.</td></tr>
+<tr><th scope="row">Orgo</th><td>50 réussites, dont 8 scénarios de droits. Les services réels utilisent des objets de persistance simulés pour vérifier les rôles, les équipes et les refus avant écriture.</td></tr>
+<tr><th scope="row">Rejeux locaux</th><td>182 tests Daat, 49 Kompiler et 40 Konnaxion réussis sur les contrats, la provenance, les droits et la divulgation. Ces sélections recoupent les suites natives.</td></tr>
+</tbody></table>
+<details><summary>Empreinte, couverture et temps de calcul</summary>
+<p>Empreinte SHA-256 de la comparaison <code>66c3ea237bd16cf1a810e5a6b871050d4880ad47e1bd2065c00f8d5b1b633f0e</code></p>
+<p>Les 33 instructions et 12 branches ont été exercées dans deux modules seulement, exchange.py et ik.py. 35 fichiers IK ont été vérifiés.</p>
+<p>Sur Windows, la médiane de 30 lots de 100 calculs était de <strong>4,36 ms</strong> par lot. Les 3 000 sorties ont été comparées après chronométrage. La mesure exclut les échanges HTTP et le stockage.</p></details></section>
+<section id="architecture"><h2>Architecture et intégrité</h2>
+<p><a href="https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/actions/runs/53014384157">179 tests C0 réussis</a> · <a href="https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/80e276299b13dc3c14d76f0a76cfb44faedc4119/docs/inventory/contract-registry.v1.json">Registre des contrats</a></p>
+<p>Les 53 fichiers de contrat, 20 copies et 2 catalogues correspondent à leurs empreintes Git. <span class="warn">Quatre des cinq références documentaires ont changé.</span> Les écarts portent sur les cartes des contrats et des responsabilités, les interfaces C0 et la décision d’architecture IK.</p>
+<p>Les 17 copies ont été restaurées octet par octet. Les 14 064 fichiers écartés relèvent des archives figées et des répertoires générés ou privés. La restauration concerne les seules copies capturées.</p>
+<details><summary>Les 13 axes de qualité</summary>
+<p>Sur 221 observations par dépôt et par axe, 124 disposent de preuves à examiner, 29 sont partielles et 68 restent inconnues. La campagne statique a identifié 40 groupes de fichiers sources identiques entre dépôts.</p>
+<p>Les essais ciblés ci-dessus complètent cette campagne. Les deux erreurs de syntaxe signalées par Python 3.11 disparaissent sous Python 3.13, qui a analysé les 2 181 fichiers Python capturés.</p></details></section>
+<section id="security"><h2>Sécurité des dépendances</h2>
+<p>Avis relevés avant et après correction sur quatre dépôts. Trivy examine les dépendances de production déclarées. Grype analyse les inventaires Syft, qui incluent aussi des outils de développement. Les deux analyses peuvent recouper les mêmes avis.</p>
+<table><thead><tr><th>Dépôt et CI</th><th>Trivy · Critique</th><th>Trivy · Haute</th><th>Grype · Critique</th><th>Grype · Haute</th></tr></thead>
+<tbody><tr><th scope="row"><a href="https://github.com/Rejean-McCormick/Koali-Spaces/actions/runs/53018933167">Koali-Spaces</a><br><code>97014dfd</code></th><td data-label="Trivy · Critique" class="ok">1 → 0</td><td data-label="Trivy · Haute" class="ok">8 → 0</td><td data-label="Grype · Critique" class="warn">7 → 2</td><td data-label="Grype · Haute" class="warn">27 → 16</td></tr><tr><th scope="row"><a href="https://github.com/Rejean-McCormick/Kompiler/actions/runs/53015867672">Kompiler</a><br><code>d9bd340b</code></th><td data-label="Trivy · Critique" class="ok">1 → 0</td><td data-label="Trivy · Haute" class="ok">0 → 0</td><td data-label="Grype · Critique" class="ok">1 → 0</td><td data-label="Grype · Haute" class="ok">0 → 0</td></tr><tr><th scope="row"><a href="https://github.com/Rejean-McCormick/Konnaxion/actions/runs/53017457019">Konnaxion</a><br><code>4691627d</code></th><td data-label="Trivy · Critique" class="ok">5 → 0</td><td data-label="Trivy · Haute" class="ok">59 → 0</td><td data-label="Grype · Critique" class="ok">8 → 0</td><td data-label="Grype · Haute" class="warn">133 → 64</td></tr><tr><th scope="row"><a href="https://github.com/Rejean-McCormick/Orgo/actions/runs/53016775185">Orgo</a><br><code>2fd06ec9</code></th><td data-label="Trivy · Critique" class="ok">4 → 0</td><td data-label="Trivy · Haute" class="ok">9 → 0</td><td data-label="Grype · Critique" class="ok">4 → 0</td><td data-label="Grype · Haute" class="warn">10 → 1</td></tr></tbody></table>
+<p>Trivy a analysé 17 dépôts. Grype a traité 16 inventaires, le dernier étant vide. Les avis restants demandent une vérification des composants effectivement livrés.</p>
+<p>Chez Koali-Spaces, les deux alertes critiques restantes concernent tinypool 1.1.1, une dépendance de test. La correction exige une version majeure que Vitest 3.2.7 ne prend pas en charge. Certaines capsules Konnaxion embarquent des outils de développement. Il reste à vérifier lesquels des 64 avis élevés de Grype touchent les images livrées.</p>
+<details><summary>Revue des alertes et des configurations</summary>
+<p>Les 151 signalements Gitleaks ont été examinés. Ils correspondent à 127 empreintes déclarées, 17 identifiants recalculés, cinq identifiants de gabarits, un nom de métrique et un cas négatif de test. Aucun identifiant d’accès actif n’a été confirmé dans cet échantillon.</p>
+<p>Trois usages de rendu HTML ont été signalés par les règles Semgrep locales. La revue a identifié du balisage fixe et un rendu d’agrégats avec échappement. Six définitions de conteneurs demandent une revue des privilèges. Un signalement de configuration concerne des chemins vers des fichiers de secrets montés.</p></details></section>
+<section id="limits"><h2>Limites des preuves</h2>
+<p>Les comparaisons entre organisations, les seuils d’anonymat et les effets environnementaux restent à démontrer. Les mesures environnementales disponibles sont simulées.</p>
+<p>Le diagnostic transversal reste partiel, avec 54 contrôles requis sur 60. Le reçu final de décision et les preuves du parcours intégré Konnaxion–Orgo restent attendus. <a href="https://github.com/Rejean-McCormick/kOADiag/actions/runs/53004939553">kOADiag · 331 tests</a></p>
+<p><a href="https://github.com/Rejean-McCormick/Katalyse/actions/runs/53015047116">Katalyse · 48 tests</a> · <a href="https://github.com/Rejean-McCormick/Orgo/actions/runs/53016774954">Orgo · LevelUpDiag</a> · <a href="https://github.com/Rejean-McCormick/VotingMachine/actions/runs/53010038459">VotingMachine · 67 tests</a></p>
+</section>
+<footer><a href="validations.html">Autres qualifications</a> · <a href="data/simulations.json">Données agrégées</a></footer>
+</main></body></html>
