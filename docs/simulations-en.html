@@ -47,7 +47,7 @@
 <a href="simulations.html" lang="fr">Français</a>
 </nav>
 <header>
-<time datetime="2026-12-31">December 31, 2026</time>
+<time datetime="2027-01-01">January 1, 2027</time>
 <h1>Simulations and local evidence</h1>
 <p>The scenario follows a fictional procedure from data entry to calculation and follow-up planning. Results cover local copies and test services. The official PMO 5.0 questionnaire and scores are outside this exercise.</p>
 <nav><a href="#scenario">Scenarios</a><a href="#architecture">Architecture</a><a href="#diagnostic">kOADiag</a><a href="#security">Security</a><a href="#limits">Limits</a></nav>
@@ -86,25 +86,31 @@
 <p>Across 221 repository and axis observations, 124 have evidence awaiting review, 29 are partial and 68 remain unknown. The static campaign found 40 groups of identical source files across repositories.</p>
 <p>The targeted runs above supplement this campaign. The two syntax alerts from Python 3.11 disappear under Python 3.13, which parsed all 2,181 captured Python files.</p></details></section>
 <section id="diagnostic"><h2>kOADiag · 60 / 60 required checks passed</h2>
-<p>Required checks cover 54 repositories, exchanges in both directions and the full journey in each mode. <a href="https://github.com/Rejean-McCormick/kOADiag/blob/f77d25ac73930d8355606c74db15a48e0f67c0ea/docs/observations/20261231T230314Z-7a2bec90.md">Campaign 20261231T230314Z-7a2bec90</a></p>
-<p>Overall verdict <strong>PARTIAL</strong> · Of the 10 partial checks, 6 cover 3 links requiring review in both modes. The other 4 cover two optional links awaiting evidence from both owners.</p>
-<p>The registry also has 2 deferred decisions. All 11 reference documents match. Three LevelUpDiag profiles and their copies were reconciled. Two identifiers remain under review across 22 files. The 49 repositories in the Audit reference and five supplemental profiles cover all 54 observed repositories.</p>
-<p>Static review identified four local calls and two readiness probes. The 238 event name occurrences concern local files, logs, tests or interfaces. The 188 root manifest declarations show no recognized dependency between the tracked repositories.</p>
+<p>Required checks cover 54 repositories, exchanges in both directions and the full journey in each mode. <a href="https://github.com/Rejean-McCormick/kOADiag/blob/2fceae433a2a41d86f8d7b7612dcb4bffbafe470/docs/observations/20270101T004124Z-09b38141.md">Campaign 20270101T004124Z-09b38141</a></p>
+<p>Overall verdict <strong>PASS</strong> · 78 checks passed, 0 partial. The 18 optional checks cover four links and ten scenarios. Three levels were skipped in passive mode.</p>
+<p>All 11 reference documents match. The registry records 81 exclusions. The scan covered all 54 repositories within the declared scope. The diagnostic checked 24 exports and both Kristal v6 locks.</p>
+<p>The scanner now recognizes the Orgo HTTPS request and the method and path checks in Worlds. Changing either file reopens the review.</p>
 <table><thead><tr><th>Mode</th><th>Check</th><th>Result</th></tr></thead><tbody><tr><th scope="row">Standalone</th><td>Konnaxion → Orgo</td><td class="ok">Exchange corroborated</td></tr><tr><th scope="row">Standalone</th><td>Orgo → Konnaxion</td><td class="ok">Exchange corroborated</td></tr><tr><th scope="row">Standalone</th><td>Full journey</td><td class="ok">Journey corroborated</td></tr><tr><th scope="row">Integrated</th><td>Konnaxion → Orgo</td><td class="ok">Exchange corroborated</td></tr><tr><th scope="row">Integrated</th><td>Orgo → Konnaxion</td><td class="ok">Exchange corroborated</td></tr><tr><th scope="row">Integrated</th><td>Full journey</td><td class="ok">Journey corroborated</td></tr></tbody></table>
-<p>Observed revisions · Konnaxion <code>dd885405</code> · Orgo <code>2b274ae0</code> · kOADiag <code>33737eb4</code></p>
+<p>Observed revisions · Konnaxion <code>dd885405</code> · Orgo <code>2b274ae0</code> · kOADiag <code>a81607de</code></p>
 <p>All 40 Orgo integration tests passed, including reading the final receipt after task completion and case archival. Eight offline Konnaxion tests passed, including retrieval without resubmitting the decision. These runs cover each component separately. <a href="https://github.com/Rejean-McCormick/Orgo/actions/runs/53036334645">Orgo · 40</a> · <a href="https://github.com/Rejean-McCormick/Konnaxion/blob/64cd3c08cb2fd5f558c44ef0e4cfb20dfe848c67/scripts/test_ik_delivery_offline.py">Konnaxion · 8</a></p>
 <p>The new standalone run used the same Orgo revision from admission to completion. All three checks passed.</p>
 <p>In integrated mode, the official kit issued a distinct decision. Both applications were embedded in Koali, and all four probes passed before and after the test. The Orgo web gateway completed the task and archived the case. Both services confirmed the same final receipt. <a href="https://github.com/Rejean-McCormick/Koali-Spaces/actions/runs/53036051547">Koali port fix</a> · <a href="https://github.com/Rejean-McCormick/Orgo/actions/runs/53036334645">Orgo receipt fix</a></p>
-<p><a href="https://github.com/Rejean-McCormick/kOADiag/actions/runs/53052815690">kOADiag · 348 tests</a> · The diagnostic now distinguishes initial acceptance from the final receipt. Both services must confirm the same receipt. The diagnostic preserves the actual impact time and rejects transactions reused in both modes.</p>
-<details><summary>Simulations for links under review</summary>
+<p><a href="https://github.com/Rejean-McCormick/kOADiag/actions/runs/53064109733">kOADiag · 350 tests</a> · The diagnostic now distinguishes initial acceptance from the final receipt. Both services must confirm the same receipt. The diagnostic preserves the actual impact time and rejects transactions reused in both modes.</p>
+<details><summary>Local simulations in both modes</summary>
+<p>Simulation observers produced separate exports for each side. The checks cover the scenarios and revisions tested.</p>
+<p>Kontexte supplied a synthetic scenario and regenerated it with its CLI. The Orgo injector created one case, one preparation task and two receipts per run. Replay preserved both identifiers.</p>
+<p>Orgo queried Worlds using mutual TLS. The direct test received one successful response and the educational session received 100. The scenario confirmed denial after membership revocation.</p>
+<p>Kristal Framework built a package via CLI and then via its library. File and stream transfers each produced two Audit receipts verified after reopening SQLite. A local envelope preserved the manifest and metadata bytes. The admission policy was simulated. The trust check blocked the unsigned candidate.</p>
 <p>The Kristal store now publishes immutable directories on Windows. All 66 Kristal Runtime tests passed on Windows and Linux, including the overwrite rejection check. <a href="https://github.com/Rejean-McCormick/kOA-Linux-Koali/actions/runs/53050498383">Kristal storage</a></p>
 <p>Kristal and Linux each accept their own v6 sample. Cross-validation produced 16 errors for the Framework sample under the Linux schema and two for the Linux sample under the Framework schema. Linux also rejected the raw v5 manifest.</p>
-<p>SemantiK Runtime Orchestrator ran Architect with the GF engine. The two candidates passed all nine conformance cases. Two existing RuntimeSets passed validation. Both runs used the same local mechanism.</p>
+<p>SemantiK passed nine conformance cases in each mode. The orchestrator imported evidence from the Architect CLI in standalone mode and invoked Architect in integrated mode.</p>
 <p>All 21 targeted Spek and Kontexte tests and two additional checks passed. Spek imported the Konstellation example and rejected an altered assertion or incomplete witnesses. On disposable PGlite, Kontexte performed four reads and two Orgo transitions. Two receipts, one duplicate-free replay and four refusals were verified.</p>
-<p>Orgo-Worlds passed 13 tests and its architecture check. The education scenario with Orgo passed seven checks on PGlite, including membership revocation after restart.</p>
-<p>The Kit now rejects an invalid slug, inconsistent state references and a missing read-order file. The 27 valid files retain their digest from the Kit through Manager to Konstellation-Light. <a href="https://github.com/Rejean-McCormick/Kristal-Authoring-Kit/actions/runs/53051826235">Kit checks</a></p>
+<p>Orgo-Worlds passed its 13 tests and architecture check. The education scenario passed seven checks on PGlite.</p>
+<p>The Kit distinguishes its producer schema from the GitHub profile. All 27 files passed both validators and all seven rejection checks passed. <a href="https://github.com/Rejean-McCormick/Kristal-Authoring-Kit/actions/runs/53062335338">Kit checks</a></p>
+<p>Kristalizer now reads diK JSONL layers through standalone discovery and a registered profile. Both candidates await review. <a href="https://github.com/Rejean-McCormick/Kristalizer/actions/runs/53062613452">Kristalizer tests</a></p>
 <p>EncyK within Skope delivered a package to Mediatheque. The unsigned receipt matches the manifest. Replay is idempotent and altered content is rejected. All 16 handoff tests and 24 Skope–Kristalizer checks passed.</p>
-<p>These local simulations document specific exchanges. Integral qualification requires independent observations from both services for each mode.</p>
+<p>IK validators reject distribution requests without a Runtime Pack reference. Konnaxion rejects the distribution and reconsideration profiles at its current entry point. The review excluded them from the active scope. <a href="https://github.com/Rejean-McCormick/Interaction-Kernel/actions/runs/53062256751">IK tests</a></p>
+<p>The two Kristal v6 schemas remain incompatible. The diagnostic verifies their locks separately. The transfer simulation preserves the source content without conversion.</p>
 </details></section>
 <section id="security"><h2>Dependency security</h2>
 <p>Advisory matches before and after fixes in four repositories. Trivy checks declared production dependencies. Grype scans Syft inventories, including development tools. The two scans can overlap.</p>
