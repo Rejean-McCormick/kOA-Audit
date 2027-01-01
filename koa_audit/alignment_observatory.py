@@ -171,7 +171,7 @@ def dashboard():
     if qfolder.exists():
         for p in sorted(qfolder.iterdir()):
             if match(HEX,p.name) and qualification_render(p.name):links.append('<li><a href="qualification-views/'+p.name+'.html">Qualification readiness (A18) — '+p.name[:12]+'</a></li>')
-    target=b/'index.html'; atomic(target,page('kOA — Observatoire privé','<ul>'+''.join(links)+'</ul>' if links else '<p>Aucune observation importée. Activer le pont A9 dans kOADiag puis observer.</p>')); return target
+    target=b/'index.html'; atomic(target,page('kOA — Observatoire privé','<ul>'+''.join(links)+'</ul>' if links else '<p>Aucune observation importée. Activer le pont A9 dans kOA-Diag puis observer.</p>')); return target
 
 def import_projection(path):
     d=validate(read(path)); target=base()/'records'/d['scope']/(d['run_id']+'.json'); h=digest(d); record={'imported_at':datetime.now(timezone.utc).isoformat(),'sha256':h,'data':d}

@@ -489,7 +489,7 @@
       "preflight_total": 15,
       "reconsideration": true,
       "release": 1,
-      "report_url": "https://github.com/Rejean-McCormick/kOADiag/blob/620cf65e4f959839833fa7c368ff0412c4f730f3/docs/observations/20270101T155213Z-23bb8975.md",
+      "report_url": "https://github.com/Rejean-McCormick/kOA-Diag/blob/620cf65e4f959839833fa7c368ff0412c4f730f3/docs/observations/20270101T155213Z-23bb8975.md",
       "verified_at": "2027-01-01T15:52:05.959726+00:00",
       "world": "fp-electromecanique-informatique"
     },
@@ -709,7 +709,7 @@
     "pinned_exports": 28,
     "profiled_schema_files": 20,
     "relations": 87,
-    "report": "https://github.com/Rejean-McCormick/kOADiag/blob/620cf65e4f959839833fa7c368ff0412c4f730f3/docs/observations/20270101T155213Z-23bb8975.md",
+    "report": "https://github.com/Rejean-McCormick/kOA-Diag/blob/620cf65e4f959839833fa7c368ff0412c4f730f3/docs/observations/20270101T155213Z-23bb8975.md",
     "revision": "f9d47174e39cd7050ccb538e534413ad3e0eaecf",
     "routes": 608,
     "runtime": {
@@ -989,12 +989,12 @@
       "run_id": 53014384157,
       "url": "https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/actions/runs/53014384157"
     },
-    "kOADiag": {
+    "kOA-Diag": {
       "branch": "main",
-      "repository": "kOADiag",
+      "repository": "kOA-Diag",
       "revision": "620cf65e4f959839833fa7c368ff0412c4f730f3",
       "run_id": 53162036807,
-      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53162036807"
+      "url": "https://github.com/Rejean-McCormick/kOA-Diag/actions/runs/53162036807"
     },
     "simulation": {
       "branch": "main",

@@ -9,7 +9,7 @@ visible des relations, comparaison de deux observations parmi les 20 dernières.
 La comparaison porte sur les valeurs affichées (versions, révision, statut,
 modifié et impact), pas sur un nouveau calcul de compatibilité. Les versions
 agrégées du protocole v2 ne distinguent pas encore les packages côté Audit;
-le détail de chaque package reste dans kOADiag.
+le détail de chaque package reste dans kOA-Diag.
 
 Le script d'interface est embarqué, figé et autorisé par son empreinte CSP;
 aucune ressource externe. L'actualisation automatique est suspendue pendant un

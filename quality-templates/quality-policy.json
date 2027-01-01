@@ -16,7 +16,7 @@
       "forbidden_imports": [],
       "json_invariants": []
     },
-    "kOADiag": {
+    "kOA-Diag": {
       "required_paths": [],
       "forbidden_imports": [],
       "json_invariants": []
@@ -107,7 +107,7 @@
       "min_tests": 1
     },
     {
-      "repo": "kOADiag",
+      "repo": "kOA-Diag",
       "id": "python-coverage",
       "axis": "coverage",
       "enabled": false,

@@ -4,7 +4,7 @@
 
 # Contributor instructions
 
-## kOADiag private handoff — stabilized A19.2
+## kOA-Diag private handoff — stabilized A19.2
 
 For current operation see [A18 private readiness and acceptance recipe](docs/ALIGNMENT-OBSERVATORY-A18.md). Preserve the approved local importer and minimal private projection. No scan or publication just to verify receipt; no qualification inferred from import. A19 has no Audit projection. Do not add another layer without a demonstrated operational requirement.
 

@@ -142,7 +142,7 @@ def main():
     args = parser.parse_args()
     root = args.root.resolve()
     audit = args.audit.resolve()
-    diag = (args.diag or root / "kOA_Digital_Ecosystem" / "kOADiag").resolve()
+    diag = (args.diag or root / "kOA_Digital_Ecosystem" / "kOA-Diag").resolve()
     source = (args.source or root / "preuves" / "konnaxion-orgo-emission-4").resolve()
     destination = (audit / "private_evidence" / "konnaxion-orgo-emission-4").resolve()
     for path in (audit / "koa_audit" / "__main__.py", diag / CLI, diag / CONFIG):
@@ -155,16 +155,16 @@ def main():
     normalized = archive_files(source, destination)
     override = trace_override(diag, root, destination, normalized)
 
-    print("[2/4] kOADiag — validation intégrale avec les exports passifs", flush=True)
+    print("[2/4] kOA-Diag — validation intégrale avec les exports passifs", flush=True)
     with tempfile.TemporaryDirectory(prefix="koa-emission-4-") as temporary:
         config = Path(temporary) / "observations.json"
         config.write_bytes(json_bytes(override))
         code, summary = run(diag, [CLI, "run", "validation-integrale", "--root", root,
                                    "--config", config], "SUMMARY=")
         if summary is None or summary.name != "summary.json" or not summary.is_file():
-            raise ValueError(f"kOADiag n'a produit aucun résumé exploitable (code {code}).")
+            raise ValueError(f"kOA-Diag n'a produit aucun résumé exploitable (code {code}).")
         campaign = json.loads(summary.read_text(encoding="utf-8-sig"))
-        print(f"Verdict kOADiag : {campaign['verdict']} (code {code})", flush=True)
+        print(f"Verdict kOA-Diag : {campaign['verdict']} (code {code})", flush=True)
 
         print("[3/4] Exporter les métadonnées de cette campagne", flush=True)
         bundle = Path(temporary) / "campaign.zip"
@@ -178,7 +178,7 @@ def main():
         if import_code:
             raise ValueError(f"Import Audit impossible (code {import_code}). Résumé : {summary}")
 
-    print(f"Campagne {campaign['run_id']} importée. Résumé kOADiag : {summary}", flush=True)
+    print(f"Campagne {campaign['run_id']} importée. Résumé kOA-Diag : {summary}", flush=True)
     return code
 
 

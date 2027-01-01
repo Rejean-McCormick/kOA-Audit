@@ -1,6 +1,6 @@
 # kOA-Audit — extended offline audit
 
-Existing kOA audit commands and kOADiag bridge are not replaced. New module runs with Python 3.10+ standard library, no target execution, no package installation, no network. Results are private evidence; choose an output folder outside the audited repository.
+Existing kOA audit commands and kOA-Diag bridge are not replaced. New module runs with Python 3.10+ standard library, no target execution, no package installation, no network. Results are private evidence; choose an output folder outside the audited repository.
 
 ```powershell
 py -3 -m koa_audit.extended_audit status

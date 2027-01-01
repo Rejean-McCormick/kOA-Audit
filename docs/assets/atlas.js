@@ -169,14 +169,14 @@
       const o=el('option','',label);o.value=value;filter.append(o);
     }
     filter.value=validationFilter;
-    holder.append(validationMetric(cross?`${num(cross.repositories_present)}/${num(cross.repositories_declared)}`:'—',t('Dépôts présents · kOADiag','Repositories present · kOADiag')),
+    holder.append(validationMetric(cross?`${num(cross.repositories_present)}/${num(cross.repositories_declared)}`:'—',t('Dépôts présents · kOA-Diag','Repositories present · kOA-Diag')),
       validationMetric(q?num(runs.length):'—',t('Observations publiées','Published observations')),
       validationMetric(num(dik?.metrics?.passed),t('Tests diK réussis · suite native','diK passed tests · native suite')),
       validationMetric(num(dik?.metrics?.failures),t('Échecs diK · suite native','diK failures · native suite')));
     const owners=new Map();
     for(const r of runs){if(!owners.has(r.owner))owners.set(r.owner,[]);owners.get(r.owner).push(r);}
     const entries=[];
-    if(cross)entries.push({key:'cross',name:'kOADiag',runs:[],cross});
+    if(cross)entries.push({key:'cross',name:'kOA-Diag',runs:[],cross});
     for(const [name,ownerRuns] of owners){const repo=atlas?.repositories?.find(r=>r.slug?.toLowerCase()===name.toLowerCase());entries.push({key:'owner:'+name,name,runs:ownerRuns,repo});}
     for(const repo of atlas?.repositories||[]){if(!entries.some(e=>e.name.toLowerCase()===repo.slug.toLowerCase()))entries.push({key:'repo:'+repo.repo,name:repo.slug,runs:[],repo});}
     const query=validationSearch.trim().toLocaleLowerCase();

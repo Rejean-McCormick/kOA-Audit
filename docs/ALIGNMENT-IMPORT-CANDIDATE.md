@@ -2,7 +2,7 @@
 
 Extension additive indépendante, ne modifie ni CLI principale, ni dashboard, ni importer LevelUpDiag, ni jalons. À adopter après revue C0/Audit.
 
-Après export Audit depuis kOADiag, dans le dépôt Audit :
+Après export Audit depuis kOA-Diag, dans le dépôt Audit :
 
 ```powershell
 py -3 -m koa_audit.alignment_import import --input "C:\chemin\projection.json"

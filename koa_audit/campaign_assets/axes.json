@@ -7,7 +7,7 @@
   "knowledge": ["native", "docs-human-review"],
   "coverage": ["coverage-import", "test-evidence"],
   "architecture_and_intentions": ["C0-contract-review", "dependency-cruiser", "human-ai-review"],
-  "resilience": ["fault-injection-evidence", "kOADiag"],
+  "resilience": ["fault-injection-evidence", "kOA-Diag"],
   "performance": ["benchmark-evidence"],
   "data_integrity": ["invariant-and-migration-evidence"],
   "anomaly_closure": ["human-decision", "crystal-reference"],

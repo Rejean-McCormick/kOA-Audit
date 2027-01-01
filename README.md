@@ -240,7 +240,7 @@ Run these commands from the extracted project root:
 ```powershell
 # Inventory without a scan (offline)
 
-## kOADiag private handoff — stabilized A19.2
+## kOA-Diag private handoff — stabilized A19.2
 
 For current operation see [A18 private readiness and acceptance recipe](docs/ALIGNMENT-OBSERVATORY-A18.md). Preserve the approved local importer and minimal private projection. No scan or publication just to verify receipt; no qualification inferred from import. A19 has no Audit projection. Do not add another layer without a demonstrated operational requirement.
 python -m koa_audit local-plan --root "C:\mycode" --max-depth 4
@@ -358,7 +358,7 @@ The local dashboard automatically recognises the ten verified documentary stage 
 
 ## A18 — Private qualification readiness
 
-The local observatory accepts an explicitly confirmed minimized readiness projection from kOADiag. It remains historical, PARTIAL / NOT_EVALUATED; no green or E2E certification. See [A18 private readiness observatory](docs/ALIGNMENT-OBSERVATORY-A18.md).
+The local observatory accepts an explicitly confirmed minimized readiness projection from kOA-Diag. It remains historical, PARTIAL / NOT_EVALUATED; no green or E2E certification. See [A18 private readiness observatory](docs/ALIGNMENT-OBSERVATORY-A18.md).
 
 <!-- koa-public-audit-links:begin -->
 **Public audit / Audit public** — [Validations / Validation dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations) · [Dernier audit / Latest audit](https://rejean-mccormick.github.io/kOA-Graph/audits/latest/)
