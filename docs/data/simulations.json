@@ -419,7 +419,7 @@
   "diagnostic": {
     "audit_reference": 49,
     "audit_supplemental": 5,
-    "campaign": "20270101T004124Z-09b38141",
+    "campaign": "20270101T044018Z-fa7c5164",
     "checks": [
       {
         "flow": "Konnaxion→Orgo",
@@ -462,20 +462,26 @@
     "contracts_without_runtime": 0,
     "deferred_reviews": 0,
     "documents_aligned": 11,
-    "ended": "2027-01-01T00:42:36+00:00",
-    "evidence_scope": "external_local_simulation_observers",
+    "ended": "2027-01-01T04:42:10+00:00",
+    "evidence_scope": "synthetic_http_and_local_test_observers",
     "excluded_links": 81,
+    "fixture_constraints": {
+      "fakeplant": false,
+      "sqlite_foreign_keys": false,
+      "sqlite_tables": 4,
+      "world_release": "main/3"
+    },
     "inventory": {
       "complete": true,
       "declared": 54,
-      "eligible_files": 23747,
+      "eligible_files": 23759,
       "empty_repo_surfaces": 0,
       "missing_repositories": [],
       "oversized_files": 0,
       "partial_repositories": [],
       "present": 54,
       "scan_scope": "code/configuration (hors dossiers exclus)",
-      "scanned_files": 23747,
+      "scanned_files": 23759,
       "truncated": 0,
       "unreadable_files": 0,
       "unselected_files": 0
@@ -494,44 +500,28 @@
     "links_pending_review": 0,
     "observations": [
       {
-        "attempts": 1,
         "case": "archived",
         "decision": "succeeded",
+        "evidence": "local_http_simulation",
         "impact": "succeeded",
         "integrated_web": false,
-        "kit": "PASS",
-        "konnaxion": "dd885405521297dc443f6c3484667c997f77fbff",
         "mode": "autonome",
         "observations": 8,
-        "observed_at": "2026-12-31T21:28:02.169886+00:00",
-        "orgo_admission": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
-        "orgo_final": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
         "receipt_matched": true,
-        "sources": {
-          "Konnaxion": "24a4b6131e57291138a6b9dd687cc5e73012f1511206cf0b320ad84713b54f0c",
-          "Orgo": "d48d802e94c3377b899af049d3c6de39acd95742ea9d5ebf9bbe689e3a72c9e7"
-        },
-        "task": "COMPLETED"
+        "sources": 2,
+        "task": "completed"
       },
       {
-        "attempts": 1,
         "case": "archived",
         "decision": "succeeded",
+        "evidence": "local_http_simulation",
         "impact": "succeeded",
         "integrated_web": true,
-        "kit": "PASS",
-        "konnaxion": "dd885405521297dc443f6c3484667c997f77fbff",
         "mode": "integre",
         "observations": 8,
-        "observed_at": "2026-12-31T20:52:44.584398+00:00",
-        "orgo_admission": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
-        "orgo_final": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
         "receipt_matched": true,
-        "sources": {
-          "Konnaxion": "196349eb4621ba0d7a9d3333c6a1a003c2b18aa72a8ec57170413f8ca8d2f41c",
-          "Orgo": "b3836e101ba61f178a2c9b8d0abdd0d26ba4f49de857ddfa0e51593596592e16"
-        },
-        "task": "COMPLETED"
+        "sources": 2,
+        "task": "completed"
       }
     ],
     "optional_checks": [
@@ -543,6 +533,12 @@
       },
       {
         "flow": "Kristal-Framework→kOA-Linux-Koali",
+        "mode": "autonome",
+        "status": "PARCOURS_CORROBORE",
+        "verdict": "PASS"
+      },
+      {
+        "flow": "Orgo→Konnaxion",
         "mode": "autonome",
         "status": "PARCOURS_CORROBORE",
         "verdict": "PASS"
@@ -567,6 +563,12 @@
       },
       {
         "flow": "Kristal-Framework→kOA-Linux-Koali",
+        "mode": "integre",
+        "status": "PARCOURS_CORROBORE",
+        "verdict": "PASS"
+      },
+      {
+        "flow": "Orgo→Konnaxion",
         "mode": "integre",
         "status": "PARCOURS_CORROBORE",
         "verdict": "PASS"
@@ -606,7 +608,12 @@
         "status": "EVIDENCE_COMPLETE"
       },
       {
-        "id": "kristal-local-candidate-autonome",
+        "id": "reconsideration-autonome",
+        "mode": "autonome",
+        "status": "EVIDENCE_COMPLETE"
+      },
+      {
+        "id": "kristal-signed-autonome",
         "mode": "autonome",
         "status": "EVIDENCE_COMPLETE"
       },
@@ -631,7 +638,12 @@
         "status": "EVIDENCE_COMPLETE"
       },
       {
-        "id": "kristal-local-candidate-integre",
+        "id": "reconsideration-integre",
+        "mode": "integre",
+        "status": "EVIDENCE_COMPLETE"
+      },
+      {
+        "id": "kristal-signed-integre",
         "mode": "integre",
         "status": "EVIDENCE_COMPLETE"
       }
@@ -639,14 +651,15 @@
     "optional_unproven": 0,
     "partial_checks": 0,
     "passed": 60,
+    "pinned_exports": 28,
     "profiled_schema_files": 20,
-    "relations": 86,
-    "report": "https://github.com/Rejean-McCormick/kOADiag/blob/2fceae433a2a41d86f8d7b7612dcb4bffbafe470/docs/observations/20270101T004124Z-09b38141.md",
-    "revision": "a81607def9fee52ae99648be7c14f51bd434a249",
+    "relations": 87,
+    "report": "https://github.com/Rejean-McCormick/kOADiag/blob/422494ea304a4dc0776f24916cf06280645a7f5d/docs/observations/20270101T044018Z-fa7c5164.md",
+    "revision": "f9d47174e39cd7050ccb538e534413ad3e0eaecf",
     "routes": 608,
     "runtime": {
-      "Konnaxion": "dd885405521297dc443f6c3484667c997f77fbff",
-      "Orgo": "2b274ae0346f8f687a6a75e05367808b0ecfee68"
+      "Konnaxion": "e0a6be9c1a8ddc328147c004680cf9de54e72394",
+      "Orgo": "a825d3b5d8732a4f9035aebba2191fcadfa9f18a"
     },
     "schema_files": 0,
     "schema_review_groups": 0,
@@ -657,6 +670,7 @@
       "contract_rejections": 4,
       "dik_candidates_pending": 2,
       "dik_modes": 2,
+      "distribution_modes_refused": 3,
       "education_checks": 7,
       "framework_against_linux_errors": 16,
       "http_requests_matched": 4,
@@ -667,6 +681,7 @@
       "kit_contract_negative_checks": 7,
       "kit_projection_files": 27,
       "kit_rejected_invalid_projections": 3,
+      "konnaxion_postgres_ik_passed": 26,
       "kontexte_denials": 4,
       "kontexte_imports_per_mode": 1,
       "kontexte_reads": 4,
@@ -674,8 +689,13 @@
       "kontexte_replays": 1,
       "kontexte_transitions": 2,
       "kristal_activation": false,
-      "kristal_candidate_receipts_per_mode": 2,
-      "kristal_verification_blocked": true,
+      "kristal_candidate_receipts_per_mode": 3,
+      "kristal_candidate_verified": true,
+      "kristal_denials_per_mode": 8,
+      "kristal_policy": "synthetic",
+      "kristal_profile": "kristal.framework.state-exchange/1.0.0",
+      "kristal_scope": "reference_only",
+      "kristal_test_key": "ephemeral_ed25519",
       "linux_against_framework_errors": 2,
       "linux_runtime_passed": 66,
       "linux_runtime_total": 66,
@@ -683,6 +703,12 @@
       "previous_python_windows_passed": 167,
       "previous_python_windows_total": 168,
       "raw_v5_pack_rejected": true,
+      "reconsideration_decision_changes": 0,
+      "reconsideration_expected_denials": 10,
+      "reconsideration_final_receipts": 0,
+      "reconsideration_initial_receipts": 2,
+      "reconsideration_modes": 2,
+      "reconsideration_replays": 2,
       "resultset_import": true,
       "semantik_candidate_accepted": true,
       "semantik_conformance_cases": 9,
@@ -691,8 +717,8 @@
       "semantik_validated_runtime_sets": 2,
       "skope_encyk_tests": 16,
       "skope_kristalizer_tests": 24,
-      "windows_runtime_passed": 66,
-      "windows_runtime_total": 66,
+      "windows_runtime_passed": 68,
+      "windows_runtime_total": 68,
       "worlds_scope_successes": [
         1,
         100
@@ -701,16 +727,17 @@
     },
     "source_revisions": {
       "Interaction-Kernel": "b335d321aa48451b063ae1e83b2571e4d8b3638e",
+      "Konnaxion": "e0a6be9c1a8ddc328147c004680cf9de54e72394",
       "Kontexte": "773f806c62caac879d5008672ddddd838978595c",
       "Kristal-Authoring-Kit": "a1e8723a7f5be7d08ff40d797c0a0e9594daa8ff",
-      "Kristal-Framework": "e41e589760774f9217ce72f7dac4176e096c7399",
+      "Kristal-Framework": "acd6725de7ecba0516e01328ef6b7b8ed988ee18",
       "Kristalizer": "97c7741f55cd4219868ddb1e8abde7908cc4b120",
-      "Orgo": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
+      "Orgo": "a825d3b5d8732a4f9035aebba2191fcadfa9f18a",
       "Orgo-Worlds": "22b337214cc74c3340407a3ca6e6c5dfa9eed7b6",
       "SemantiK-Architect": "f813b5dd6058b0a26af632aa0980fa1a2569cb4f",
       "SemantiK_Runtime_Orchestrator": "824c1ee79b3f7354e9ded207e3c7a90879c3fde7",
       "diK": "3bbb42f98f3694f3dd65a672e8025ae002dae037",
-      "kOA-Linux-Koali": "7b08495fb7defb4085a1f83530b2cac9aec2e9e4"
+      "kOA-Linux-Koali": "630d60838d1fc4e78fd66368d54de9f680695e69"
     },
     "static_review": {
       "https_peer_matches": 1,
@@ -720,7 +747,7 @@
       "recognized_cross_repo_dependencies": 0,
       "root_manifest_declarations": 188
     },
-    "summary_sha256": "5c8b895e70310b7d5ed1b2141aff0bb23f0399b6b45e3bc6fe475c3b653db868",
+    "summary_sha256": "6ca85ae2002e798a6637d7ffd4f4bdc175d46d2c72cfc6a8b1642ea36da55fa9",
     "tests": 350,
     "total": 60,
     "verdict": "PASS"
@@ -830,12 +857,33 @@
       "run_id": 53028630591,
       "url": "https://github.com/Rejean-McCormick/Konnaxion/actions/runs/53028630591"
     },
+    "KonnaxionTandem": {
+      "branch": "main",
+      "repository": "Konnaxion",
+      "revision": "e0a6be9c1a8ddc328147c004680cf9de54e72394",
+      "run_id": 53089292577,
+      "url": "https://github.com/Rejean-McCormick/Konnaxion/actions/runs/53089292577"
+    },
+    "KristalExchange": {
+      "branch": "main",
+      "repository": "Kristal-Framework",
+      "revision": "acd6725de7ecba0516e01328ef6b7b8ed988ee18",
+      "run_id": 53088936203,
+      "url": "https://github.com/Rejean-McCormick/Kristal-Framework/actions/runs/53088936203"
+    },
     "Kristalizer": {
       "branch": "main",
       "repository": "Kristalizer",
       "revision": "97c7741f55cd4219868ddb1e8abde7908cc4b120",
       "run_id": 53062613452,
       "url": "https://github.com/Rejean-McCormick/Kristalizer/actions/runs/53062613452"
+    },
+    "LinuxReference": {
+      "branch": "main",
+      "repository": "kOA-Linux-Koali",
+      "revision": "630d60838d1fc4e78fd66368d54de9f680695e69",
+      "run_id": 53088974427,
+      "url": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/actions/runs/53088974427"
     },
     "LinuxStorage": {
       "branch": "main",
@@ -857,6 +905,13 @@
       "revision": "2b274ae0346f8f687a6a75e05367808b0ecfee68",
       "run_id": 53036334645,
       "url": "https://github.com/Rejean-McCormick/Orgo/actions/runs/53036334645"
+    },
+    "OrgoTandem": {
+      "branch": "master",
+      "repository": "Orgo",
+      "revision": "a825d3b5d8732a4f9035aebba2191fcadfa9f18a",
+      "run_id": 53089292171,
+      "url": "https://github.com/Rejean-McCormick/Orgo/actions/runs/53089292171"
     },
     "Orgo_standard": {
       "branch": "master",
@@ -882,9 +937,9 @@
     "kOADiag": {
       "branch": "main",
       "repository": "kOADiag",
-      "revision": "2fceae433a2a41d86f8d7b7612dcb4bffbafe470",
-      "run_id": 53064109733,
-      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53064109733"
+      "revision": "422494ea304a4dc0776f24916cf06280645a7f5d",
+      "run_id": 53090002728,
+      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53090002728"
     },
     "simulation": {
       "branch": "main",
