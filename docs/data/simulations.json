@@ -419,7 +419,7 @@
   "diagnostic": {
     "audit_reference": 49,
     "audit_supplemental": 5,
-    "campaign": "20270101T044018Z-fa7c5164",
+    "campaign": "20270101T155213Z-23bb8975",
     "checks": [
       {
         "flow": "Konnaxion→Orgo",
@@ -462,26 +462,53 @@
     "contracts_without_runtime": 0,
     "deferred_reviews": 0,
     "documents_aligned": 11,
-    "ended": "2027-01-01T04:42:10+00:00",
-    "evidence_scope": "synthetic_http_and_local_test_observers",
+    "ended": "2027-01-01T15:54:28+00:00",
+    "evidence_scope": "fakeplant_postgresql_and_separate_local_simulations",
     "excluded_links": 81,
+    "fakeplant": {
+      "databases": [
+        "orgo_test",
+        "konnaxion_e2e"
+      ],
+      "kit_sha256": "ac406471f48b35782adb24fed0f8e0c9f9d859e37409f3d046a4966e1faf08b5",
+      "koali_http_after": 4,
+      "koali_http_before": 4,
+      "migrations": [
+        "ethikos.0010",
+        "ekoh.0004-0007"
+      ],
+      "negative_http": [
+        409,
+        403,
+        403,
+        400,
+        400
+      ],
+      "postgresql": 16,
+      "preflight_passed": 15,
+      "preflight_total": 15,
+      "reconsideration": true,
+      "release": 1,
+      "report_url": "https://github.com/Rejean-McCormick/kOADiag/blob/620cf65e4f959839833fa7c368ff0412c4f730f3/docs/observations/20270101T155213Z-23bb8975.md",
+      "verified_at": "2027-01-01T15:52:05.959726+00:00",
+      "world": "fp-electromecanique-informatique"
+    },
     "fixture_constraints": {
-      "fakeplant": false,
-      "sqlite_foreign_keys": false,
-      "sqlite_tables": 4,
-      "world_release": "main/3"
+      "fakeplant": true,
+      "postgresql": 16,
+      "world_release": "fp-electromecanique-informatique/1"
     },
     "inventory": {
       "complete": true,
       "declared": 54,
-      "eligible_files": 23759,
+      "eligible_files": 23761,
       "empty_repo_surfaces": 0,
       "missing_repositories": [],
       "oversized_files": 0,
       "partial_repositories": [],
       "present": 54,
       "scan_scope": "code/configuration (hors dossiers exclus)",
-      "scanned_files": 23759,
+      "scanned_files": 23761,
       "truncated": 0,
       "unreadable_files": 0,
       "unselected_files": 0
@@ -500,27 +527,55 @@
     "links_pending_review": 0,
     "observations": [
       {
+        "advice_count": 1,
+        "advice_denials": 5,
+        "advice_replays": 1,
+        "attempts": 1,
         "case": "archived",
         "decision": "succeeded",
-        "evidence": "local_http_simulation",
+        "ended": "2027-01-01T15:51:14.245854+00:00",
+        "evidence": "fakeplant_postgresql",
+        "export_sha256": [
+          "58185b37fc1d9624ecf381478a4913aed05e54f69ba6578a2b79a91433a74c08",
+          "b4321561dbb0cc001e57237d9813908c849035a056914f9270bfecb5d33fbefd",
+          "0665901b66d54dbd445e8068f2f0e7f704ea109c5444ad3459bf0221d105089c",
+          "7a6a8e9b353b4fdbe1d4dc6ff9399e8f40f2b0789bb1e4881a1496aff8090256"
+        ],
         "impact": "succeeded",
         "integrated_web": false,
         "mode": "autonome",
         "observations": 8,
         "receipt_matched": true,
+        "reconsideration_observations": 2,
+        "report_sha256": "c21a3c082b83487b8e3cd036cd038a45e37074559662892a8aaa24a905301cc9",
         "sources": 2,
+        "started": "2027-01-01T15:49:53.694524+00:00",
         "task": "completed"
       },
       {
+        "advice_count": 1,
+        "advice_denials": 5,
+        "advice_replays": 1,
+        "attempts": 1,
         "case": "archived",
         "decision": "succeeded",
-        "evidence": "local_http_simulation",
+        "ended": "2027-01-01T15:48:13.568803+00:00",
+        "evidence": "fakeplant_postgresql",
+        "export_sha256": [
+          "9eee645a86a5ecdd26ee637ef3b0601edfbe1a93ed616848c9acfb88d1284f19",
+          "54d350c54275a6284e421fbd9a05d4311e19083db420ea776eac828b2167dcb2",
+          "6bb1d1c5d8cba05e9625a81c2d708896f22c9f502f6847b9fc712552b76fe4bb",
+          "7bbfce33b4bc7933a96fe8ba041e9be57f09ffaeb7ae2efa6bd8f4454696bc00"
+        ],
         "impact": "succeeded",
         "integrated_web": true,
         "mode": "integre",
         "observations": 8,
         "receipt_matched": true,
+        "reconsideration_observations": 2,
+        "report_sha256": "8673d7dc890a1cec82eedee621e7bcf580a4e0a05a7672d85bc30751a2d120dc",
         "sources": 2,
+        "started": "2027-01-01T15:46:10.025385+00:00",
         "task": "completed"
       }
     ],
@@ -654,7 +709,7 @@
     "pinned_exports": 28,
     "profiled_schema_files": 20,
     "relations": 87,
-    "report": "https://github.com/Rejean-McCormick/kOADiag/blob/422494ea304a4dc0776f24916cf06280645a7f5d/docs/observations/20270101T044018Z-fa7c5164.md",
+    "report": "https://github.com/Rejean-McCormick/kOADiag/blob/620cf65e4f959839833fa7c368ff0412c4f730f3/docs/observations/20270101T155213Z-23bb8975.md",
     "revision": "f9d47174e39cd7050ccb538e534413ad3e0eaecf",
     "routes": 608,
     "runtime": {
@@ -747,7 +802,7 @@
       "recognized_cross_repo_dependencies": 0,
       "root_manifest_declarations": 188
     },
-    "summary_sha256": "6ca85ae2002e798a6637d7ffd4f4bdc175d46d2c72cfc6a8b1642ea36da55fa9",
+    "summary_sha256": "74e771d81c9253f719865d6f3c60565a20c2b530cde28fd9cd375d097c13eef3",
     "tests": 350,
     "total": 60,
     "verdict": "PASS"
@@ -937,9 +992,9 @@
     "kOADiag": {
       "branch": "main",
       "repository": "kOADiag",
-      "revision": "422494ea304a4dc0776f24916cf06280645a7f5d",
-      "run_id": 53090002728,
-      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53090002728"
+      "revision": "620cf65e4f959839833fa7c368ff0412c4f730f3",
+      "run_id": 53162036807,
+      "url": "https://github.com/Rejean-McCormick/kOADiag/actions/runs/53162036807"
     },
     "simulation": {
       "branch": "main",
