@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/04-subsystem-documentation-boundaries.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 934754ec3cdd1005de958211603f86ccb6528a43630f3c212a431d5a0b16b7f6 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/04-subsystem-documentation-boundaries.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: e193573ef374b685b8dccf82afccec978f1cd931ad996d48276a9624c68956d9 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -50,7 +50,6 @@ This document separates kOA-Linux operating boundaries from the authoritative in
 
 ## 2. Scope
 
-The subsystem documentation-mount model applies to Ariane, Konnaxion, Orgo, SenTient, SemantiK Architect, and the optional kOA Spaces experience subsystem.
 
 UCKK is excluded from this model. UCKK is an external Moodle platform, not a native kOA-Linux subsystem. It has its own authority, storage, lifecycle, identity, access control, operations, and Mediatheque.
 
@@ -131,7 +130,6 @@ Validation confirms:
 
 ## 11. Non-Normative Examples
 
-A kOA-Linux page can state that Ariane receives navigation input; Ariane documentation owns the detailed interaction model.
 
 A user can select an item from the kOA Mediatheque and publish it to a UCKK course through an authorized bridge. The local record remains authoritative in kOA-Linux, while UCKK owns the separately published Moodle-side record.
 

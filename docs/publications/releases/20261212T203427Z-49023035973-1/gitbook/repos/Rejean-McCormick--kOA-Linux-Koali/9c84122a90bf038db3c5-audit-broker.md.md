@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/audit-broker.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 79c2de3c18f6413e02f3010be63f73f812f8b61c935a6ee3e8189912594a2f30 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/audit-broker.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: ff7cdd5b4731a532f888ed93eb7191b187585cec408208f90eed1b34a680ba0d -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -285,7 +285,6 @@ Integrity failures quarantine affected material and invalidate dependent claims.
 
 The Audit Broker has no native or automatic external AI path.
 
-ChatGPT, Suno, Gamma, and the approved Ariane voice adapter do not receive automatic audit content and do not perform event classification, summarization, redaction, disclosure selection, policy decisions, or evidence-validity decisions for this component.
 
 ## 5. Applicable Normative Requirements
 

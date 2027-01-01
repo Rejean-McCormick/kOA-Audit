@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Subsystem-Documentation-Mounts | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: e037cd9c5ac891f0c88b97ebbc044e33d1655b814796442dce4db15b0c072d70 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Subsystem-Documentation-Mounts | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: e4ee580fe548ae11c0ce88c6bc6c70babfec2938e6754627ebebf73c81f754d9 -->
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
 
@@ -9,7 +9,6 @@
 The repository reserves documentation mount points for independently maintained systems:
 
 ```text
-docs/subsystems/ariane
 docs/subsystems/konnaxion
 docs/subsystems/orgo
 docs/subsystems/sentient

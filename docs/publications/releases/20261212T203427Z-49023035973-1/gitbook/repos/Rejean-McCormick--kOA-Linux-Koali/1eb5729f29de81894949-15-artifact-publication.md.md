@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/15-artifact-publication.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 0323dabd11cf092d36f18e2e1bb8ded78c6796e48869914a9eaf0a7f027c3595 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/15-artifact-publication.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: c8e1533467ec77d8edab841f7ad42c1d52fceb44aac5a0f77b35af25015063c0 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -173,7 +173,6 @@ This document applies to publication of:
 - governance policy bundles;
 - Kristal Runtime Packs;
 - compiled language artifacts;
-- Ariane Atlases and drivers;
 - schema and migration artifacts;
 - offline release bundles;
 - software bills of materials;

@@ -1,4 +1,4 @@
-<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/06-lifecycle/11-offline-bundles.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/06-lifecycle/11-offline-bundles.md</h1><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 9fed8e140b8da2cc</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/11-offline-bundles.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/06-lifecycle/11-offline-bundles.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/06-lifecycle/11-offline-bundles.md</h1><p>Extrait filtré / Filtered excerpt</p><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 ef83dab115983bc9</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/11-offline-bundles.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
 {
   &quot;doc_id&quot;: &quot;DOC-LIFE-011&quot;,
   &quot;document_class&quot;: &quot;normative_markdown&quot;,
@@ -150,7 +150,6 @@ Offline bundles support cases such as:
 - system and service updates without Internet access;
 - governance policy delivery;
 - trust and revocation updates;
-- Kristal, language, Ariane, and approved knowledge delivery;
 - recovery material;
 - component exports and synchronization payloads;
 - transfer of activation and rejection receipts back to a connected authority.
@@ -245,7 +244,6 @@ It does not define one mandatory physical medium. Removable disks, optical media
 | `generated/test-catalog.json` | Parser, archive, trust, replay, compatibility, staging, interruption, cleanup, and activation-separation tests. |
 | `generated/evidence-catalog.json` | Bundle creation, verification, import, rejection, staging, activation, rollback, recovery, and export evidence. |
 | `generated/requirements-index.json` | Normative statements displayed in Section 5. |
-| `generated/assertion-index.json` | Activation, release-channel, component, data, profile, AI, Ariane, kOA Mediatheque, and UCKK publication invariants. |
 | `generated/traceability.json` | Links among bundles, payloads, decisions, profiles, requirements, tests, evidence, and lifecycle documents. |
 | `generated/exception-index.json` | Approved bounded deviations and compensating controls. |
 
@@ -690,7 +688,6 @@ Examples include:
 - selecting a governance policy identity;
 - loading a Kristal Runtime Pack;
 - loading a PGF or language pack;
-- activating an Ariane local interaction artifact;
 - executing a migration;
 - applying a trust update;
 - entering recovery.
@@ -774,16 +771,6 @@ The owning component validates:
 - receipts.
 
 The generic importer does not write component databases directly.
-
-### 4.22 AI, Ariane, kOA Mediatheque, and directional UCKK interchange boundaries
-
-Offline transfer does not weaken the global AI boundary.
-
-External AI outputs can appear only as candidate artifacts carrying provenance, review requirements, and an owning-component import path. They do not become authoritative because they are signed into a bundle.
-
-Ariane local-navigation artifacts remain deterministic and independent from external voice. Voice credentials and external provider authority are not hidden inside local-navigation payloads.
-
-kOA Mediatheque payloads preserve deterministic ingestion and media lineage. Suno and Gamma results remain explicit external candidates with controlled local admission and user approval. UCKK publication packages remain separately authorized outbound artifacts. UCKK learning packages remain inbound candidates carried into quarantine and cannot become accepted offline content until source, licence, rights, integrity, completeness, provenance, and frame compatibility pass.
 
 ### 4.23 Result return
 
@@ -879,7 +866,6 @@ A conformance claim for envelope import does not imply conformance of every payl
 - **REQ-LIFE-OFF-021 — SHALL:** Trust and revocation payloads shall use a dedicated high-impact transition with replay protection, monotonic state, scope validation, recovery behavior, and independent evidence.
 - **REQ-LIFE-OFF-022 — SHALL NOT:** An offline bundle shall introduce native AI authority, silently invoke an external AI surface, or convert external AI output into authoritative payload content without the owning component&#x27;s accepted workflow.
 - **REQ-LIFE-OFF-023 — SHALL:** kOA Mediatheque payload import shall remain deterministic and preserve source, derivative, export, and external-candidate provenance; queued outbound UCKK publication packages shall preserve authorization and source references, while inbound UCKK learning packages shall remain quarantined candidates until explicit local acceptance.
-- **REQ-LIFE-OFF-024 — SHALL:** Ariane local-navigation payloads shall remain usable without external voice, and loss of the approved voice integration shall not invalidate unrelated local payloads.
 - **REQ-LIFE-OFF-025 — SHALL:** Interrupted import and extraction shall be restartable or safely discardable without creating partial authoritative state.
 - **REQ-LIFE-OFF-026 — SHALL:** Quarantine, staging, decrypted work areas, replay ledgers, and receipt stores shall have explicit owners, storage classes, quotas, retention, cleanup, backup, and recovery behavior.
 - **REQ-LIFE-OFF-027 — SHALL:** Offline export of activation, rejection, rollback, recovery, and trust results shall preserve integrity, confidentiality, provenance, and correlation to the originating bundle and payload identities.
@@ -1159,12 +1145,6 @@ The language runtime receives verified language packs and their declared backend
 
 It does not compile grammar sources during import or activation.
 
-### 8.11 Ariane Runtime
-
-Ariane receives verified deterministic local-navigation artifacts.
-
-External voice remains an optional integration and has separate credentials, availability, and failure behavior.
-
 ### 8.12 kOA and UCKK Mediatheque transfer bundles
 
 The kOA Mediatheque receives deterministic local artifacts, source exports, recovery inputs, or approved external candidate material through declared import contracts. A complete UCKK learning package can be carried into quarantine by an offline bundle and accepted locally after source, integrity, license, restrictions, provenance, completeness, and shared-frame checks. UCKK receives only separately authorized outbound publication packages after connectivity returns.
@@ -1183,7 +1163,6 @@ The two directions remain distinct and no reconnection-triggered synchronization
 | `DEC-DATA-001` | Preserves component data ownership during synchronization, migration, backup, restore, and offline transfer. |
 | `DEC-GOV-001` | Separates resource controls from governance-policy decisions. |
 | `DEC-AI-001` | Prevents offline bundles from becoming a hidden native AI delivery path. |
-| `DEC-ARI-001` | Preserves Ariane local navigation independently from external voice. |
 | `DEC-MEDIATHEQUE-001` | Preserves deterministic kOA Mediatheque behavior and explicit external-candidate provenance. |
 | `DEC-UCKK-EXT-001` | Keeps outbound UCKK publication and inbound learning-package import external, explicit, directional, independently receipted, and authority-separated. |
 
@@ -1193,7 +1172,6 @@ The two directions remain distinct and no reconnection-triggered synchronization
 | --- | --- |
 | `ADR-012` | Preserves a narrow privileged boundary for applicable node mutations. |
 | `ADR-019` | Separates resource and policy authority. |
-| `ADR-021` | Keeps Ariane local navigation operational without external voice. |
 | `ADR-024` | Preserves logical data ownership across physical deployment forms. |
 
 ### 9.3 Prohibited assumptions
@@ -1219,7 +1197,6 @@ The following assumptions are prohibited:
 - one valid payload can compensate for an invalid payload;
 - a bundle importer can write component databases directly;
 - an offline bundle can carry hidden native AI authority;
-- an Ariane local artifact can require external voice;
 - a signed Suno or Gamma result becomes authoritative local media or an authorized UCKK publication without admission and review;
 - successful activation can be inferred when the result receipt is missing;
 - interrupted non-idempotent work can be repeated blindly;
@@ -1269,7 +1246,6 @@ This document conforms when all of the following checks pass:
 37. cleanup verifies ownership and retention;
 38. result bundles preserve correlation, integrity, confidentiality, and provenance;
 39. external AI boundaries remain intact;
-40. Ariane local behavior remains independent from voice;
 41. kOA Mediatheque payload behavior remains deterministic; queued UCKK publication remains external, and inbound learning packages remain quarantined until explicit local acceptance;
 42. complete conformance evidence is present;
 43. active content is English;
@@ -1318,7 +1294,6 @@ A build farm creates one bundle containing:
 - a governance policy bundle;
 - a Kristal Runtime Pack;
 - a PGF and language pack;
-- an Ariane local-navigation artifact;
 - a Release Set;
 - current revocation material.
 
@@ -1361,12 +1336,6 @@ The importer records the staleness. A low-risk language pack can remain eligible
 A governance policy payload is encrypted to the target authority.
 
 The importer verifies the envelope, resolves the recipient, decrypts into protected quarantine, validates the policy artifact, and removes decrypted temporary files after staging. Logs and public receipts contain only identities and bounded results.
-
-### 11.7 Ariane and voice
-
-A bundle contains a verified Ariane local-navigation artifact.
-
-The external voice integration is unavailable on the target. The local-navigation payload remains compatible and can activate. No alternate voice provider is selected.
 
 ### 11.8 External media candidates and directional UCKK packages
 

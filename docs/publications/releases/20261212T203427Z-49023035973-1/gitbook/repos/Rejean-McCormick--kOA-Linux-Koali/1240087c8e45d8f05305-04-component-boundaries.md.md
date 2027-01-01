@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/04-component-boundaries.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 0a8be7d28dce53f040b9730840e2114668b3a99a9ea4ba74530a030ef2bc7ad9 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/04-component-boundaries.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: ae2306a8e7a4dfaa5152ac5a1478219ff47d66b2acccd547a2ef1e7778e1f533 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -193,7 +193,6 @@ The active set includes:
 
 | Component | Primary responsibility boundary |
 | --- | --- |
-| Ariane Runtime | Deterministic local navigation and user interaction orchestration; optional external voice is an integration, not local authority. |
 | Audit Broker | Collection, routing, and selective preservation of declared audit and evidence events. |
 | GF Wordbench | Development-time grammatical construction, compilation, and validation. |
 | Governance Policy Runtime | Authorization, disclosure, consent, privileged decisions, and governed exceptions in profiles that deploy it. |
@@ -340,14 +339,6 @@ GF Wordbench is optional GF-focused tooling inside Architect development workflo
 
 The runtime does not silently compile or redefine grammar authority.
 
-#### Ariane Runtime and external voice services
-
-Ariane Runtime owns deterministic local navigation and interaction orchestration.
-
-Approved external voice services supply optional voice processing through integration contracts.
-
-The voice provider does not own local navigation state, authority, policy, or action execution.
-
 #### SenTient and authoritative components
 
 SenTient may inspect approved inputs and produce isolated research output.
@@ -435,7 +426,6 @@ This document does not create an independent component-requirement set. Product 
 | `LOCK-AI-002` | External AI output remains candidate input and cannot directly mutate authoritative state. |
 | `LOCK-PROFILE-001` | Profile-specific rules do not become global implicitly. |
 | `LOCK-PROFILE-002` | Profile inheritance and overlay composition remain explicit. |
-| `LOCK-ARI-001` | Ariane local navigation remains available without external voice. |
 | `LOCK-ARI-002` | External voice remains optional and non-authoritative. |
 
 A future product requirement projection may be added only after its requirement identifiers, statements, decisions, tests, evidence, and traceability links are active in their canonical registries.
@@ -627,14 +617,6 @@ The gateway accepts user-selected material and transfers it into the applicable 
 
 It does not publish the material across unrelated domains and does not become the owner of the resulting kOA Mediatheque record.
 
-### 8.7 Ariane interactions
-
-Ariane invokes component capabilities through declared commands or navigation contracts.
-
-Ariane does not bypass component authorization, policy, or data ownership.
-
-An external voice service produces input for Ariane through an integration contract and does not execute component mutations directly.
-
 ### 8.8 Kristal interactions
 
 Kristal Runtime consumes verified Kristal artifacts and presents their epistemic content according to its contract.
@@ -676,7 +658,6 @@ Their interactions use declared contracts and preserve their respective authorit
 | `DEC-AI-001` | Establishes the strict external-AI boundary and candidate-output treatment. |
 | `DEC-PROFILE-001` | Defines primary profiles and composable overlays without implicit inheritance. |
 | `DEC-LANG-001` | Separates development-time language construction from runtime compiled-artifact consumption. |
-| `DEC-ARI-001` | Preserves local deterministic Ariane navigation while making external voice optional. |
 
 ### 9.2 Related ADRs
 
@@ -735,7 +716,6 @@ This document conforms when all of the following checks pass:
 19. Resource Governor and Governance Policy Runtime boundaries remain separate;
 20. UCKK publication follows gateway authorization and bridge transport without authority collapse;
 21. GF Wordbench and SemantiK Architect Runtime boundaries remain separate;
-22. Ariane local navigation does not depend on external voice;
 23. SenTient is not an authority source or mandatory baseline dependency;
 24. derived projections preserve source provenance;
 25. component replacement tests preserve data and contract compatibility;
@@ -779,7 +759,6 @@ Konnaxion owns a record. It requests a disclosure decision from the Governance P
 
 ### 11.4 kOA Mediatheque ingestion
 
-A user selects local media in Ariane. Ariane sends a bounded command to the kOA Mediatheque, which verifies and stores the authoritative local record. A later request to publish that record to UCKK follows Publication Gateway authorization and UCKK Publication Bridge transport. Ariane and the bridge do not become media owners.
 
 ### 11.5 Resource pressure
 
@@ -788,10 +767,6 @@ kOA Mediatheque requests a transcode worker. The Resource Governor permits one l
 ### 11.6 SenTient research result
 
 SenTient produces a candidate classification in an isolated research workspace. The result is advisory. An authorized Konnaxion import operation reviews and accepts selected values before any authoritative Konnaxion state changes.
-
-### 11.7 Ariane voice loss
-
-The approved external voice integration is unavailable. Ariane retains keyboard, pointer, touch, and local deterministic navigation. No alternate voice provider or embedded AI model is activated.
 
 ### 11.8 Component implementation replacement
 

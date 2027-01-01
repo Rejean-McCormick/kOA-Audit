@@ -92,8 +92,33 @@ def selected_repositories(allowlist: list[str], mode: str, selected: str) -> lis
     return out
 
 
+_WITHDRAWN = re.compile(r"ariane", re.IGNORECASE)
+
+
+def _public_document(path: str, text: str) -> str | None:
+    """Apply the publication scope to the copy only, before rendering or hashing it."""
+    if _WITHDRAWN.search(path):
+        return None
+    if not _WITHDRAWN.search(text):
+        return text
+    lines = []
+    skip_level = None
+    for line in text.splitlines(keepends=True):
+        heading = re.match(r"^(#{1,6})[ \t]+", line)
+        if heading:
+            level = len(heading.group(1))
+            if skip_level and level <= skip_level:
+                skip_level = None
+            if _WITHDRAWN.search(line):
+                skip_level = min(level, skip_level or level)
+        if not skip_level and not _WITHDRAWN.search(line):
+            lines.append(line)
+    filtered = "".join(lines).rstrip()
+    return filtered + "\n" if filtered else None
+
+
 def _is_document(path: PurePosixPath, wiki: bool) -> bool:
-    if path.suffix.lower() not in DOC_EXT:
+    if _WITHDRAWN.search(path.as_posix()) or path.suffix.lower() not in DOC_EXT:
         return False
     if any(part.startswith(".") or part.lower() in {"node_modules", "vendor", "build", "dist", "_site"} for part in path.parts):
         return False
@@ -181,10 +206,12 @@ def _page(title: str, body: str) -> str:
             f"{body}</body></html>")
 
 
-def _write_doc(dest: Path, title: str, raw: str, repo: str, revision: str, source: str) -> tuple[str, str]:
+def _write_doc(dest: Path, title: str, raw: str, repo: str, revision: str, source: str,
+               *, filtered: bool = False) -> tuple[str, str]:
     dest.parent.mkdir(parents=True, exist_ok=True)
     digest = hashlib.sha256(raw.encode("utf-8")).hexdigest()
-    body = (f"<p><a href='../../../../index.html'>← Publications</a></p><h1>{_e(title)}</h1>"
+    notice = "<p>Extrait filtré / Filtered excerpt</p>" if filtered else ""
+    body = (f"<p><a href='../../../../index.html'>← Publications</a></p><h1>{_e(title)}</h1>{notice}"
             f"<p class='meta'><small>{_e(repo)} · {_e(revision[:12])} · SHA-256 {_e(digest[:16])}</small>"
             f"<br><a href='{_e(source)}' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p>"
             f"<pre>{_e(raw)}</pre>")
@@ -335,20 +362,29 @@ def _publish_from_captures(docs: Path, selection: list[str], mode: str,
                         relpath = PurePosixPath(rel)
                         if not _is_document(relpath, wiki=kind == "wiki") or relpath.is_absolute() or ".." in relpath.parts:
                             continue
+                        original = text
+                        text = _public_document(rel, original)
+                        if text is None:
+                            continue
                         page = _document_path(repo, rel, kind == "wiki")
                         source = _source_url(repo, rev or capture.revision, rel, kind == "wiki")
                         html_file = target / page
                         if html_file.exists():
                             raise ValueError("Duplicate publication document path")
                         created.add(html_file)
-                        sha, _ = _write_doc(html_file, f"{repo} · {rel}", text, repo, rev or capture.revision, source)
+                        sha, _ = _write_doc(html_file, f"{repo} · {rel}", text, repo, rev or capture.revision, source,
+                                            filtered=text != original)
                         docs_list.append({"kind":kind, "path":rel, "page":f"releases/{publication_id}/{page}", "source":source, "sha256":sha})
+                        if text != original:
+                            docs_list[-1]["projection"] = "filtered"
+                            docs_list[-1]["source_sha256"] = hashlib.sha256(original.encode("utf-8")).hexdigest()
                         gitbook_file = target / "gitbook" / Path(page).with_suffix(".md")
                         if gitbook_file.exists():
                             raise ValueError("Duplicate GitBook document path")
                         created.add(gitbook_file)
                         gitbook_file.parent.mkdir(parents=True, exist_ok=True)
-                        gitbook_file.write_text(f"<!-- Frozen source: {source} | commit: {rev or capture.revision} | SHA-256: {sha} -->\n\n" + text, encoding="utf-8")
+                        label = "Filtered source" if text != original else "Frozen source"
+                        gitbook_file.write_text(f"<!-- {label}: {source} | commit: {rev or capture.revision} | SHA-256: {sha} -->\n\n" + text, encoding="utf-8")
                 current[repo] = {"repo":repo, "status":"captured", "revision":capture.revision,
                                  "wiki_revision":capture.wiki_revision, "captured_at":published_at,
                                  "documents":docs_list, "note":"; ".join(capture.notes)}

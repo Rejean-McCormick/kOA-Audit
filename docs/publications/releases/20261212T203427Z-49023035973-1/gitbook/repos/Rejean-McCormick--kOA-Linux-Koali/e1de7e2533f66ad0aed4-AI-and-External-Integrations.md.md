@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/AI-and-External-Integrations | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 4ee1e217fa4ab5962cfe490e14db2362886392b28b9e0a51897c559fe4af30e1 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/AI-and-External-Integrations | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: f1d02ed38d4b914db52bcdaeaedf3699a541642a8ecd219dfa041d5c77d78188 -->
 
 <!-- Navigational projection. Normative authority remains in the repository docs/ corpus. -->
 
@@ -16,7 +16,6 @@ External outputs remain non-authoritative unless an explicit review and admissio
 
 | Integration | Type | Role | Authority | Availability | Contract |
 | --- | --- | --- | --- | --- | --- |
-| Ariane Voice | external_voice | Optional voice-input surface for Ariane. | non_authoritative | optional | [contract](../blob/main/docs/contracts/integrations/ariane-voice.integration.json) |
 | ChatGPT | external_ai | Approved candidate metadata and analysis surface. | non_authoritative | optional | [contract](../blob/main/docs/contracts/integrations/chatgpt.integration.json) |
 | Gamma | external_media_service | Optional external presentation surface. | non_authoritative | optional | [contract](../blob/main/docs/contracts/integrations/gamma.integration.json) |
 | Suno | external_media_service | Optional external media-generation surface. | non_authoritative | optional | [contract](../blob/main/docs/contracts/integrations/suno.integration.json) |

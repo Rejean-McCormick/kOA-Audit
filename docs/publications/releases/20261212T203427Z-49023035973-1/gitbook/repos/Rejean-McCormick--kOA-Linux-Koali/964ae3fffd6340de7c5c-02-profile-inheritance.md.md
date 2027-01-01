@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/02-profile-inheritance.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 530ceb0d7f8db9c4d3ea3a79a076adb4b09f2bee042e1b101478a5d3597e17b9 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/02-profile-inheritance.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 3affc2a6e445ccd96ca758334799843aac0224b5365f6718d0660c5c728d6f45 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -458,7 +458,6 @@ The effective profile preserves:
 
 - no native AI;
 - optional approved external surfaces only;
-- Ariane local non-voice navigation;
 - deterministic local kOA Mediatheque processing and deterministic UCKK package validation;
 - optional and non-authoritative SenTient in eligible profiles;
 - explicit integration classification and removal;
@@ -507,8 +506,6 @@ Version succession is not inheritance. Historical versions remain evidence and d
 - **REQ-PROFILE-INHERIT-022 — SHALL:** Every enabled effective capability have complete dependency closure across components, authorities, data, artifacts, resources, integrations, and environment conditions.
 - **REQ-PROFILE-INHERIT-023 — SHALL NOT:** A profile or overlay acquire authority to write another component's canonical data through inheritance or composition.
 - **REQ-PROFILE-INHERIT-024 — SHALL:** Profile composition preserve the separation of Resource Governor from Governance Policy Runtime, Publication Gateway from UCKK-specific transport, and inbound import acceptance from outbound disclosure.
-- **REQ-PROFILE-INHERIT-025 — SHALL:** Profile composition preserve the no-native-AI baseline and represent ChatGPT, Suno, Gamma, and the approved Ariane voice adapter only as optional external surfaces.
-- **REQ-PROFILE-INHERIT-026 — SHALL:** Profile composition preserve Ariane local non-voice navigation independently of external AI and external voice.
 - **REQ-PROFILE-INHERIT-027 — SHALL:** SenTient remain optional, isolated, non-authoritative, and limited to eligible development or build profiles after all profile composition.
 - **REQ-PROFILE-INHERIT-028 — SHALL:** An effective profile conformance claim identify the primary profile, all applied overlays, active exceptions, effective contract version, applicable release set, tests, and evidence.
 - **REQ-PROFILE-INHERIT-029 — SHALL NOT:** A profile claim include inherited or composed behavior when any relationship, dependency, conflict, test, evidence item, or authority reference is unresolved.
@@ -739,7 +736,6 @@ This document is conformant when validation confirms:
 18. security, offline, lifecycle, and integration rules preserve global locks;
 19. no native AI enters an effective profile;
 20. approved external AI surfaces remain optional and non-authoritative;
-21. Ariane local navigation remains independent of external voice;
 22. SenTient remains optional, isolated, non-authoritative, and eligible-profile-only;
 23. exceptions remain bounded and separately visible;
 24. effective-profile claims include all contributing versions, tests, and evidence;

@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/07-ai-read-write-protocol.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: c1395de48aa69777c88d63d46dc648851cdad9164c2704e86bd6785bc1b39baa -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/07-ai-read-write-protocol.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: e83e64b42088cae4e0ef1dc11fdcc0933fc0a4576872fad05bb7998438f22441 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -804,7 +804,6 @@ When reviewing a proposed change, the AI agent checks the following order.
 - Are approved external AI surfaces explicit and optional?
 - Are AI outputs treated as candidate inputs?
 - Is SenTient still isolated and non-authoritative?
-- Does Ariane local navigation remain functional without external voice?
 - Are kOA Mediatheque processing and UCKK package validation deterministic and non-AI by default?
 
 ### 10.8 Validation honesty
@@ -903,7 +902,6 @@ The following assumptions are prohibited unless active authority explicitly stat
 - SenTient belongs to the user baseline;
 - AI output may be written directly to canonical stores;
 - UCKK performs native AI classification;
-- Ariane requires AI for local navigation;
 - profiles inherit one another by similarity;
 - code behavior overrides documentation;
 - generated context is always complete;

@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/09-ai-boundary.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 9d5e2c9a783982c9a59598b839d67eaf0074b57af3464fd05878f18524950553 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/09-ai-boundary.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 1184dc47213deda2b9f2d77e80df5c7ff2b43c0438d041af7bd5e8ec0c026592 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -15,7 +15,6 @@
     "generated/decision-index.json",
     "contracts/terminology.contract.json",
     "contracts/system.contract.json#/ai_boundary",
-    "contracts/subsystems/ariane.subsystem.json",
     "contracts/subsystems/sentient.subsystem.json",
     "generated/component-catalog.json#/components/koa_mediatheque",
     "contracts/integration-types.contract.json",
@@ -97,7 +96,6 @@
     "ai-boundary",
     "external-ai",
     "offline-continuity",
-    "ariane",
     "sentient",
     "koa_mediatheque",
     "uckk_publication",
@@ -116,7 +114,6 @@ This document defines the global boundary between the kOA Operating Environment 
 
 The boundary preserves a deterministic, locally useful, offline-capable core while allowing a small set of explicitly approved external AI surfaces for user-requested assistance.
 
-It also defines how AI-assisted results enter component-owned state, how optional SenTient processing is isolated, and how Ariane remains usable when voice or external AI services are unavailable.
 
 ## 2. Scope
 
@@ -126,7 +123,6 @@ This document applies to:
 - all first-party components;
 - all external AI integrations;
 - all prompts, context packages, provider requests, provider responses, generated files, and AI-assisted imports;
-- the approved Ariane voice adapter;
 - SenTient;
 - AI-assisted development and documentation workflows;
 - data disclosure, consent, cultural rights, provenance, audit, recourse, and portability controls associated with AI use.
@@ -142,7 +138,6 @@ The canonical sources are:
 `text
 contracts/system.contract.json#/ai_boundary
 contracts/integration-types.contract.json
-contracts/subsystems/ariane.subsystem.json
 contracts/subsystems/sentient.subsystem.json
 generated/component-catalog.json#/components/koa_mediatheque
 contracts/artifact-classes.contract.json
@@ -158,7 +153,6 @@ Their ownership roles are:
 | --- | --- |
 | Global AI boundary and native-AI prohibition | `system.registry.json#/ai_boundary` |
 | Approved surface identity, capabilities, data classes, and provider behavior | `integrations.registry.json` |
-| Ariane Runtime responsibility | `components.registry.json#/components/ariane_runtime` |
 | SenTient responsibility and isolation | `components.registry.json#/components/sentient` |
 | kOA Mediatheque deterministic core responsibility | `components.registry.json#/components/koa_mediatheque` |
 | Receipt and package classes | `artifact-classes.registry.json` |
@@ -171,7 +165,6 @@ The canonical terminology includes:
 
 - **native AI** — AI shipped and executed as part of the kOA baseline;
 - **external AI surface** — an optional external capability accessed through an explicit user-triggered and capability-scoped boundary;
-- **approved Ariane voice adapter** — the optional approved external voice path used by Ariane without replacing local deterministic navigation;
 - **candidate input** — an unaccepted result that has no authority over component-owned state.
 
 ## 4. Model and Responsibilities
@@ -184,7 +177,6 @@ The AI boundary has four zones:
 | --- | --- | --- |
 | Deterministic local core | Component runtimes, local navigation, kOA Mediatheque core, rule execution, owned data | Normal component and system authority |
 | AI integration boundary | Context selection, policy checks, disclosure controls, provider request and response handling | Boundary enforcement only |
-| External AI surface | ChatGPT, Suno, Gamma, or the approved Ariane voice adapter | No kOA product authority |
 | Candidate review and import | Human or component validation of returned content | Owning user or component decides acceptance |
 
 No provider response crosses directly from the external surface into authoritative state.
@@ -198,7 +190,6 @@ The active approved set is:
 | ChatGPT | User-requested language, analysis, drafting, or assistance tasks permitted by its integration manifest | None |
 | Suno | User-requested music-generation tasks permitted by its integration manifest | None |
 | Gamma | User-requested presentation-generation tasks permitted by its integration manifest | None |
-| Approved Ariane voice adapter | Optional external voice interaction for Ariane | None; non-vocal Ariane remains local |
 
 The integration registry owns the exact capabilities and transferable data classes for each surface.
 
@@ -248,7 +239,6 @@ renderer=requirements-list-v1
 - **REQ-AI-001 — SHALL NOT:** The kOA baseline include or require a native AI runtime for core operation.
 - **REQ-AI-002 — SHALL:** The declared core capability envelope remain usable without Internet access and without an external AI surface.
 - **REQ-AI-003 — SHALL:** External AI access occur only through an active integration registered in `integrations.registry.json`.
-- **REQ-AI-004 — SHALL:** The approved external AI surface set remain limited to ChatGPT, Suno, Gamma, and the approved Ariane voice adapter unless an accepted owner decision changes that set.
 - **REQ-AI-005 — SHALL:** Every external AI invocation be initiated by an explicit user action for a declared capability.
 - **REQ-AI-006 — SHALL NOT:** A component perform an autonomous, hidden, or unbounded external AI invocation.
 - **REQ-AI-007 — SHALL:** Every invocation declare its purpose, destination surface, requested operation, and data classes before transfer.
@@ -264,8 +254,6 @@ renderer=requirements-list-v1
 - **REQ-AI-017 — SHALL NOT:** Prompt text, model output, model confidence, or provider availability be treated as architectural authority.
 - **REQ-AI-018 — SHALL:** Failure of an external AI surface disable only the capability that depends on that surface.
 - **REQ-AI-019 — SHALL:** External AI failure preserve authoritative local state and deterministic local workflows.
-- **REQ-AI-020 — SHALL:** Ariane Runtime provide deterministic non-vocal local navigation independently of the approved Ariane voice adapter.
-- **REQ-AI-021 — SHALL:** Ariane voice interaction become unavailable without changing local navigation authority when its approved adapter is unavailable, unauthorized, or disconnected.
 - **REQ-AI-022 — SHALL:** SenTient remain optional, isolated, task-activated, and non-authoritative.
 - **REQ-AI-023 — SHALL:** SenTient outputs remain candidate inputs until reviewed and imported through an owning component interface.
 - **REQ-AI-024 — SHALL NOT:** SenTient receive direct write access to another component's authoritative data store.
@@ -317,28 +305,6 @@ Candidate acceptance follows:
 
 Acceptance is explicit. Viewing or downloading a response is not acceptance.
 
-### 6.3 Ariane voice transition
-
-Ariane operates through two separate paths:
-
-`text
-local deterministic controls
-→ Ariane Runtime
-→ local navigation
-`
-
-and:
-
-`text
-explicit voice action
-→ approved Ariane voice adapter
-→ validated intent candidate
-→ Ariane Runtime
-→ local navigation
-`
-
-Loss of the voice path returns Ariane to local deterministic controls. It does not alter the local navigation model.
-
 ### 6.4 SenTient task
 
 A SenTient task follows:
@@ -384,7 +350,6 @@ Removal of an AI integration follows:
 | Candidate review rejected | Discard or retain as non-authoritative working material | Authoritative destination unchanged |
 | Import validation fails | Reject import | Previous component-owned state |
 | Provenance persistence fails where required | Do not complete the governed import | Previous authoritative state |
-| Ariane voice adapter unavailable | Disable voice interaction | Non-vocal Ariane navigation |
 | SenTient resource limit reached | Pause, queue, or terminate the task | Core services and owned data |
 | Integration removed | Disable its capability | Export, restore, portability, and non-AI core |
 
@@ -403,12 +368,6 @@ The adapter does not scrape unrelated component stores or enlarge the context au
 Governance Policy Runtime participates only when the requested transfer requires a governed decision.
 
 A policy denial or unavailable required policy authority stops transfer. The integration adapter cannot substitute its own approval.
-
-### 8.3 Ariane
-
-Ariane Runtime owns local deterministic navigation.
-
-The approved Ariane voice adapter produces an intent candidate. Ariane Runtime validates that candidate against local allowed actions before performing navigation.
 
 ### 8.4 SenTient
 
@@ -439,11 +398,9 @@ They enter the repository only after normal review, validation, traceability, an
 The following decisions are closed:
 
 - kOA has no required native AI baseline;
-- ChatGPT, Suno, Gamma, and the approved Ariane voice adapter are the approved external AI surfaces;
 - approved external surfaces are optional;
 - external AI output is not authoritative;
 - external providers do not own kOA state;
-- Ariane remains usable without voice or external AI;
 - SenTient is optional, isolated, task-activated, and non-authoritative;
 - kOA Mediatheque core behavior is deterministic and independent of external AI;
 - an AI-generated artifact follows the same lifecycle controls as a comparable non-AI artifact;
@@ -457,7 +414,6 @@ Prohibited assumptions include:
 - using a model response as a policy decision or conformance result;
 - accepting a response because it is fluent, confident, or formatted correctly;
 - allowing prompt instructions to override canonical registries or active documents;
-- assuming Ariane voice and Ariane navigation are the same capability;
 - assuming SenTient is required for search, enrichment, or daily operation;
 - describing deterministic local processing as native AI without an accepted decision;
 - creating a hidden background provider dependency;
@@ -476,7 +432,6 @@ This document is conformant when:
 7. every approved surface declares capability, data, authentication, retention, deletion, failure, and removal behavior;
 8. external AI outputs remain candidate inputs until explicit acceptance;
 9. no external AI surface owns authoritative product state;
-10. Ariane local navigation remains independent of the voice adapter;
 11. SenTient remains optional, isolated, task-activated, and non-authoritative;
 12. kOA Mediatheque core capabilities remain available without external AI;
 13. every governed transfer applies data classification, consent, cultural-rights, and disclosure controls;
@@ -517,12 +472,6 @@ The generated audio remains an external result until it is reviewed, assigned pr
 A user requests a presentation from a bounded set of approved source material.
 
 The resulting presentation is a proposed artifact. Publication, release, or conformance status does not follow from Gamma generation.
-
-### 11.4 Ariane voice outage
-
-The approved Ariane voice adapter is unavailable.
-
-Voice interaction is disabled. The user continues navigation through Ariane Runtime's local deterministic controls.
 
 ### 11.5 SenTient enrichment
 

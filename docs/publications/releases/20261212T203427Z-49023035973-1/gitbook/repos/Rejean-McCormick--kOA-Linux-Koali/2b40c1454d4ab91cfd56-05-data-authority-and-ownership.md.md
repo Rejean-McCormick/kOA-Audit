@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/05-data-authority-and-ownership.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 645f56ed954fd29b5f19252233be9092cda0cf9bd9b858a63ba3fdc9ddf2e1f5 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/05-data-authority-and-ownership.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 30a76e94fc0c08db744853f2af9258d908369f6ec4d6172a6d17a19398835f70 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -126,7 +126,6 @@ This document applies to:
 - Kristal artifacts and epistemic identity;
 - Orgo workflow and orchestration state;
 - Konnaxion domain state;
-- Ariane interaction and local experience state;
 - receipts, audit evidence, provenance, release records, and conformance evidence;
 - caches, indexes, replicas, projections, search stores, analytical stores, exports, and AI contexts;
 - backup, restore, migration, synchronization, publication, disclosure, import, and credible-exit operations;

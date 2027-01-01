@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/Koali-Control-Panel/blob/a062e8b89edb78655bb692f1e7d35666ead48034/README.md | commit: a062e8b89edb78655bb692f1e7d35666ead48034 | SHA-256: 8d23028da130d0ce527db2fb3f9d8d70d917c04c40aa49f23f3c5530ad98b563 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/Koali-Control-Panel/blob/a062e8b89edb78655bb692f1e7d35666ead48034/README.md | commit: a062e8b89edb78655bb692f1e7d35666ead48034 | SHA-256: dba4f8d81477ba72060bc8ee23b06817bd48a14033647fff0fc784b4a8b2a792 -->
 
 <!-- koa-multilingual-v6-20261129:begin -->
 > **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
@@ -47,7 +47,6 @@ qualification scope  koali_core_pre_subsystem
 final profile         sovereign-linux-node
 
 Konnaxion            placeholder_until_integration
-Ariane               deferred_until_koali_integration_test
 Orgo                 draft_not_admitted
 Semantik Architect   deferred_not_admitted
 ```
@@ -95,7 +94,6 @@ Useful core actions:
 
 The Build tab keeps a separate **Final profile assembly (strict / subsystem-aware)** section. Actions such as **Generate Effective Profile**, **Assemble --check**, **FINAL PROFILE ASSEMBLY**, **Build System Image**, VALIDATION and RELEASE retain full target semantics.
 
-For `sovereign-linux-node`, unresolved Konnaxion/Ariane/Orgo/Semantik Architect authority is therefore expected to block final-target qualification until each subsystem is genuinely integrated and admitted. 2.5.0 never rewrites their `source.lock.json` values merely to advance the core workflow.
 
 The normal development workspace profile remains `developer-windows-wsl`; choosing a final build profile no longer overwrites that development context.
 
@@ -252,7 +250,6 @@ The action names are Control Panel orchestration configuration only. Their seman
 - makes **STABILIZE KOALI CORE** the primary environment progression path;
 - separates core build checks from strict final-profile assembly;
 - keeps Konnaxion as a declared placeholder workflow state, not a fabricated admitted source;
-- defers Ariane, Orgo and Semantik Architect from core qualification while preserving their strict final-profile requirements;
 - keeps final `sovereign-linux-node` validation/assembly available as a separate strict path;
 - preserves the development workspace profile when selecting a final assembly target;
 - integrates directly with LevelUpDiag-Koali 2.2.0 structured summaries, including qualification scope and deferred-subsystem metadata;

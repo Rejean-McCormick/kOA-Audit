@@ -1,4 +1,4 @@
-<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/00-governance/10-interfile-alignment-locks.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/00-governance/10-interfile-alignment-locks.md</h1><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 e86f2426dc136fea</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/10-interfile-alignment-locks.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/00-governance/10-interfile-alignment-locks.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/00-governance/10-interfile-alignment-locks.md</h1><p>Extrait filtré / Filtered excerpt</p><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 bf95de532126c194</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/10-interfile-alignment-locks.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
 {
   &quot;doc_id&quot;: &quot;DOC-GOV-010&quot;,
   &quot;document_class&quot;: &quot;normative_markdown&quot;,
@@ -384,7 +384,6 @@ The domain prefix identifies the principal architectural area.
 | `LOCK-AI-*` | AI boundary |
 | `LOCK-SENT-*` | SenTient isolation and authority |
 | `LOCK-UCKK-*` | UCKK behavior and integrations |
-| `LOCK-ARI-*` | Ariane behavior |
 | `LOCK-COMP-*` | Component boundaries |
 | `LOCK-DATA-*` | Data authority and ownership |
 | `LOCK-GOV-*` | Resource and governance authorities |
@@ -1005,16 +1004,6 @@ renderer=lock-catalog-v1
 - `LOCK-PROFILE-002` — Profile inheritance is explicit and machine-readable.
 - `LOCK-IMPL-001` — A recipe or example is non-normative unless an active profile explicitly adopts it.
 - `LOCK-IMPL-002` — systemd, Quadlet, Wayland, and no-GNOME remain profile-scoped implementation choices.
-
-#### AI, UCKK, Ariane, and SenTient
-
-- `LOCK-AI-001` — The global baseline contains no native generative AI, classifier, summarizer, embedding model, autonomous routing model, or autonomous agent.
-- `LOCK-AI-002` — External AI outputs are candidate inputs and cannot directly mutate authoritative state.
-- `LOCK-SENT-001` — SenTient is optional, isolated, non-authoritative, and absent from the default user baseline.
-- `LOCK-MEDIATHEQUE-001` — Local kOA Mediatheque ingestion, validation, and processing are deterministic and non-AI.
-- `LOCK-MEDIATHEQUE-002` — External AI and creative-media adapters remain explicit, candidate-producing, and non-authoritative.
-- `LOCK-ARI-001` — Ariane local navigation functions without AI.
-- `LOCK-ARI-002` — Ariane external voice is optional and its failure does not disable local navigation.
 
 #### Components and data authority
 

@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/03-component-integration-boundaries.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 91ff4a9a156a7142d68c7f65252a0301fbb63ef5281e32024900b2ee97814c68 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/03-component-integration-boundaries.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 702dc7d36530d2141167c01ab27a792f95366da7371b72fca39cc01712569ce8 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -221,7 +221,6 @@ The supported integration classes are:
 | Verified artifact exchange | Immutable or versioned packages validated before use. |
 | Runtime Pack or Exchange package | Controlled knowledge-runtime distribution. |
 | PGF and language manifest | Deterministic language-runtime activation. |
-| Atlas Pack | Structured Ariane navigation capability. |
 | Validated configuration | Explicit component configuration owned by the deployment contract. |
 | Evidence reference | Selective proof without direct access to another component’s internal evidence store. |
 | Explicit migration contract | Versioned state transformation during a controlled migration. |
@@ -667,12 +666,6 @@ A consuming component references or queries Kristal through a declared interface
 GF Wordbench is optional GF-focused tooling within SemantiK Architect development/build workflows and owns only the GF-specific workbench inputs assigned by that subsystem.
 
 The SemantiK Architect runtime boundary consumes verified language packs and their declared backend assets. GF-backed deployments may consume PGF artifacts; other renderer families use their own declared assets. Runtime use does not transfer source-authoring authority to the host runtime.
-
-### 8.4 Ariane and applications
-
-Ariane produces bounded navigation or action requests through approved application interfaces.
-
-The receiving application validates the request and commits its own data. Ariane does not gain direct database access and does not become the application’s authorization authority.
 
 ### 8.5 kOA Mediatheque and its gateways
 

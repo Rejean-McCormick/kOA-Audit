@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/28-uckk-external-services-and-transport-interfaces.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 48a9fa832a01773139470b048cfdd5a36afb94c2be958308285d9d345a2351e9 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/28-uckk-external-services-and-transport-interfaces.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 8e7be53a15538a7ad1cdadd8f9139f679cf7386a539b2a4369f330c76c0c4632 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -26,7 +26,6 @@
     "02-system/23-code-and-filesystem-architecture.md",
     "contracts/integrations/uckk-import.integration.json",
     "contracts/integrations/uckk-publication.integration.json",
-    "contracts/integrations/ariane-voice.integration.json",
     "contracts/integrations/chatgpt.integration.json",
     "contracts/integrations/gamma.integration.json",
     "contracts/integrations/suno.integration.json"
@@ -101,12 +100,6 @@ integrations/uckk/tests/test_boundary.py
 ## 3. Approved External Service Boundaries
 
 ```text
-integrations/external-services/ariane-voice/README.md
-integrations/external-services/ariane-voice/integration.toml
-integrations/external-services/ariane-voice/policy.toml
-integrations/external-services/ariane-voice/health.toml
-integrations/external-services/ariane-voice/tests/test_boundary.py
-integrations/external-services/ariane-voice/tests/test_failure.py
 integrations/external-services/chatgpt/README.md
 integrations/external-services/chatgpt/integration.toml
 integrations/external-services/chatgpt/policy.toml

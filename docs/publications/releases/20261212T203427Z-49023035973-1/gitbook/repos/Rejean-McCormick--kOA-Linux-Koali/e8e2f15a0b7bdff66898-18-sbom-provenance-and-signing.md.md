@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/18-sbom-provenance-and-signing.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 646c00876f347995ec1d4c8a1a13b36b1020b84af6764220cf9c79044575bd1f -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/18-sbom-provenance-and-signing.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 26403f7c41b39ea9f72b8c3fb5706c27b02ee6e3769af43f2b33d1ce24abf55d -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -179,7 +179,6 @@ This document applies to:
 - governance policy bundles;
 - compiled language artifacts;
 - Kristal Runtime Packs;
-- Ariane Atlases and drivers;
 - migration and schema artifacts;
 - build manifests;
 - release manifests;
@@ -444,7 +443,6 @@ Key classes remain distinct.
 | System release signing | Sign system-channel artifacts or releases. |
 | Services release signing | Sign services-channel artifacts or releases. |
 | Governance signing | Sign governance policy bundles and governance releases. |
-| Knowledge signing | Sign Kristal, language, Ariane, or other knowledge-channel artifacts. |
 | Authority recognition | Sign authority or trust-recognition statements. |
 | Provenance attestation | Sign build or creation provenance statements. |
 | Audit anchoring | Protect audit evidence or independent evidence anchors. |

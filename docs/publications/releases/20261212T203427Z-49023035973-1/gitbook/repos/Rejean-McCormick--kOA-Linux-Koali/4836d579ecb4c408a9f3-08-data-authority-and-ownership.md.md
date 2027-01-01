@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/08-data-authority-and-ownership.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 2c4ef6b5c6ae07b1af068df5fd95ad4a79bc8e512841fdb654435caa418dfbf9 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/08-data-authority-and-ownership.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: ee3139d37a677d043c5ae279d9f2e1982ed112c1b7a9f98a9bbdc345d9c91bad -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -761,8 +761,6 @@ PostgreSQL process
 │ └── identity: orgo_runtime
 ├── database or schema: konnaxion
 │ └── identity: konnaxion_runtime
-├── database or schema: ariane
-│ └── identity: ariane_runtime
 └── database or schema: uckk
  └── identity: uckk_external_platform
 `

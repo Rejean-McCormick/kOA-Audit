@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/Konnaxion/blob/9a06efa4d85332604a41e69646da74e82a3bfda0/docs/Konnaxion_UserWorkflow_Documentation_v0_1.md | commit: 9a06efa4d85332604a41e69646da74e82a3bfda0 | SHA-256: 6244825107ccfdff402b0aed0f447d1ffe6747cd39369982087e7a32437d63d3 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/Konnaxion/blob/9a06efa4d85332604a41e69646da74e82a3bfda0/docs/Konnaxion_UserWorkflow_Documentation_v0_1.md | commit: 9a06efa4d85332604a41e69646da74e82a3bfda0 | SHA-256: 0ba10c3632d8fdd2463d74d40ee4e2bee1a17fd99979529f606d382d946a5289 -->
 
 > **Legacy narrative notice (2026-09-22):** This long-form v0.1 workflow document predates the canonical navigation cleanup. For current product labels, suite grouping, Konsensus ownership and sidebar placement, use `Technical-Reference/NAVIGATION_AND_SHELL_CONTRACT.md`, `Technical-Reference/DocV14/Konnaxion v14 - Site Navigation Map.md`, and `Konnaxion_User_Workflows.md`. In particular, **ethiKos** is the canonical visible spelling; Konsensus is product-owned by ethiKos; EkoH and Team Builder are shared capabilities; Insights is a standalone suite using `/reports/*`; and KonTrol is the administration/governance suite. Older references to a standalone Kollective Intelligence navigation module are historical/conceptual, not the current shell contract.
 
@@ -96,7 +96,6 @@ Apprendre
 - **Samuel — expert métier:** veut contribuer sans imposer son autorité comme vérité unique.
 - **Lina — apprenante:** veut suivre un parcours, prouver ses compétences et obtenir une certification.
 - **Omar — builder:** veut coordonner un projet, préserver les fichiers et produire un pack reproductible.
-- **Ariane — artiste ou médiatrice culturelle:** veut publier une œuvre, l’archiver et collaborer.
 - **Équipe admin — gouvernance et modération:** veut auditer, configurer, modérer et préserver la confiance.
 
 
@@ -873,7 +872,6 @@ But utilisateur:
 Scénario:
 
 ```text
-Ariane numérise une collection de photos locales.
 Elle les ajoute à Konservation.
 Elle crée une galerie virtuelle sur l’histoire d’un quartier.
 ```

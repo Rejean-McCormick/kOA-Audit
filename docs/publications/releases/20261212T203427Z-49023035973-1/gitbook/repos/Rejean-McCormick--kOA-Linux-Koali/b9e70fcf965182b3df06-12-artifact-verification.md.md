@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/12-artifact-verification.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 8407f04716534f5194e05475b5d623adf0d53e944ad2d7160e560d91e318ef1a -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/12-artifact-verification.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: b36fc6b689a7ef323f7f3d1904b08c7e4929efb8b8b3e6e3eec5f4bfbe56057f -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -140,7 +140,6 @@ This document applies to:
 - every artifact registered in an active artifact class;
 - artifacts in the system, services, governance, and knowledge release channels;
 - Release Sets;
-- system images, service artifacts, policy bundles, Runtime Packs, Kristal artifacts, compiled language packs, Ariane artifacts, offline bundles, sovereignty bundles, and other registered artifact classes;
 - artifacts received from repositories, mirrors, removable media, offline transfer, control planes, build systems, or local publication workflows;
 - verification before publication, import, installation, staging, migration, activation, rollback, recovery, or conformance claims;
 - artifact identity, schema, class, channel, integrity, provenance, trust, compatibility, authorization, quarantine, revocation, receipts, tests, and evidence.

@@ -1,4 +1,4 @@
-<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/01-constitution/09-offline-continuity.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/01-constitution/09-offline-continuity.md</h1><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 856c0553ba71aeb1</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/09-offline-continuity.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/01-constitution/09-offline-continuity.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/01-constitution/09-offline-continuity.md</h1><p>Extrait filtré / Filtered excerpt</p><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 379dc1281f0d2b0f</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/09-offline-continuity.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
 {
   &quot;doc_id&quot;: &quot;DOC-CONST-009&quot;,
   &quot;document_class&quot;: &quot;normative_markdown&quot;,
@@ -80,7 +80,6 @@
     &quot;fail-closed&quot;,
     &quot;external-integrations&quot;,
     &quot;ai-boundary&quot;,
-    &quot;ariane&quot;,
     &quot;koa_mediatheque&quot;,
     &quot;uckk_publication&quot;,
     &quot;sentient&quot;,
@@ -112,7 +111,6 @@ This document applies globally to:
 - cross-component communication;
 - external integrations and federation peers;
 - external AI surfaces;
-- Ariane navigation and voice capabilities;
 - kOA Mediatheque ingestion, indexing, retrieval, downloaded learning packages, and governed UCKK interchange;
 - SenTient when installed in an eligible profile;
 - pending work, synchronization, recovery, and reconciliation;
@@ -197,18 +195,6 @@ Two UCKK directions are classified separately:
 
 The approved external AI surfaces remain user-triggered adapters. Their outputs remain candidate inputs until accepted through an authoritative local workflow.
 
-### 4.5 Ariane, the two Mediatheques, and SenTient
-
-Ariane local navigation is independent of external voice and external AI. Loss of the approved voice adapter removes voice capability but not local navigation.
-
-The kOA Mediatheque is the local, private-by-default, offline authority. It can preserve locally authored instructions and imported UCKK learning packages for disconnected use.
-
-The UCKK Mediatheque is the online authority for UCKK courses, learning paths, activities, permissions, and remote content lifecycle. A shared Mediatheque frame makes explicit exchange possible but does not merge storage, identity, access control, lifecycle, or authority.
-
-Suno and Gamma remain optional user-triggered integrations and do not define local media authority.
-
-SenTient is an optional, isolated, non-authoritative workbench available only in eligible profiles. It is not part of the default user baseline and is not a continuity dependency.
-
 ### 4.6 Pending operations and reconciliation
 
 A deferred operation has an explicit lifecycle. Outbound UCKK publication and inbound UCKK acquisition use separate records, queues, receipts, and reconciliation rules; they are never collapsed into a generic synchronization state:
@@ -247,8 +233,6 @@ No transition to `completed` occurs before the external effect and local reconci
 - **REQ-CONST-OFFLINE-007 — SHALL:** A deferred external operation preserve an explicit pending state, its initiating identity, its intended destination, its payload reference, and its provenance until completion or cancellation.
 - **REQ-CONST-OFFLINE-008 — SHALL:** Every offline retry mechanism be idempotent or detect and reject duplicate effects before changing authoritative state.
 - **REQ-CONST-OFFLINE-009 — SHALL NOT:** Reconnection or synchronization silently overwrite divergent authoritative state, discard a conflict, or choose a winner without the applicable conflict policy.
-- **REQ-CONST-OFFLINE-010 — SHALL:** ChatGPT, Suno, Gamma, and the approved Ariane voice adapter remain optional external surfaces whose unavailability does not disable the local core.
-- **REQ-CONST-OFFLINE-011 — SHALL:** Ariane provide local non-voice navigation without Internet access, external AI, or the approved external voice adapter.
 - **REQ-CONST-OFFLINE-012 — SHALL:** Native kOA Mediatheque ingestion, routing, local indexing, and local retrieval remain deterministic and non-AI within the capability envelope of the active profile.
 - **REQ-CONST-OFFLINE-013 — SHALL NOT:** SenTient be required for the default user baseline, offline continuity, authoritative routing, policy evaluation, or activation of core kOA capabilities.
 - **REQ-CONST-OFFLINE-014 — SHALL NOT:** Offline fallback copy credentials, secrets, tokens, private keys, or unrestricted sensitive payloads into ordinary logs, receipts, queues, diagnostics, or exports.
@@ -341,7 +325,6 @@ Removal validation confirms that:
 | Name resolution unavailable | Treat remote endpoints as unavailable without repeated uncontrolled retries. |
 | External provider unavailable | Disable or defer only the provider-dependent capability. |
 | External AI surface unavailable | Preserve local core; external generation or processing remains unavailable. |
-| Ariane voice unavailable | Preserve local non-voice navigation. |
 | Policy or trust cannot be evaluated | Block the affected sensitive mutation while retaining safe read-only access where authorized. |
 | Local queue storage unavailable | Reject new deferred work and preserve existing committed state. |
 | Duplicate retry detected | Suppress or reject the duplicate before an authoritative effect occurs. |
@@ -380,7 +363,6 @@ An exception may apply only to a bounded deployment, release, component instance
 
 - create a global dependency on an optional integration;
 - make external AI authoritative;
-- make Ariane local navigation depend on external voice;
 - make SenTient part of the default user baseline;
 - permit direct writes across component ownership boundaries;
 - authorize a false conformance claim;
@@ -398,7 +380,6 @@ This document is conformant when validation confirms:
 2. every registered capability has one offline behavior;
 3. every optional integration has tested removal behavior;
 4. the four approved external AI surfaces remain optional and non-authoritative;
-5. Ariane local navigation passes without Internet, AI, or external voice;
 6. native kOA Mediatheque paths remain deterministic and non-AI;
 7. SenTient is absent from the default user baseline and is not a continuity dependency;
 8. local authoritative reads and protected mutations follow declared access and policy behavior;
@@ -430,10 +411,6 @@ tools/check_traceability.py
 
 ## 11. Non-Normative Examples
 
-### 11.1 Ariane without network access
-
-A user loses Internet connectivity while navigating local applications. Ariane continues to expose local non-voice navigation. The external voice control is shown as unavailable. No local navigation capability is reported as failed.
-
 ### 11.2 kOA Mediatheque local ingestion
 
 A user imports a local media file. Native kOA Mediatheque validation, ingestion, routing, indexing, and retrieval continue through deterministic local paths. A request to use Suno or Gamma remains unavailable until the user reconnects and explicitly invokes the adapter.
@@ -448,7 +425,6 @@ A locally authenticated user requests a sensitive mutation, but the required cur
 
 ### 11.5 Optional workbench removal
 
-SenTient is removed from a developer workspace. Core kOA services, Ariane local navigation, deterministic kOA Mediatheque paths, and authoritative component data continue. Features provided only by SenTient become unavailable without changing system authority.
 
 ### 11.6 Isolated-school learning package
 

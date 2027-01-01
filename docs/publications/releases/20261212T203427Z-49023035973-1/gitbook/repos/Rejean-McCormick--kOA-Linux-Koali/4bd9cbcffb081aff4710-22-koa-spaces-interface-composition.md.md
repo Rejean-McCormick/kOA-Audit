@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/22-koa-spaces-interface-composition.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: f443f75266b28c25e953a101dde58cabc069c210abe6ff038fa642963cb7399e -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/22-koa-spaces-interface-composition.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 4f20485c2c75a618b1c5bd680c815dbeaf3e6a8e74bd12222a75d7c9bb25099a -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -89,7 +89,6 @@ Selecting a product changes:
 - the active surface navigation contribution;
 - the active home route or retained route for that product and surface;
 - product-specific header widgets and commands;
-- contextual help and Ariane navigation context;
 - optional public labels or visual accents allowed by the Space.
 
 Selecting a product or surface does not change identity, authority, policy, ownership, or the owning product's business rules.
@@ -120,7 +119,6 @@ Global functions can include:
 - notifications;
 - pending governed operations;
 - user profile;
-- Ariane assistance;
 - accessibility controls.
 
 A product may contribute compact widgets or commands such as:

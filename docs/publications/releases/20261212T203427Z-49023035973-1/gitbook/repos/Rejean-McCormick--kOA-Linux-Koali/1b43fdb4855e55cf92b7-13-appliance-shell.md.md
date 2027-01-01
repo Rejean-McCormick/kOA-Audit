@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/13-appliance-shell.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 8cba93b400eb1fb7adbaef11e7e0a88712e929dccc0ca08921359e6238f7934c -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/13-appliance-shell.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: d8ca82191a49cbfdb16d15d7e72bf52ba1db16b1363229d0014584ae70c34a7d -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -16,7 +16,6 @@
     "generated/profile-catalog.json",
     "contracts/profiles/appliance-shell.profile.json",
     "generated/component-catalog.json",
-    "contracts/subsystems/ariane.subsystem.json",
     "contracts/components/identity-and-trust.component.json",
     "contracts/components/governance-policy-runtime.component.json",
     "contracts/components/koa-node-agent.component.json",
@@ -123,7 +122,6 @@
     "profile-overlay",
     "restricted-shell",
     "wayland",
-    "ariane",
     "operator-session",
     "administrative-separation",
     "accessibility",
@@ -154,7 +152,6 @@ The overlay exists to support:
 
 - appliance-style daily operation;
 - a limited and explainable operator surface;
-- deterministic Ariane navigation;
 - separation of ordinary use from administration and recovery;
 - clear degraded-capability presentation;
 - local operation without dependence on AI or external voice;
@@ -170,7 +167,6 @@ The overlay governs the interactive operator surface of a compatible primary pro
 
 - session entry, lock, unlock, and identity switching;
 - operator navigation and capability presentation;
-- Ariane local navigation;
 - display, compositor, shell, session-manager, input, and accessibility integration;
 - restricted application and capability launching;
 - administrative handoff;
@@ -257,15 +253,12 @@ A conflict that cannot be resolved through the canonical composition rules block
 | `contracts/profiles/appliance-shell.profile.json` | Overlay identity, compatibility, shell capabilities, implementation envelope, failure behavior, and conformance tests |
 | `generated/profile-catalog.json` | Overlay classification, compatible primary profiles, composition order, and active versions |
 | `generated/authority-manifest.json` | Active authority release and canonical ownership |
-| `generated/decision-index.json` | Accepted profile, shell, Ariane, security, privilege, offline, AI, and lifecycle decisions |
 | `generated/component-catalog.json` | Component identities, responsibilities, and data ownership |
-| `contracts/components/ariane-runtime.component.json` | Local navigation routes, inputs, outputs, and failure behavior |
 | `contracts/components/identity-and-trust.component.json` | Session, identity, lock, unlock, and operator handoff |
 | `contracts/components/governance-policy-runtime.component.json` | Policy decisions when deployed by the primary profile |
 | `contracts/components/koa-node-agent.component.json` | Node state and approved administrative or recovery transitions |
 | `contracts/components/audit-broker.component.json` | Critical shell-transition receipts and selective evidence |
 | `generated/requirements-index.json` | Normative overlay requirements |
-| `generated/assertion-index.json` | Profile, shell, Ariane, security, component, data, AI, lifecycle, and implementation invariants |
 | `generated/traceability.json` | Decision, requirement, lock, test, evidence, profile, component, and document links |
 | `generated/exception-index.json` | Bounded overlay exceptions and compensating controls |
 | `generated/test-catalog.json` | Composition, isolation, navigation, accessibility, recovery, and evidence tests |
@@ -308,25 +301,6 @@ It presents only routes and actions derived from:
 - local accessibility configuration.
 
 The shell does not invent a capability because an executable, package, URL, file, service, or transport exists on the host.
-
-### 4.3 Ariane navigation
-
-Ariane is the local navigation layer for the appliance shell.
-
-Ariane provides deterministic navigation through non-voice inputs. External voice is an optional adapter and does not own routes, session state, authority, or capability availability.
-
-The route model distinguishes:
-
-- visible and enabled;
-- visible and denied;
-- visible and unavailable;
-- visible and degraded;
-- pending;
-- completed;
-- failed;
-- hidden because the capability is outside the composition.
-
-A hidden action is not a security boundary by itself. The receiving component still validates authority.
 
 ### 4.4 Administrative separation
 
@@ -417,7 +391,6 @@ Voice may supplement these workflows but cannot be their only path.
 - **REQ-PROFILE-SHELL-004 — SHALL NOT:** The ordinary operator session expose an unrestricted terminal, arbitrary command execution, package management, general application launching, unrestricted file browsing, or an undeclared shell escape.
 - **REQ-PROFILE-SHELL-005 — SHALL:** Administrative, maintenance, diagnostic, and recovery capabilities use a separate explicitly authorized path that is not reachable through ordinary operator navigation.
 - **REQ-PROFILE-SHELL-006 — SHALL:** The shell derive visible actions, routes, labels, and capability availability from active component, profile, policy, and session state rather than from hard-coded independent authority.
-- **REQ-PROFILE-SHELL-007 — SHALL:** Ariane provide deterministic local non-voice navigation for every required operator capability exposed by the overlay.
 - **REQ-PROFILE-SHELL-008 — SHALL NOT:** Loss, rejection, or absence of an external voice or AI integration disable local keyboard, pointer, touch, menu, shortcut, command, or accessibility navigation.
 - **REQ-PROFILE-SHELL-009 — SHALL:** The shell preserve the identity, authority, policy, consent, data-ownership, gateway, privilege, and evidence boundaries of the composed primary profile.
 - **REQ-PROFILE-SHELL-010 — SHALL NOT:** The shell directly mutate component authoritative storage, bypass component contracts, grant privilege, authorize publication, activate artifacts, or replace Governance Policy Runtime decisions.
@@ -429,7 +402,6 @@ Voice may supplement these workflows but cannot be their only path.
 - **REQ-PROFILE-SHELL-016 — SHALL:** The overlay declare its display-server, compositor, shell, session-manager, input, accessibility, and recovery interfaces without promoting their concrete implementations to global system requirements.
 - **REQ-PROFILE-SHELL-017 — SHALL:** The shell operate without Internet access for every local capability included in the composed primary profile's offline envelope.
 - **REQ-PROFILE-SHELL-018 — SHALL:** Critical shell-mediated transitions produce the receipts and evidence required by the owning component, gateway, broker, lifecycle, security, and profile contracts.
-- **REQ-PROFILE-SHELL-019 — SHALL:** Shell updates be versioned artifacts evaluated for compatibility with the active primary profile, components, Ariane routes, accessibility contract, and recovery path before activation.
 - **REQ-PROFILE-SHELL-020 — SHALL:** An appliance_shell conformance claim pass only when composition, restricted-session isolation, local navigation, accessibility, administrative separation, offline behavior, failure recovery, and evidence tests all pass.
 <!-- GENERATED:REQUIREMENTS:END -->
 
@@ -443,7 +415,6 @@ The shell startup sequence is:
 2. verify the shell artifact and compatibility set;
 3. establish display, input, and accessibility services;
 4. establish Identity and Trust connectivity;
-5. load Ariane's local route model;
 6. resolve component and policy capability status;
 7. enter `locked` or an authenticated `operator` state;
 8. record startup health and degraded capabilities.
@@ -462,7 +433,6 @@ A failed unlock returns to `locked`. Repeated failure follows the identity contr
 
 For each operator action:
 
-1. Ariane resolves the route;
 2. the shell identifies the owning component or gateway;
 3. the shell presents current availability and required confirmation;
 4. the receiving owner validates authority and payload;
@@ -526,7 +496,6 @@ Failure retains or restores the last known compatible shell.
 | Shell artifact validation fails | Retain last known compatible shell or recovery path | Previously active compatible shell | Candidate activation | Artifact-validation result |
 | Shell process crashes | Restart into a known protected state | Component-owned background state | Unverified interactive session | Crash and restart record |
 | Identity service is unavailable | Remain locked or preserve an already valid bounded session according to the identity contract | Recovery and explicitly safe local status | New authentication or identity switch | Identity-health result |
-| Ariane route model fails | Enter failed-safe navigation or recovery | Minimal declared recovery controls | Ordinary task navigation | Route-validation result |
 | One component is unavailable | Mark only its capabilities unavailable | Unrelated component capabilities | Actions owned by the unavailable component | Component-health state |
 | Governance Policy Runtime is unavailable where required | Fail closed for governed actions | Explicitly permitted read-only and recovery paths | Governed mutation, disclosure, consent, privilege, or exception action | Policy-unavailable result |
 | External voice is unavailable | Remove or disable voice affordance | All required non-voice navigation | Voice input and output | Integration status |
@@ -553,12 +522,6 @@ Identity and Trust owns:
 - lockout and recovery identity rules.
 
 The shell presents the interaction and consumes the result.
-
-### 8.2 Ariane Runtime
-
-Ariane owns deterministic route resolution and navigation semantics.
-
-The shell renders the route model and current capability state. External voice adapters submit candidate navigation input through Ariane's contract and cannot create undeclared routes.
 
 ### 8.3 Application components
 
@@ -611,7 +574,6 @@ A semantic overlay change requires:
 1. an accepted owner decision;
 2. an update to `contracts/profiles/appliance-shell.profile.json`;
 3. compatibility analysis for every supported primary profile and overlay;
-4. impact analysis across Ariane, Identity and Trust, Governance Policy Runtime, kOA Node Agent, Audit Broker, accessibility, artifacts, lifecycle, operations, tests, and evidence;
 5. complete validation before authority activation.
 
 The following assumptions are prohibited:
@@ -627,7 +589,6 @@ The following assumptions are prohibited:
 - physical co-location permits direct component storage access;
 - the shell owns session identity, policy, component data, publication authority, or host privilege;
 - an application binary is permitted because it is installed;
-- external voice or AI is required for Ariane;
 - a shell crash may fall back to an unrestricted desktop;
 - an administrative terminal may be embedded behind an undocumented key sequence;
 - accessibility can be omitted because a voice adapter exists;
@@ -653,7 +614,6 @@ This document is conformant when:
 8. the ordinary session exposes only declared capabilities;
 9. tests find no unrestricted terminal, arbitrary launcher, package manager, file-browser escape, host console, or undocumented administrative path;
 10. administrative and recovery paths are separately authenticated and authorized;
-11. every required operator workflow has deterministic non-voice Ariane navigation;
 12. voice and AI loss leaves local navigation available;
 13. component ownership and direct-write prohibitions remain unchanged;
 14. policy, publication, privilege, activation, and evidence boundaries cannot be bypassed by the shell;
@@ -678,7 +638,6 @@ arbitrary_launcher_exposed
 operator_shell_escape_detected
 administrative_path_not_separated
 recovery_path_unavailable
-ariane_local_navigation_missing
 voice_dependency_detected
 accessibility_path_missing
 shell_direct_component_write
@@ -700,7 +659,6 @@ A required validator that cannot run produces `blocked`, not `pass`.
 
 A `user_lightweight` deployment selects `appliance_shell`.
 
-The ordinary session exposes Konnaxion, Orgo, Ariane, UCKK import, local search, export, backup status, and declared settings. It does not expose a general application menu or terminal. Development tools remain absent because the primary profile excludes them.
 
 ### Example 2 — Sovereign appliance node
 
@@ -710,7 +668,6 @@ The shell provides ordinary operational workflows. System-image activation, netw
 
 ### Example 3 — Voice outage
 
-The external Ariane voice adapter is unavailable.
 
 The voice control is shown as unavailable. Keyboard, pointer, touch, menu, shortcut, command, and accessibility navigation continue locally.
 

@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/14-resource-governor.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 1789890274713c8181de9169b1b5dc3ffdb9a4e1bacfae76a2b2922414765b09 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/14-resource-governor.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: b65eaa21f1746a17eaba2a510650dbb82e5bb2bfeecd59881dfb0807f62bc25f -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -522,7 +522,6 @@ python docs/tools/validate_docs.py
 
 > **Non-normative example:** This example illustrates one valid implementation. It does not prescribe a global enforcement mechanism.
 
-A user-lightweight node can run one kOA Mediatheque transcoding or UCKK learning-package validation job at low I/O priority while preserving Ariane navigation and ordinary document access. A second heavy job remains queued.
 
 > **Non-normative example:** This example illustrates one valid implementation. It does not prescribe a global enforcement mechanism.
 

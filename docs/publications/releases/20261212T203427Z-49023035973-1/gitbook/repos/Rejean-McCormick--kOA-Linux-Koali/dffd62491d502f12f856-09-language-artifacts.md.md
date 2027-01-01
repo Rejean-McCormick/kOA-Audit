@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/09-language-artifacts.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 5ddaa8f3fe12e8826007c6bc91664dc709a942e92c3486ee783874a6c3fbe011 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/09-language-artifacts.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: d6fabaeb904aea9564e7fc9fc9e23118bb89608f14695aec86d0b4e430211169 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -280,14 +280,12 @@ If activation or runtime initialization fails, the platform restores the previou
 - **REQ-LIFE-LANG-035 — SHALL NOT:** A retired language-artifact identity or version identifier shall be reused.
 - **REQ-LIFE-LANG-036 — SHALL:** Language source, candidates, published artifacts, active packs, previous packs, evidence, and derived caches shall use distinct retention and authority classifications.
 - **REQ-LIFE-LANG-037 — SHALL:** Runtime consumers shall pass structured inputs through the active SemantiK Architect contract and remain responsible for the meaning/authority of those inputs.
-- **REQ-LIFE-LANG-038 — SHALL NOT:** SemantiK Architect or its host runtime boundary shall acquire ownership of Orgo, Konnaxion, Kristal, Ariane, or another system's source data by generating language output.
 - **REQ-LIFE-LANG-039 — SHALL:** Build, publication, admission, activation, rollback, replacement, and recovery events shall produce the evidence required by applicable artifact/profile/release contracts.
 - **REQ-LIFE-LANG-040 — SHALL:** A semantic change to language-artifact ownership, packaging, compatibility, release placement, activation, rollback, or runtime consumption shall update the canonical contract and its dependent conformance surfaces.
 <!-- GENERATED:REQUIREMENTS:END -->
 
 ## 12. Cross-system boundaries
 
-Konnaxion, Orgo, Kristal, Ariane, and other callers retain authority over their source facts/state. SemantiK Architect owns language planning/realization; kOA-Linux owns only the platform lifecycle assigned to the deployed subsystem and its admitted artifacts.
 
 ## 13. Non-normative examples
 

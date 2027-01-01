@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/23-code-and-filesystem-architecture.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 57dd8feebf7e4fb2ddd7117c6fec47977dea1b040d77dfd0ca8dbaba5a8b58e1 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/23-code-and-filesystem-architecture.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 07546ea98dba71e636e9f372e740989c5455d1883a5d53aa137ebc2c2975e5dc -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -148,7 +148,6 @@ No additional top-level source directory may be introduced without changing this
 | `24-repository-root-and-documentation.md` | Root files, repository controls, CI entrypoints, documentation boundary |
 | `25-internal-components-node-trust-governance.md` | Node Agent, Identity and Trust, Resource Governor, Governance Policy Runtime |
 | `26-internal-components-data-publication-and-knowledge.md` | Audit Broker, Publication Gateway, Kristal Runtime, kOA Mediatheque |
-| `27-independent-subsystem-integrations.md` | Ariane, kOA Spaces, Konnaxion, Orgo, SemantiK Architect, SenTient |
 | `28-uckk-external-services-and-transport-interfaces.md` | UCKK bridges, approved external surfaces, implementation transport schemas |
 | `29-host-platform-files.md` | Boot, recovery, image, systemd, security, network, storage, devices, sessions |
 | `30-assembly-profiles-packaging-and-release.md` | Contract-driven assembly, profile settings, packages, containers, release tooling |

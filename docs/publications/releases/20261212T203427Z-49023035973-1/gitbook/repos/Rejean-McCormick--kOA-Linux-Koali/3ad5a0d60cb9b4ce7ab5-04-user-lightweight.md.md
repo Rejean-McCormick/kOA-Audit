@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/04-user-lightweight.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 14345680abc8d69fd48fa7bdf16bb3955e5ecebc357003790b6548590cddb8a3 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/04-user-lightweight.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 56ba9c8dc819a0c02348272940224089f88d60acbc9fb01be72d2d60779cbbb2 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -122,7 +122,6 @@ Its objectives are to:
 - provide a coherent local user experience on maintained Linux hardware;
 - preserve useful local operation during network loss;
 - support deterministic local knowledge and media handling;
-- preserve Ariane navigation without external voice services;
 - keep external AI and creative services optional and explicitly invoked;
 - prevent optional components from consuming resources continuously;
 - separate local user data from caches, generated derivatives, and external-service outputs;
@@ -157,7 +156,6 @@ The profile can include:
 - local Kristal reading and bounded knowledge storage;
 - deterministic kOA Mediatheque ingestion, preview, export, backup, and offline retrieval;
 - bounded validation and explicit acceptance of selected UCKK learning packages;
-- local Ariane navigation and action verification;
 - controlled access to remote or local hub services;
 - optional user-triggered external integrations;
 - local audit and diagnostic records appropriate to the endpoint;
@@ -262,12 +260,6 @@ The local interface presents:
 
 The interface does not hide network dependence or substitute a different service silently.
 
-### 4.3 Ariane responsibility
-
-Ariane provides local navigation, structured controls, local Atlas interaction, and action verification without requiring external voice processing.
-
-External voice can extend Ariane through an approved integration. Failure or removal of the external voice surface leaves local navigation available.
-
 ### 4.4 UCKK responsibility
 
 UCKK performs native ingestion through deterministic local operations, including file intake, integrity checks, user-provided metadata, preview generation, supported transcoding, deterministic text extraction, storage, export, backup, and restore.
@@ -363,9 +355,7 @@ Operator access does not automatically grant cultural, publication, or data auth
 - **REQ-USER-003 — SHALL:** The endpoint provide useful local operation without an Internet connection, external AI surface, central control plane, or remote voice service.
 - **REQ-USER-004 — SHALL:** The interface display offline, degraded, queued, external, and blocked states in a form understandable to the local user.
 - **REQ-USER-005 — SHALL NOT:** The endpoint silently replace an unavailable local or external capability with another provider, model, service, or data path.
-- **REQ-USER-006 — SHALL:** Ariane local navigation and action verification remain available without external voice processing.
 - **REQ-USER-007 — SHALL:** Local kOA Mediatheque processing and offline validation of complete UCKK learning packages remain deterministic and locally operable.
-- **REQ-USER-008 — SHALL NOT:** kOA Mediatheque ingestion or UCKK learning-package import automatically invoke Suno, Gamma, ChatGPT, Ariane external voice, SenTient, or another AI service.
 - **REQ-USER-009 — SHALL:** Every external-service invocation be explicit, minimized, attributable, reviewable, and bound to controlled re-import and component acceptance.
 - **REQ-USER-010 — SHALL NOT:** External output become authoritative or mutate authoritative component data directly.
 - **REQ-USER-011 — SHALL:** SenTient, when present, remain optional, stopped by default, task-activated, resource-isolated, and non-authoritative.
@@ -445,7 +435,6 @@ When connectivity is lost:
 3. Stop new remote transmissions.
 4. Retain eligible pending requests in durable local queues.
 5. Continue deterministic local processing.
-6. Continue Ariane local navigation.
 7. Continue local Kristal and UCKK access.
 8. Record time or trust uncertainty.
 9. Block operations that require fresh remote authority.
@@ -522,7 +511,6 @@ Removal includes:
 | --- | --- | --- | --- |
 | Internet unavailable | Enter visible offline state. | Local navigation, knowledge, deterministic media handling, backup, export | Remote synchronization and external services |
 | External AI unavailable | Disable that assistance only. | Native local operation | Requested external assistance |
-| External voice unavailable | Continue local Ariane controls. | Keyboard, pointer, structured controls, local action verification | Remote voice interaction |
 | SenTient unavailable | Continue without substitution. | All baseline profile capabilities | SenTient task |
 | Resource pressure | Protect essential services and user data. | Local session, storage, navigation, recovery | New optional heavy work |
 | Storage reserve too low | Stop non-essential ingestion and generation. | Read access, export, cleanup, recovery | New large writes |
@@ -549,12 +537,6 @@ Safe degradation narrows the affected capability. It does not route around gatew
 The local interface invokes component APIs with explicit user, action, and data scope. It does not access component databases directly.
 
 A component returns user-facing status that distinguishes success, failure, blocked state, offline state, and queued state.
-
-### 8.2 Ariane and application components
-
-Ariane can request a bounded application action through an approved local interface. The receiving component validates the action and remains the authority for its data.
-
-Action confirmation is required where the application contract classifies the action as consequential.
 
 ### 8.3 UCKK and publication
 
@@ -606,7 +588,6 @@ The following assumptions are prohibited:
 4. Internet connectivity is required for local correctness.
 5. External AI is native functionality.
 6. External AI output is authoritative.
-7. Failure of external voice disables Ariane.
 8. SenTient is required for navigation, knowledge access, media handling, or conformance.
 9. SenTient can write authoritative data directly.
 10. kOA Mediatheque ingestion or UCKK package import can invoke AI automatically.
@@ -649,7 +630,6 @@ This document is conformant when:
 15. The eleven mandatory sections exist in the required order.
 16. Normative keywords occur only in the generated requirement block.
 17. The profile starts and remains useful without Internet or external AI.
-18. Ariane local navigation passes without external voice.
 19. Deterministic kOA Mediatheque operations and UCKK learning-package validation pass without AI; accepted content remains available offline.
 20. SenTient absence does not affect baseline conformance.
 21. Optional heavy services remain stopped until explicitly activated.
@@ -671,7 +651,6 @@ This document is conformant when:
 
 ### 11.1 Offline personal laptop
 
-A user reads local Kristal material, imports photographs into UCKK, creates previews, and navigates through Ariane while disconnected. Remote synchronization and external creative services are marked unavailable.
 
 ### 11.2 Optional external translation
 
@@ -687,7 +666,6 @@ The endpoint reconnects to a sovereign hub with several queued changes. Identity
 
 ### 11.5 External voice failure
 
-A remote voice provider is unavailable. Ariane continues with keyboard, pointer, structured controls, and local action verification.
 
 ### 11.6 Candidate update failure
 
@@ -695,7 +673,6 @@ A downloaded services-channel candidate fails a migration test. The endpoint ret
 
 ### 11.7 Bounded local installation
 
-The user installs only the local interface, Ariane runtime, Kristal runtime, the private offline kOA Mediatheque, Resource Governor, and backup tooling. Optional UCKK publication and import integrations can be enabled independently; the profile does not install or operate the online UCKK Moodle platform. The profile does not require the developer toolchain, SenTient, Kubernetes, or a hub.
 
 ### 11.8 Controlled publication
 

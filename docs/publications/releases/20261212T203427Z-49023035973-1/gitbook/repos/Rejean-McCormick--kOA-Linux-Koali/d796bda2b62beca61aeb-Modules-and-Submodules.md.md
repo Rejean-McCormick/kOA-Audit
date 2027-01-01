@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Modules-and-Submodules | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 007de74397deb222a4f540d22e2defb891420246d4349abdb83ba8e002ca482a -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Modules-and-Submodules | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 891d559d33df1c38c2c454b0d3033402c00fcff27439c56b0e80791cd269055e -->
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
 
@@ -35,7 +35,6 @@ Orgo owns the operational chain from signals to Cases and Tasks, functional rout
 | **Kristal** | [Repository](https://github.com/Rejean-McCormick/kristal-framework), [public overview](https://initkoa.org/technology/kristal) | portable, verifiable, status-aware knowledge artifacts and offline runtime packs |
 | **SenTient** | [Repository](https://github.com/Rejean-McCormick/SenTient), [public overview](https://initkoa.org/technology/sentient) | optional reconciliation, entity linking, extraction, and ambiguity-preserving candidate production |
 | **SemantiK Architect** | [Wiki](https://github.com/Rejean-McCormick/SemantiK_Architect/wiki), [public overview](https://initkoa.org/technology/architect) | deterministic multilingual realization from structured meaning |
-| **Ariane** | [public overview](https://initkoa.org/technology/ariane) | semantic interface graphs, assisted navigation, and interaction orchestration |
 
 ## Runtime, governance, and storage
 

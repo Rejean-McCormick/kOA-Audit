@@ -1,4 +1,4 @@
-<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/00-system-overview.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/00-system-overview.md</h1><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 3342d85a4d29b2dc</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/00-system-overview.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/00-system-overview.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/00-system-overview.md</h1><p>Extrait filtré / Filtered excerpt</p><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 7539a2c08febed78</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/00-system-overview.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
 {
   &quot;doc_id&quot;: &quot;DOC-SYS-000&quot;,
   &quot;document_class&quot;: &quot;normative_markdown&quot;,
@@ -190,7 +190,6 @@ Standard user and developer profiles may use maintained desktop environments suc
 | `contracts/system.contract.json#/global_boundaries` | Profile, component, data, privilege, and implementation boundaries |
 | `contracts/system.contract.json#/ai_boundary` | Native AI prohibition and approved external AI boundary |
 | `contracts/system.contract.json#/sentient_boundary` | SenTient role, availability, isolation, and admission rules |
-| `contracts/system.contract.json#/ariane` | Ariane local-navigation and external-voice capability levels |
 | `contracts/system.contract.json#/koa_mediatheque` | Native deterministic kOA Mediatheque operations and external-adapter workflow |
 | `contracts/system.contract.json#/language_runtime` | Compiled language and knowledge runtime model |
 | `contracts/system.contract.json#/resource_governance` | Resource Governor and Governance Policy Runtime separation |
@@ -239,7 +238,6 @@ The baseline is not a universal appliance specification. It does not require Kub
 | Layer | Scope | Responsibility |
 | --- | --- | --- |
 | L0 — Constitutional principles | Global | Explicit authority, fail-closed behavior, offline continuity, safe degradation, separation, audit, recourse, portability, and cultural rights |
-| L1 — System baseline | Global | System context, modes, capabilities, boundaries, AI, Ariane, kOA Mediatheque, language runtime, resource governance, degradation, and release identity |
 | L2 — Deployment profiles | Profile and overlay | Deployable compositions, conditional capabilities, component membership, hardware, security, offline guarantees, and conformance |
 | L3 — Component contracts | Component | Inputs, outputs, interfaces, events, states, failure behavior, and data boundaries |
 | L4 — Implementation recipes | Non-normative unless explicitly adopted | systemd, Quadlet, containers, desktop shells, storage, networking, and development commands |
@@ -265,7 +263,6 @@ An operating mode describes system activity. A deployment profile describes the 
 | Capability | Availability | Description |
 | --- | --- | --- |
 | `local_authoritative_operation` | `global_contract` | Authoritative local operations remain possible within the active profile&#x27;s offline and security envelope. |
-| `deterministic_navigation` | `profile_activated` | Ariane local navigation works without external AI or voice services. |
 | `governed_knowledge_runtime` | `profile_activated` | Compiled knowledge and language artifacts are consumed locally without requiring build workbenches. |
 | `deterministic_media_management` | `profile_activated` | The kOA Mediatheque ingests, verifies, transforms, stores, exports, backs up, and restores private local media and imported learning content through deterministic local operations. |
 | `offline_learning_content` | `profile_activated` | Verified courses, learning paths, instructions, manuals, and resources accepted into the kOA Mediatheque remain consultable without a live UCKK connection. |
@@ -288,7 +285,6 @@ kOA-Linux operates inside the wider **kOA Digital Ecosystem**. The host view dis
 | Orgo | ecosystem system | integrated subsystem | Orgo owns its Organization/Case/Task/workflow internals |
 | Kristal | ecosystem system | external normative/artifact owner plus local `kristal_runtime` consumption boundary | Kristal owns epistemic semantics; kOA-Linux owns only local runtime/admission state assigned by its contracts |
 | SemantiK Architect | ecosystem system | integrated subsystem with a local runtime deployment boundary | Architect owns planner/construction/lexicon/renderer/public-generation semantics |
-| Ariane | independently documented system | integrated subsystem | Ariane owns its internal navigation/interaction behavior |
 | SenTient | independently documented optional system/workbench | integrated subsystem | Candidate/research output remains non-authoritative until accepted by an owner |
 | kOA Spaces | kOA-Linux subsystem | optional experience subsystem | Presentation composition only; no business authority |
 | kOA Mediatheque | native kOA-Linux component | native component | Owns local media records/lifecycle only |
@@ -328,7 +324,6 @@ Approved external surfaces are limited to the entries in `contracts/integration-
 | `chatgpt` | `external_ai_assistance` | user requested assistance, candidate text generation, candidate structured output, candidate analysis | The requested external assistance operation is unavailable; unrelated local capabilities remain operational. |
 | `suno` | `external_media_generation` | user requested audio generation, user requested music generation, candidate media artifact return | External media generation is unavailable; deterministic local kOA Mediatheque operations remain operational. |
 | `gamma` | `external_presentation_generation` | user requested presentation generation, candidate presentation artifact return | External presentation generation is unavailable; unrelated local capabilities remain operational. |
-| `ariane_voice_adapter` | `external_voice_capability` | voice input processing, candidate navigation intent return | Voice controls are unavailable; Ariane local keyboard, pointer, touch, menu, shortcut, and accessibility navigation remain operational. |
 
 External outputs remain candidate inputs until accepted by the owning component. No integration receives implicit repository access, authoritative-store access, policy authority, privilege control, release authority, or publication authority.
 
@@ -356,7 +351,6 @@ Profile contracts select the applicable envelope and may strengthen it. Measurem
 - **REQ-SYS-OVR-006 — SHALL NOT:** No component shall write directly to another component&#x27;s authoritative source tables or acquire authority through caching, indexing, observation, or physical infrastructure sharing.
 - **REQ-SYS-OVR-007 — SHALL:** The Resource Governor shall manage deterministic resource allocation and scheduling independently from Governance Policy Runtime authorization, disclosure, consent, privilege, and exception decisions.
 - **REQ-SYS-OVR-008 — SHALL:** Publication Gateway shall authorize disclosure before the UCKK Publication Bridge packages and transports an approved publication; the separate UCKK Import Bridge shall retrieve selected learning packages into quarantine for deterministic validation and explicit local acceptance, and neither direction shall create implicit synchronization.
-- **REQ-SYS-OVR-009 — SHALL:** Ariane local navigation shall remain operational without AI, external voice, or network access within the active profile&#x27;s local capability envelope.
 - **REQ-SYS-OVR-010 — SHALL:** The native kOA Mediatheque pipeline shall perform only deterministic local ingestion, verification, transformation, storage, export, backup, and restore operations.
 - **REQ-SYS-OVR-011 — SHALL:** The user language runtime shall consume approved compiled language and knowledge artifacts, while construction and compilation remain assigned to designated workbenches.
 - **REQ-SYS-OVR-012 — SHALL:** The global baseline shall contain no native generative AI, classifier, summarizer, embedding model, autonomous routing model, autonomous agent, AI category generator, or AI ingestion decision.
@@ -394,7 +388,6 @@ The resulting deployment may implement profile-specific choices, but it remains 
 5. Keep heavy optional workbenches and task workers stopped unless explicitly activated.
 6. Establish component-specific data ownership and identities.
 7. Apply Resource Governor envelopes.
-8. Expose local Ariane navigation and other declared local capabilities.
 9. Record startup or activation evidence when required.
 
 A startup failure does not permit partial authoritative activation. The deployment retains or restores the previous valid state.
@@ -425,7 +418,6 @@ The system records the exact external effect or a visible pending, rejected, fai
 1. Detect loss or intentional removal of remote connectivity.
 2. Mark remote-only capabilities unavailable.
 3. Preserve local authoritative state and local declared capabilities.
-4. Keep Ariane local navigation operational.
 5. Keep deterministic kOA Mediatheque, language runtime, resource governance, backup, restore, and verified import available where the profile claims them.
 6. Queue only bounded, visible, idempotent remote work when the profile permits queuing.
 7. Do not activate an unregistered substitute.
@@ -466,7 +458,6 @@ SenTient follows this procedure and never becomes an always-running global servi
 | Component unavailable | Isolate the component and expose explicit degraded status | Other component authority and valid data | Cross-component repair through direct source-table writes |
 | Resource exhaustion | Defer background work, reduce concurrency, and stop task-activated heavy services | Core control, local navigation, authoritative data integrity | Excess workers and uncontrolled heavy processing |
 | External service unavailable | Disable only the affected integration capability | Local system operation and local authoritative state | External request and silent provider substitution |
-| Ariane voice unavailable | Disable voice input | Keyboard, pointer, touch, menus, shortcuts, accessibility, and deterministic commands | External voice capability |
 | SenTient unavailable | Leave enrichment work unavailable | All baseline and ordinary development functions | Automatic replacement or baseline dependency |
 | Contract incompatibility | Reject communication, import, or activation using the incompatible contract | Previous valid state | Schema guessing or partial application |
 | Integrity or signature failure | Reject the artifact before admission or activation | Previously verified artifact | Unverified candidate |
@@ -492,7 +483,6 @@ Safe degradation never authorizes a broader capability than the normal operating
 | Selective evidence | Components | Audit Broker | Evidence event or authorized collection interface | Audit Broker owns evidence handling, not source operations |
 | External AI assistance | ChatGPT | Owning component or user workflow | Controlled export and import | Output remains candidate input |
 | External media generation | Suno or Gamma | kOA Mediatheque or another owning component | Controlled export, re-import, provenance, and approval | External output has no direct authority |
-| External voice | Ariane voice adapter | Ariane Runtime | Candidate navigation intent | Local deterministic validation decides execution |
 | Release production | Build Farm | Artifact registry and activation owner | Artifact, provenance, SBOM, tests, evidence, and Release Set | Authority begins only after required activation |
 | Node lifecycle | Control Plane or release process | kOA Node Agent | Deployment and activation contract | Node Agent cannot invent policy or component authority |
 
@@ -508,7 +498,6 @@ Every interaction has one producer responsibility, one consumer responsibility, 
 | `DEC-AI-001` | The authoritative native baseline contains no generative or autonomous AI. |
 | `DEC-SENT-001` | SenTient is optional, isolated, non-authoritative, and task-activated only in approved development or build profiles. |
 | `DEC-MEDIATHEQUE-001` | Native kOA Mediatheque processing is deterministic; Suno and Gamma are explicit external adapters. |
-| `DEC-ARI-001` | Ariane local navigation is non-AI; external voice is optional and removable. |
 | `DEC-PROFILE-001` | Deployments use seven primary profiles and three composable overlays. |
 | `DEC-DATA-001` | Logical component data ownership is mandatory and direct cross-component source writes are prohibited. |
 | `DEC-GOV-001` | Resource Governor and Governance Policy Runtime are separate authorities. |
@@ -534,7 +523,6 @@ Every interaction has one producer responsibility, one consumer responsibility, 
 - Governance Policy Runtime may schedule CPU or memory.
 - UCKK Publication Bridge may bypass or replace Publication Gateway authorization.
 - kOA Mediatheque may silently invoke external AI or media-generation services.
-- Ariane voice failure disables local navigation.
 - External outputs are authoritative on receipt.
 - SenTient is part of the ordinary user baseline.
 - Network access is required for all core capabilities.
@@ -558,7 +546,6 @@ Every interaction has one producer responsibility, one consumer responsibility, 
 12. `TEST-SYS-OVR-002` validates component ownership and rejects cross-component source-table writes.
 13. `TEST-SYS-OVR-003` verifies Resource Governor and Governance Policy Runtime separation.
 14. `TEST-SYS-OVR-004` verifies that UCKK publication requires Publication Gateway authorization and target-specific bridge transport.
-15. `TEST-SYS-OVR-005` verifies Ariane local navigation without external voice or AI.
 16. `TEST-SYS-OVR-006` verifies deterministic kOA Mediatheque behavior and absence of automatic external-integration invocation.
 17. `TEST-SYS-OVR-007` verifies the native AI prohibition and external-output candidate status.
 18. `TEST-SYS-OVR-008` verifies SenTient profile availability, task activation, isolation, and non-authority.
@@ -579,7 +566,6 @@ These criteria define required validation. They do not claim that implementation
 
 &gt; **Non-normative example:** A user sends selected material to Gamma. The system discloses the outbound content, receives a candidate presentation, validates and re-imports it, records provenance, and requires approval before publication. Gamma never receives direct publication or authoritative-store access.
 
-&gt; **Non-normative example:** Internet connectivity fails during local work. ChatGPT, Suno, Gamma, and Ariane external voice become unavailable. Local Ariane navigation, deterministic kOA Mediatheque operations, local language artifacts, authoritative component data, and Resource Governor remain operational within the profile&#x27;s offline envelope.
 
 &gt; **Non-normative example:** A new services-channel artifact is compatible with the active system, governance, and knowledge versions. Validation, integrity, signature, and recovery checks pass. The complete candidate is staged and activated atomically. A receipt records the transition and the prior version remains available for rollback.
 

@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/19-artifact-retention.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 030703c6b34f6322dc57bb267ac414354928bce92546936f906b9b07ba3d09a5 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/19-artifact-retention.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 8326d72efb71d15bd2b4d8117c886cfb5222758aa724eec8effc7205c1e5b272 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -185,7 +185,6 @@ This document applies to registered artifact classes, including:
 - language packs and PGF artifacts;
 - knowledge packages;
 - Kristal artifacts;
-- Ariane artifacts;
 - kOA Mediatheque artifacts, accepted offline learning content, retained UCKK publication or learning packages, quarantine dispositions, source mappings, and directional receipts;
 - offline bundles;
 - sovereignty bundles;

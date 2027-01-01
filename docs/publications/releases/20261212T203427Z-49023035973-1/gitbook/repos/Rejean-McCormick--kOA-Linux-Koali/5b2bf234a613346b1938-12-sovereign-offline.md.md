@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/12-sovereign-offline.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: bd920c8c66d7e4b029c911cc550d7a5724b92f10efdffaaeff1da7d7b3dd3e4d -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/12-sovereign-offline.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: ed8014a20b9de988d1fa14dc3440c5f6a5fc0602d861c45d0476d6a2da2a0ae6 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -190,7 +190,6 @@ It governs:
 - backup, restore, portability, exit, and replacement-node recovery;
 - time and freshness handling;
 - resource, storage, power, and queue pressure;
-- Ariane, UCKK, external AI, and optional integrations;
 - sovereign-offline conformance claims and evidence.
 
 The overlay is not independently deployable. It does not define the primary profile's hardware identity, component inventory, business purpose, or complete capability set. Those facts remain owned by the compatible primary profile.
@@ -436,16 +435,6 @@ Optional processing, background indexing, retained caches, and non-essential wor
 
 The Governance Policy Runtime remains separate and does not become a resource scheduler.
 
-### 4.12 Ariane, UCKK, external AI, and SenTient
-
-Ariane local non-voice navigation remains available offline.
-
-Local kOA Mediatheque ingestion, validation, indexing, retrieval, and accepted UCKK package processing remain deterministic and local within the effective resource envelope.
-
-ChatGPT, Suno, Gamma, and the approved Ariane voice adapter remain external surfaces. They are unavailable during complete disconnection unless a future accepted decision and registered controlled transfer mechanism explicitly supports a bounded operation. Their absence does not alter the native baseline.
-
-The overlay does not add SenTient or any AI runtime. SenTient remains limited to eligible development or build profiles and remains optional, isolated, and non-authoritative.
-
 ### 4.13 Recovery and replacement
 
 A conformant effective profile retains locally controlled recovery material sufficient to:
@@ -488,8 +477,6 @@ Recovery does not depend on a central service being reachable.
 - **REQ-PROFILE-SOFF-022 — SHALL NOT:** Absence of a central audit destination, remote approver, remote policy service, or external evidence store be represented as successful delivery or approval.
 - **REQ-PROFILE-SOFF-023 — SHALL:** The Resource Governor protect the local core under storage, memory, CPU, power, thermal, and queue pressure using the effective profile's conservative resource envelope.
 - **REQ-PROFILE-SOFF-024 — SHALL NOT:** The Resource Governor decide authorization, consent, disclosure, publication, privilege, or governance policy while enforcing offline resource limits.
-- **REQ-PROFILE-SOFF-025 — SHALL:** The native capability baseline remain non-AI, and ChatGPT, Suno, Gamma, and the approved Ariane voice adapter remain unavailable while no explicitly authorized external transfer path exists.
-- **REQ-PROFILE-SOFF-026 — SHALL:** Ariane local non-voice navigation remain continuously available without Internet access, external AI, or the approved external voice adapter.
 - **REQ-PROFILE-SOFF-027 — SHALL:** Local kOA Mediatheque ingestion, validation, indexing, retrieval, and complete offline UCKK package intake remain deterministic and locally operable within the effective profile's resource envelope.
 - **REQ-PROFILE-SOFF-028 — SHALL NOT:** Publication Gateway, UCKK Publication Bridge, UCKK Import Bridge, and local acceptance be merged or substituted for one another in offline-transfer workflows.
 - **REQ-PROFILE-SOFF-029 — SHALL NOT:** The sovereign_offline overlay add SenTient, a local AI runtime, an external AI dependency, or an undeclared developer workbench to an otherwise ineligible primary profile.
@@ -664,7 +651,6 @@ Physical connectivity does not automatically exit sovereign-offline authority.
 | Storage pressure | Protect authoritative state, audit, trust, and recovery reserves before caches and optional work. |
 | Power loss | Recover committed state and explicit pending state from local durable records. |
 | External AI unavailable | Preserve all native capability claims. |
-| Ariane voice unavailable | Preserve local non-voice navigation. |
 | Online UCKK endpoint unavailable | Preserve deterministic local Mediatheque behavior and all previously accepted offline learning packages. |
 | Corrupted recovery artifact | Quarantine it and retain the last verified recoverable state. |
 | Profile or authority contract invalid | Block new activation and claims while preserving the last validated local state. |
@@ -715,7 +701,6 @@ It cannot:
 - permit unsigned or unverifiable release activation;
 - bypass replay, downgrade, or compatibility controls;
 - make external AI native or authoritative;
-- make Ariane navigation depend on external voice;
 - merge Publication Gateway, UCKK Publication Bridge, and UCKK Import Bridge;
 - change component data ownership;
 - authorize a sovereign-offline claim without required tests and evidence.
@@ -764,7 +749,6 @@ This document is conformant when validation confirms:
 20. backup, restore, portability, exit, and replacement-node procedures execute offline;
 21. the native baseline remains non-AI;
 22. external AI surfaces remain unavailable without an authorized boundary;
-23. Ariane local non-voice navigation passes without network or voice;
 24. local kOA Mediatheque processing and offline UCKK package validation remain deterministic and local;
 25. gateway and component ownership separations remain intact;
 26. exceptions remain bounded and visible;
@@ -795,7 +779,6 @@ tools/check_no_unresolved_state.py
 
 ### 11.1 Sovereign node composition
 
-A compatible sovereign node composes its primary profile with `sovereign_offline`. The effective profile retains local identity, policy, audit, Ariane navigation, UCKK processing, authoritative data, recovery, and signed offline updates.
 
 ### 11.2 Controlled release transfer
 
@@ -812,10 +795,6 @@ A sovereign hub uses an explicitly declared isolated local segment for trusted n
 ### 11.5 UCKK transfer
 
 A user receives a selected UCKK learning package through the UCKK Import Bridge in a source-bound offline bundle. The package remains quarantined until validation and local acceptance; no outbound disclosure authority is inferred.
-
-### 11.6 Ariane during complete disconnection
-
-The node has no external connectivity. Ariane continues local non-voice navigation. The external voice adapter is unavailable and does not affect local interaction.
 
 ### 11.7 Storage pressure
 

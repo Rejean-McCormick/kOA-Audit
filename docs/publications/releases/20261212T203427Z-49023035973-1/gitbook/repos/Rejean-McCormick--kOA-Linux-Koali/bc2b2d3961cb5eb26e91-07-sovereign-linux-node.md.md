@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/07-sovereign-linux-node.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: e69154fbe81b617ef7f075b0cce013afb5b9de843e38c2bbcca9690b09257860 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/07-sovereign-linux-node.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: b370c12f3f65c1239cfc1618118c033e4fd9d6637a05131ee42d3a2a877b0a52 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -442,7 +442,6 @@ Application and runtime components can include:
 - Kristal Runtime;
 - SemantiK Architect Runtime;
 - kOA Mediatheque;
-- Ariane Runtime;
 - Publication Gateway.
 
 Selection depends on the node role and effective profile.
@@ -605,7 +604,6 @@ The profile's core remains functional without:
 - ChatGPT;
 - Suno;
 - Gamma;
-- external Ariane voice;
 - SenTient;
 - another external model or agent.
 

@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/03-profile-conformance-claims.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 7b7fbf3f3dde6ef9ae3a0eb6f137632aa9274554ba15896d1ae5b42fb5bbfe24 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/03-profile-conformance-claims.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 9fc4b2794380ab4ea892b8a94e944b67ec8b6ae765c2169dc065b3cfc4c0a2a4 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -827,7 +827,6 @@ A required evaluator or validator that cannot run produces `blocked`, not `pass`
 
 A laptop declares `user_lightweight` with no overlays.
 
-All twelve required profile tests pass for the active release set, including offline operation, one-heavy-job enforcement, Ariane non-voice continuity, and clean restore evidence. The claim is issued as deployed-node conformance for `user_lightweight` only.
 
 It does not claim sovereign-node, appliance-shell, or high-assurance conformance.
 

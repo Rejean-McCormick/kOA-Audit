@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/05-fail-closed-authority.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: bf7dfefbf69df723f345ab7558d6cceadde76a9f6d46701e2aa10e175179fa47 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/05-fail-closed-authority.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 658b06cb3ff92a5020c4fed8923e263b47252f547f62a9bcec758b2617cbd7da -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -382,10 +382,6 @@ Publication Gateway controls governed outbound disclosure. The UCKK Import Bridg
 ### 8.5 Lifecycle and release services
 
 Artifact and release activation use fail-closed verification and atomic state transitions. Verification failure preserves the last valid active state. Compatibility uncertainty blocks activation rather than selecting an unverified combination.
-
-### 8.6 AI and Ariane
-
-External AI output remains candidate input. It cannot authorize an action, resolve an ownership conflict, or replace missing policy. Ariane local navigation remains available without external AI when its local authority and dependencies remain valid. An unavailable voice or AI adapter affects only the adapter-dependent capability.
 
 ### 8.7 Audit and receipts
 

@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/20-receipts-and-critical-transitions.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 153ac578c353ecbc6342957d0e891626bc93e3a7d9a4e5d6484668c34fea7f65 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/20-receipts-and-critical-transitions.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 5f9bba92af09a5726c3363935af9c504c7670c0974e92287a540b5f85ebb7ad0 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -673,7 +673,6 @@ External integrations provide destination acknowledgments or result records wher
 
 ### 8.9 AI surfaces
 
-ChatGPT, Suno, Gamma, and the approved Ariane voice adapter remain external surfaces. Their outputs remain candidates, and the authoritative acceptance receipt belongs to the accepting kOA component.
 
 ## 9. Decision Closure and Prohibited Assumptions
 

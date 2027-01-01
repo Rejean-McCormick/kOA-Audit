@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/06-capability-model.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: b5e23eb5748279fca1a657c932a8f91a940a198362c60edf60f12c0e1ef0193b -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/06-capability-model.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: acf97e2c0089fbd912b33c7b92023365f4ff18c78e8f0a99c21e1d4a90a34671 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -160,7 +160,6 @@ This document applies globally to:
 - developer and build workbench capabilities;
 - artifact production, verification, publication, and activation capabilities;
 - external integration adapters;
-- Ariane interaction capabilities;
 - kOA Mediatheque platform and dimension-transfer capabilities;
 - identity, trust, governance, audit, recourse, and resource-governance capabilities;
 - offline, degraded, deferred, and unavailable behavior;
@@ -418,9 +417,7 @@ Resource governance and governance policy remain separate. The Resource Governor
 
 The native capability baseline has no AI capability class.
 
-ChatGPT, Suno, Gamma, and the approved Ariane voice adapter are registered as optional external adapters. Their outputs use `candidate_output` or another explicitly non-authoritative effect until reviewed and accepted by the owning local workflow.
 
-Ariane local non-voice navigation is native and independent of external AI. The approved voice adapter adds optional voice interaction without becoming the owner of navigation authority.
 
 Native kOA Mediatheque capabilities remain deterministic and non-AI. Suno and Gamma can participate only through explicit external adapter capabilities.
 
@@ -434,7 +431,6 @@ The capability model preserves these non-interchangeable responsibilities:
 - Publication Gateway, UCKK Publication Bridge, and UCKK Import Bridge;
 - component-owned authoritative state and cross-component workflow coordination;
 - native deterministic processing and optional external AI processing;
-- Ariane local navigation and optional external voice;
 - kOA Mediatheque platform behavior and user-selected media transfer;
 - runtime consumption and developer build workbenches.
 
@@ -464,9 +460,7 @@ A composed feature can use both sides of a separation while retaining distinct c
 - **REQ-SYS-CAP-019 — SHALL NOT:** The Resource Governor decide authorization, disclosure, privilege, consent, or governance policy.
 - **REQ-SYS-CAP-020 — SHALL NOT:** The Governance Policy Runtime become the owner of resource scheduling, resource quotas, or deterministic resource enforcement.
 - **REQ-SYS-CAP-021 — SHALL:** The native capability baseline remain free of AI dependencies and native AI capability claims.
-- **REQ-SYS-CAP-022 — SHALL:** ChatGPT, Suno, Gamma, and the approved Ariane voice adapter be represented only as optional external integration capabilities.
 - **REQ-SYS-CAP-023 — SHALL NOT:** Output from an external AI surface become authoritative without explicit acceptance through the owning local workflow.
-- **REQ-SYS-CAP-024 — SHALL:** Ariane local non-voice navigation remain a native continuous capability independent of external AI and the approved voice adapter.
 - **REQ-SYS-CAP-025 — SHALL:** Native kOA Mediatheque ingestion, organization, validation, local indexing, retrieval, export, backup, and restore remain deterministic non-AI capabilities.
 - **REQ-SYS-CAP-026 — SHALL NOT:** UCKK Publication Bridge bypass Publication Gateway authorization or own local media; UCKK Import Bridge shall not bypass quarantine and local acceptance, own accepted local records, or be represented with publication as one synchronization capability.
 - **REQ-SYS-CAP-027 — SHALL:** SenTient capabilities remain optional, isolated, non-authoritative, profile-scoped workbench capabilities limited to eligible development or build environments.
@@ -591,7 +585,6 @@ Retirement preserves the capability identifier. A replacement uses a new identif
 | Cross-component request times out | Preserve the request state and avoid guessing the remote outcome. |
 | Partial workflow failure | Preserve completed stages, expose incomplete stages, and apply declared compensation. |
 | External AI output returned | Preserve provenance and candidate status until explicit local acceptance. |
-| Ariane voice unavailable | Preserve local non-voice navigation. |
 | SenTient unavailable or removed | Preserve the native user and runtime baseline. |
 | Resource Governor unavailable | Apply the profile's conservative envelope or suspend optional work. |
 | Unknown capability identifier | Reject the claim or invocation rather than infer behavior. |
@@ -645,7 +638,6 @@ An exception cannot:
 - treat shared Mediatheque frame compatibility as shared storage or authority;
 - introduce native AI into the baseline;
 - make external AI output authoritative;
-- make Ariane local navigation depend on external voice;
 - make SenTient part of the default user baseline;
 - claim unavailable or untested behavior as conformant.
 
@@ -671,7 +663,6 @@ This document is conformant when validation confirms:
 12. Resource Governor and Governance Policy Runtime remain separate;
 13. the native baseline contains no AI dependency or AI capability claim;
 14. the four approved external AI surfaces remain optional adapters;
-15. Ariane local navigation remains available without external voice;
 16. native kOA Mediatheque capabilities remain deterministic and non-AI;
 17. UCKK publication requires gateway authorization followed by target-specific outbound bridge transport; UCKK import requires retrieval, quarantine, validation, and explicit local acceptance;
 18. SenTient remains optional, isolated, non-authoritative, and profile-scoped;
@@ -701,10 +692,6 @@ tools/check_no_unresolved_state.py
 `
 
 ## 11. Non-Normative Examples
-
-### 11.1 Ariane local navigation
-
-`CAP-ARIANE-LOCAL-NAVIGATION` is owned by Ariane Runtime, classified as `navigation_and_interaction`, available in the user baseline, continuous offline, and independent of external AI. The approved voice adapter is a separate `external_adapter` capability.
 
 ### 11.2 kOA Mediatheque media ingestion
 

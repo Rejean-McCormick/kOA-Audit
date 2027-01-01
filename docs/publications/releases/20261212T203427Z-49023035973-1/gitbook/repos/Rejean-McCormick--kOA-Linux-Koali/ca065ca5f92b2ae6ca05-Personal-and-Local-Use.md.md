@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Personal-and-Local-Use | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 4fe3ed1f91172c5f94a6ebdd267d7b086f9cdc93d8f7de85d5fe4ae93e4b52b1 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Personal-and-Local-Use | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 61439035297cfd3fe46ed362cb97597233a844bd0b37dcff69b7ececc770f75a -->
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
 
@@ -8,7 +8,6 @@
 
 A lightweight local profile can provide:
 
-- Ariane-assisted navigation;
 - selected Kristal runtime packs;
 - local kOA Mediatheque files and media;
 - personal or small-team Orgo work;

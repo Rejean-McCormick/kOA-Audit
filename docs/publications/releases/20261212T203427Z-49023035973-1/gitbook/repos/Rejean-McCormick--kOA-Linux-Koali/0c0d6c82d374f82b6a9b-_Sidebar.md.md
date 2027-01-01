@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/_Sidebar | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 995cfcdd5a778f10b59c4892c46cde752667027c85a8c66fa057f34fdb342fa2 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/_Sidebar | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 2be87eeef625d8d310750c440cc84c578f454d49e0e434e57a0cc426203704a2 -->
 
 <!-- Explanatory wiki projection. -->
 
@@ -32,7 +32,6 @@
 - [[Konnaxion]]
 - [[Orgo]]
 - [[Kristal]]
-- [[Ariane]]
 - [[SemantiK Architect|Semantik-Architect]]
 - [[SenTient]]
 - [[Files, media, and provenance|Files-Media-and-Provenance]]

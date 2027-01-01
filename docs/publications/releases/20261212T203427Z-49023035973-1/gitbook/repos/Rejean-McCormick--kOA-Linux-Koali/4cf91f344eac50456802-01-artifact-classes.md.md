@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/01-artifact-classes.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: a3417599dbd8409b77dad04ba2175da5673ba900d38e723999adab25c608ed37 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/01-artifact-classes.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 7be5e6f92a9ffd41bf4b8d152e3afc36ca606201af7eecb973ac27bc88c13229 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -182,7 +182,6 @@ This document applies globally to:
 - artifacts published through the four release channels;
 - artifacts transferred through offline bundles;
 - artifacts staged or activated on nodes and hubs;
-- knowledge and media artifacts consumed by Kristal, language, Ariane, and kOA Mediatheque runtimes;
 - governance policy bundles;
 - migrations;
 - trust and revocation updates;
@@ -296,7 +295,6 @@ For example, an offline bundle is a transport envelope. Its contained service ar
 | `pgf_artifact` | Loadable | `knowledge` | Supplies a compiled GF grammar artifact to the language runtime. |
 | `atlas_artifact` | Loadable knowledge projection | `knowledge` | Supplies a versioned atlas or navigable knowledge projection with source lineage. |
 | `language_pack` | Loadable | `knowledge` | Groups compatible SemantiK Architect language assets, metadata, backend declarations, and runtime requirements. |
-| `ariane_artifact` | Loadable | `knowledge` | Supplies deterministic local navigation, action, accessibility, or interaction definitions without granting external voice authority. |
 | `approved_knowledge_package` | Loadable or importable | `knowledge` | Carries an approved knowledge package whose consumer and authority semantics are declared by contract. |
 | `migration_artifact` | Executable transition | Channel of the affected artifact or data owner | Transforms declared state between compatible versions with checkpoints and recovery behavior. |
 | `trust_update_bundle` | Executable transition | `governance` or class-declared trust channel scope | Updates trust roots, signer scope, revocation state, or trust epochs under a high-assurance transition. |
@@ -320,7 +318,6 @@ The four canonical release channels are:
 
 Channel identity does not replace artifact-class identity.
 
-The `knowledge` channel includes Kristal artifacts, PGF artifacts, Atlases, language packs, Ariane artifacts, and approved knowledge packages.
 
 A class that spans channels, such as `offline_bundle`, `release_set`, `sovereignty_bundle`, or a cross-channel evidence record, declares the included channel scopes explicitly.
 
@@ -395,7 +392,6 @@ An artifact class defines its applicable compatibility dimensions, which can inc
 - policy-runtime version;
 - Kristal query contract;
 - PGF or language-runtime contract;
-- Ariane action contract;
 - kOA Mediatheque object contract or UCKK publication-package contract;
 - trust epoch;
 - required peer-artifact identities;
@@ -563,12 +559,6 @@ GF Wordbench is optional GF-focused language authoring/compilation tooling withi
 
 The runtime consumes verified language packs and their declared backend assets. A GF-backed pack may include compiled PGF; non-GF packs may use other declared renderer/runtime assets. The runtime does not accept an unverified development workspace as an activated language pack.
 
-#### Ariane artifacts
-
-Ariane artifacts define deterministic local interaction structures, navigation, actions, accessibility, and local command mappings according to their contract.
-
-Optional external voice remains a separate integration. An Ariane artifact does not embed an unapproved provider or make local navigation unavailable when voice is absent.
-
 #### kOA Mediatheque artifacts and directional UCKK interchange packages
 
 The kOA Mediatheque remains deterministic. Local media identity, derivatives, exports, accepted learning content, and packages preserve declared lineage. UCKK publication packages remain external-delivery artifacts and do not transfer authority over the local source object. UCKK learning packages remain inbound candidate artifacts until quarantine, validation, and explicit local acceptance create a distinct local record.
@@ -677,7 +667,6 @@ A cache is not a retention mechanism for authoritative recovery material.
 - **REQ-LIFE-CLASS-019 — SHALL:** Trust and revocation artifacts shall declare issuer, trust scope, sequence or epoch, applicability, validity, replay protection, and recovery behavior.
 - **REQ-LIFE-CLASS-020 — SHALL:** Kristal content identity shall remain independent from tenant workflow, interface state, distribution status, and recognition status.
 - **REQ-LIFE-CLASS-021 — SHALL:** Compiled language artifacts and language runtime packs shall remain distinct from development-time grammar sources and build workspaces.
-- **REQ-LIFE-CLASS-022 — SHALL NOT:** Ariane artifacts shall introduce native AI authority or make local navigation depend on optional external voice.
 - **REQ-LIFE-CLASS-023 — SHALL NOT:** kOA Mediatheque artifacts shall encode AI-generated classification, routing, tagging, summarization, transcription, translation, or content generation as baseline authority; outbound UCKK publication packages shall contain only explicitly admitted and authorized content, and inbound UCKK learning packages shall not become local authority before deterministic validation and explicit acceptance.
 - **REQ-LIFE-CLASS-024 — SHALL:** Evidence-only artifacts and receipts shall be immutable, attributable, integrity-verifiable, and incapable of directly activating or mutating the state they describe.
 - **REQ-LIFE-CLASS-025 — SHALL:** Artifact retention shall preserve the active artifact, required previous known-good state, applicable recovery material, manifests, signatures, compatibility metadata, and evidence for the period owned by the artifact-class and profile contracts.
@@ -905,12 +894,6 @@ The language runtime loads verified language packs and, when the selected backen
 
 The applicable SemantiK Architect build tooling remains responsible for development-time language artifact creation; GF Wordbench performs that role only for GF-backed workflows.
 
-### 8.10 Ariane Runtime
-
-Ariane Runtime loads verified deterministic interaction artifacts.
-
-External voice remains an optional integration and is not activated by an Ariane local artifact.
-
 ### 8.11 kOA and UCKK Mediatheque artifact boundaries
 
 The kOA Mediatheque preserves source and derived-media lineage and consumes only declared artifact or import classes. The online UCKK Moodle platform consumes only authorized publication packages through its declared outbound integration. Selected UCKK courses, learning paths, manuals, and resource graphs enter kOA only as declared UCKK learning packages through the separate import integration.
@@ -933,7 +916,6 @@ A lifecycle tool does not write another component's authoritative data outside t
 | `DEC-PROFILE-BASELINE-001` | Keeps profile-specific activation, retention, trust, and recovery requirements scoped to profile contracts. |
 | `DEC-DATA-001` | Preserves logical component data ownership during migrations, backup, restore, and physical topology changes. |
 | `DEC-AI-001` | Prevents native AI from becoming hidden artifact authority and requires controlled acceptance of external AI output. |
-| `DEC-ARI-001` | Keeps Ariane local navigation independent from optional external voice. |
 | `DEC-MEDIATHEQUE-001` | Keeps kOA Mediatheque ingestion and processing deterministic and non-AI. |
 | `DEC-UCKK-EXT-001` | Keeps UCKK online and externally authoritative while allowing separate explicit publication and import integrations. |
 
@@ -942,7 +924,6 @@ A lifecycle tool does not write another component's authoritative data outside t
 | ADR | Relevance |
 | --- | --- |
 | `ADR-019` | Separates resource and governance-policy authority. |
-| `ADR-021` | Preserves Ariane local navigation when external voice is absent. |
 | `ADR-024` | Preserves logical ownership across physical deployment forms. |
 
 ### 9.3 Prohibited assumptions
@@ -964,7 +945,6 @@ The following assumptions are prohibited:
 - an irreversible migration has ordinary rollback;
 - Kristal workflow status changes content identity;
 - a runtime can compile missing language source silently;
-- an Ariane pack can introduce unapproved voice or AI authority;
 - an external AI output is an authoritative kOA Mediatheque artifact or an authorized UCKK publication;
 - a receipt can activate the state it describes;
 - missing evidence can be reconstructed by assertion;
@@ -1007,7 +987,6 @@ This document conforms when all of the following checks pass:
 30. policy tests cover static validation, regression vectors, atomic activation, and receipt lineage;
 31. Kristal tests cover lineage, query compatibility, substitution, downgrade, activation, and revocation;
 32. language tests cover PGF integrity, runtime compatibility, loading, and rollback;
-33. Ariane tests prove local operation without external voice;
 34. kOA Mediatheque tests prove local artifacts remain deterministic and non-AI, and UCKK integration tests prove publication and import are explicit, separately receipted, authority-preserving, and free of implicit synchronization;
 35. migration tests cover checkpoints, restart, backup, unsupported jumps, and forward repair;
 36. trust-update tests cover scope, sequence, replay, revocation, and recovery;
@@ -1073,12 +1052,6 @@ Its manifest records source lineage, file inventory, query contract, compatibili
 A SemantiK Architect build produces a language pack. In a GF-backed workflow, GF Wordbench may produce the compiled PGF asset included by that pack.
 
 The user runtime verifies the language pack and its declared backend assets before activation. A corrupt or incompatible pack is rejected, and the last verified compatible language pack remains available.
-
-### 11.6 Ariane artifact
-
-An Ariane artifact updates deterministic menus, command mappings, and accessibility navigation.
-
-The artifact contains no external voice credential or provider authority. Local navigation remains operational when the voice integration is unavailable.
 
 ### 11.7 Offline bundle
 

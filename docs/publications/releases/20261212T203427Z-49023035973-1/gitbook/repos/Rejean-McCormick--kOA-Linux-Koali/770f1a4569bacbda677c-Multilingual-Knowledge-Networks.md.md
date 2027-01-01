@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Multilingual-Knowledge-Networks | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 2999d85c5d195968ed4c450852c1a41710294d2eaa9c4a6f4944097afa4440e7 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Multilingual-Knowledge-Networks | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: cff6898e7a66e352e2a971ce61ea8ec2b0634ca1683236e994cb73fdea2b90fe -->
 
 <!-- Explanatory wiki projection; not an independent normative authority. -->
 
@@ -15,7 +15,6 @@ Several communities or institutions can share structured knowledge while using d
 1. Kristal carries structured assertions, provenance, scope and authority.
 2. Reader policy selects the permitted view.
 3. Semantik Architect renders the selected meaning in a target language.
-4. Ariane exposes actions and navigation labels semantically.
 5. Konnaxion distributes the resulting knowledge surface.
 6. kOA-Linux activates the required packs locally and supports offline use.
 

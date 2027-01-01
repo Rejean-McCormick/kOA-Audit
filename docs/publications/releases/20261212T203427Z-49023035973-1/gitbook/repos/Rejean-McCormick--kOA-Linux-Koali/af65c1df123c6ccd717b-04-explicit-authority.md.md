@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/04-explicit-authority.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 7a6af62a85d19815f587fcabed2067e78e3b3666f97a391d4bc61be1bec0ff6e -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/04-explicit-authority.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: d54c91c695253dde8475e15113f55e788620455b5b2068c30997a1120e57a0d2 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -480,7 +480,6 @@ When an owning component or the privileged broker cannot verify the requested re
 | Private-to-public publication | Governance Policy Runtime | Publication Gateway and Konnaxion | Audit Broker | Publication Gateway controls disclosure; Konnaxion owns accepted public state. |
 | UCKK-to-kOA import | Owning user and applicable local policy | UCKK Import Bridge for retrieval and quarantine; kOA Mediatheque for local acceptance | Audit Broker when required | Import does not publish local content, merge authorities, or infer unrestricted rights. |
 | Artifact activation | Governance Policy Runtime when governed | Owning runtime or kOA Node Agent | Evidence Registry and Audit Broker | Verification precedes atomic activation. |
-| Ariane navigation | Owning application and Ariane contracts | Ariane Runtime | Audit Broker when required | External voice output remains an untrusted structured input. |
 | SenTient candidate production | Owning review workflow | SenTient only within its isolated workspace | Audit Broker when required | Candidate output has no direct authority in another component. |
 | Resource control | Resource Governor | Resource Governor and runtime mechanisms | Operational evidence | Resource decisions do not become governance authorization. |
 
@@ -586,14 +585,6 @@ A compliant flow:
 7. records activation evidence.
 
 Possession of root credentials alone is not the authority model.
-
-### 11.3 Ariane voice request
-
-An external voice service returns a structured command to open a settings panel.
-
-The command is an input. Ariane Runtime validates the current application state, resolves the user's capability, requests confirmation when required, executes through the application contract, and verifies the result.
-
-The voice service does not receive application authority.
 
 ### 11.4 SenTient candidate
 

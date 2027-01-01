@@ -119,8 +119,8 @@ class PublicationTests(unittest.TestCase):
                                    wiki={'Home.md':'Changed wiki'}, graph_registry_text='{}', graph_inventory_text='[]')
                 return self.capture(repo)
             original = pub._write_doc
-            def fail_after_write(dest, title, raw, repo, revision, source):
-                result = original(dest, title, raw, repo, revision, source)
+            def fail_after_write(dest, title, raw, repo, revision, source, **kwargs):
+                result = original(dest, title, raw, repo, revision, source, **kwargs)
                 if repo == owner and 'Home.md' in title:
                     raise OSError('render failure')
                 return result
@@ -131,6 +131,23 @@ class PublicationTests(unittest.TestCase):
             self.assertFalse((docs/'data'/'graph-public.json').exists())
             keep_current_publication(docs)
             self.assertEqual(keep_current_publication(docs), [])
+
+    def test_withdrawal_applies_to_public_copies_only(self):
+        with TemporaryDirectory() as tmp:
+            docs = Path(tmp) / 'docs'
+            original = '# Overview\n## Ariane\nHidden text\n## Other\nVisible text\n'
+            capture = Capture('Owner/Kolor', 'a'*40, {
+                'README.md': original, 'docs/ariane.md': 'Withdrawn',
+            })
+            result = self.build(docs, [capture.repo], '20261031T170000Z-1-1', lambda _: capture)
+            pages = result['repos'][0]['documents']
+            self.assertEqual(len(pages), 1)
+            self.assertEqual(pages[0]['projection'], 'filtered')
+            self.assertEqual(capture.documents['README.md'], original)
+            page = (docs/'publications'/pages[0]['page']).read_text(encoding='utf-8')
+            self.assertIn('Visible text', page)
+            self.assertNotIn('Hidden text', page)
+            self.assertNotIn('ariane', page.casefold())
 
     def test_prune_still_refuses_conflicting_retained_page(self):
         with TemporaryDirectory() as tmp:

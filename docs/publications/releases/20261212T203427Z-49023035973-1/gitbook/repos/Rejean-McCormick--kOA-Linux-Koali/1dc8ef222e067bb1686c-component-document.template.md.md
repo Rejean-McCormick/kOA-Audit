@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/templates/component-document.template.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 49fdd322e669176288dac31161714996245d5d5b878bbc89f5ae68c172fd8a87 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/templates/component-document.template.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 3f6bc3472ec4c373bc7980adf10fa51063eeac303c998ee5fc8e01586f1b0337 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -391,7 +391,6 @@ The component exposes these user-facing capabilities:
 - <capability>;
 - <capability>.
 
-User-facing interface behavior is governed by <Ariane, web shell, application UI, or other owner>.
 
 ### 7.4 Administrative interfaces
 

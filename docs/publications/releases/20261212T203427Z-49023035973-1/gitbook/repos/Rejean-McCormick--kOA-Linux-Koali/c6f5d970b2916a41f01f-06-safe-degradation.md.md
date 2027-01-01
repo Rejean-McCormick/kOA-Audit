@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/06-safe-degradation.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: f4150080fb4642cba558c890edd186deeae3ac6ea24f9ab3f3f9a55ded9f4c96 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/06-safe-degradation.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 8053adc62463241472803ffab9698ddf0ffa68cdc66bacd27f088cf3390d6cd2 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -174,7 +174,6 @@ An exception may permit a specifically bounded deviation only through `generated
 | `contracts/system.contract.json#/safe_degradation` | Owns the machine-readable global degradation states, transition rules, and capability classifications. |
 | `generated/component-catalog.json` | Owns component identities, responsibilities, dependencies, and authoritative data domains. |
 | `generated/requirements-index.json` | Owns the normative statements displayed in Section 5. |
-| `generated/assertion-index.json` | Owns cross-file invariants for authority, AI, Ariane, profiles, components, data, and SenTient. |
 | `generated/traceability.json` | Links requirements to decisions, components, profiles, tests, evidence, and documents. |
 | `generated/evidence-catalog.json` | Owns evidence records for degradation entry, continued operation, recovery, and reactivation. |
 | `generated/exception-index.json` | Owns approved deviations and compensating controls. |
@@ -280,7 +279,6 @@ The system does not silently substitute:
 - a less restrictive policy;
 - a shared mutable data store.
 
-Ariane local navigation remains available without the optional external voice path. Voice-dependent actions become unavailable when the approved voice path is unavailable.
 
 SenTient remains isolated, optional, task-activated, and non-authoritative. Its absence does not reduce the authority or availability of the local kOA baseline.
 
@@ -432,7 +430,6 @@ During forward repair, the affected capability remains blocked, read-only, or ad
 | Governance Policy Runtime is unavailable | Block policy-dependent sensitive actions | Operations that do not require that policy authority | Disclosure, consent, privilege, and exception decisions requiring policy | Policy-runtime health evidence |
 | Resource Governor restricts capacity | Reduce concurrency, queue work, or suspend optional workers | Authorized work within the active envelope | Work above the active resource envelope | Resource-allocation event |
 | External AI surface is unavailable | Disable only the dependent external capability | Local deterministic baseline | Silent local AI or alternate provider substitution | Integration-status event |
-| Ariane external voice path is unavailable | Keep local non-voice navigation; disable voice-dependent actions | Local navigation and deterministic controls | Voice recognition and voice-dependent action initiation | Ariane capability-status event |
 | SenTient is absent or stopped | Continue baseline without SenTient | Local authoritative components | SenTient research functions | Workbench availability event |
 | Publication path is unavailable | Retain local authoritative state and queue only when the contract permits | Local state and bounded pending intent | Claim of publication or cross-domain disclosure | Publication failure receipt |
 | Artifact activation is incomplete | Reject the candidate activation and return to a valid state or block for repair | Last-known-valid active artifact | Partial candidate authority | Activation and rollback receipt |
@@ -486,10 +483,6 @@ Each integration contract defines:
 
 An integration failure cannot change the integration classification or widen data transfer.
 
-### 8.8 Ariane
-
-Ariane separates deterministic local navigation from optional external voice processing. Loss of voice processing preserves non-voice navigation and disables only voice-dependent actions.
-
 ### 8.9 kOA and UCKK Mediatheques
 
 Loss of UCKK connectivity does not degrade the authority or availability of locally installed kOA Mediatheque content.
@@ -520,14 +513,12 @@ Stopping SenTient requires no substitution and does not impair the local baselin
 | `DEC-AI-001` | Establishes the strict external AI boundary and prohibits silent native AI substitution. |
 | `DEC-SENT-001` | Classifies SenTient as isolated, optional, task-activated, and non-authoritative. |
 | `DEC-GOV-001` | Separates deterministic resource control from governance authorization and disclosure decisions. |
-| `DEC-ARI-001` | Preserves Ariane local navigation while making the approved external voice path optional and degradable. |
 
 ### 9.2 Related accepted ADRs
 
 | ADR | Relevance |
 | --- | --- |
 | `ADR-019` | Resource and policy authority remain separate during failure. |
-| `ADR-021` | Ariane retains local navigation without external voice. |
 
 ### 9.3 Prohibited assumptions
 
@@ -591,10 +582,6 @@ safe_degradation_recovery_not_revalidated
 
 ## 11. Non-Normative Examples
 
-### 11.1 Ariane voice unavailable
-
-The external voice path is unavailable. Ariane continues to provide local visual and keyboard navigation. Voice-dependent actions are disabled. No local speech model or alternate provider is activated automatically.
-
 ### 11.2 Local Mediatheque worker under resource pressure
 
 The Resource Governor pauses preview generation and allows one low-priority media job at a time. Verified local source media and previously accepted offline learning packages remain available. Missing previews are shown as pending rather than corrupt. The resource decision does not change media ownership, UCKK import acceptance, or publication policy.
@@ -609,7 +596,6 @@ The component displays a previously verified local snapshot as read-only and ide
 
 ### 11.5 SenTient stopped
 
-The research workbench is absent from the user-lightweight profile and stopped in a developer profile. Konnaxion, Orgo, Ariane, Kristal, the kOA Mediatheque, installed offline learning content, and the language runtime continue according to their own contracts. No replacement AI service starts.
 
 ### 11.6 Failed artifact activation
 

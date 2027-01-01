@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/21-koa-spaces-experience-layer.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 81cb36c8689caf11b64095d7bdc9c723de9bbdf33b521c0000fe097517487ee5 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/21-koa-spaces-experience-layer.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 8b2b93e9ce826bd94e8407d9a2932a0e7bedd9d50cab3ca34710f9b32d93a5c8 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -224,11 +224,6 @@ Shared visual language, interaction patterns, design tokens, frontend libraries,
 
 Konnaxion can be packaged as a locally hosted browser-rendered application surface. Its use of web technology does not make public Internet connectivity a prerequisite for capabilities that Konnaxion declares as local and offline-capable.
 
-The same ownership rule applies to Orgo, Ariane, the kOA Mediatheque, UCKK learning surfaces, administration, and later systems.
-
-## 9. Ariane Integration
-
-Ariane may interpret an intent and request navigation to a permitted route. kOA Spaces resolves the route, activates the relevant module, and presents the destination. Ariane does not bypass route capability checks or subsystem authorization.
 
 ## 10. Replaceability
 

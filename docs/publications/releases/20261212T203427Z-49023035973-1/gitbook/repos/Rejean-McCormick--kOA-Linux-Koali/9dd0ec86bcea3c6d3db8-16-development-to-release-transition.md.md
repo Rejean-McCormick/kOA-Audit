@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/16-development-to-release-transition.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 46342b2ecf952c8e2cdf22436b387189fdc1e13a685d1f5db771f829554ac76a -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/16-development-to-release-transition.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 3d55d301e1cb4049e4a02c87d6e33386a17a202b7e2a7ca1d6991d5b70d33001 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -208,7 +208,6 @@ This document applies to:
 - policy bundles;
 - Kristal and knowledge artifacts;
 - language and runtime artifacts;
-- Ariane artifacts;
 - UCKK and media artifacts;
 - container images;
 - offline bundles;
@@ -648,7 +647,6 @@ Examples include:
 - runtime pack;
 - language pack;
 - Kristal or knowledge artifact;
-- Ariane artifact;
 - UCKK or media artifact;
 - offline bundle;
 - sovereignty bundle;

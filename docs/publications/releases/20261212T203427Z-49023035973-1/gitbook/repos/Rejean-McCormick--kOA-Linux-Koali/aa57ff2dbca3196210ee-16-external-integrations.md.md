@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/16-external-integrations.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: d9b1c855a1f124b58e9ee5bd2a0c68d1a4e5b924afca9f4c50ceda23da2420ff -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/16-external-integrations.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 70a5d13afd041d5b246292ccd2b8e39cd8876c2df218f565b95089030f985773 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -18,7 +18,6 @@
     "generated/component-catalog.json",
     "contracts/components/publication-gateway.component.json",
     "contracts/integrations/uckk-publication.integration.json",
-    "contracts/subsystems/ariane.subsystem.json",
     "generated/profile-catalog.json",
     "contracts/artifact-classes.contract.json",
     "generated/requirements-index.json",
@@ -178,7 +177,6 @@
     "safe-degradation",
     "publication-gateway",
     "uckk-publication",
-    "ariane-voice",
     "federation",
     "removability",
     "import-from-uckk",
@@ -248,7 +246,6 @@ Canonical ownership is distributed as follows:
 | UCKK Publication Bridge behavior | `contracts/integrations/uckk-publication.integration.json` |
 | UCKK Import Bridge behavior | `contracts/integrations/uckk-import.integration.json` |
 | Shared Mediatheque frame | `contracts/artifact-contracts/shared-mediatheque-frame.schema.json` |
-| Ariane Runtime and local navigation | `contracts/components/ariane-runtime.component.json` |
 | Profile enablement and deployment conditions | `contracts/profiles/*.profile.json` |
 | Artifact classes transferred across boundaries | `contracts/artifact-classes.contract.json` |
 | Requirement statements and strength | `generated/requirements-index.json` |
@@ -271,7 +268,6 @@ Every integration uses one canonical classification.
 | Classification | Boundary and purpose |
 | --- | --- |
 | `external_ai_surface` | User-triggered processing by an approved external AI provider |
-| `external_voice_adapter` | Optional external processing used for Ariane voice interaction |
 | `external_service` | External application, infrastructure, notification, storage, or processing service |
 | `federation_peer` | Another governed system exchanging data, artifacts, requests, or evidence |
 | `device_adapter` | A local or remote hardware, sensor, capture, playback, or peripheral boundary |
@@ -368,7 +364,6 @@ An integration capability identifies:
 - dependency on network or provider availability;
 - offline and removal behavior.
 
-An external capability remains separate from the local native capability it augments. For example, Ariane local navigation and external voice processing are different capabilities.
 
 ### 4.6 Data-flow model
 
@@ -501,7 +496,6 @@ The approved external AI surface set is:
 ChatGPT
 Suno
 Gamma
-approved Ariane voice adapter
 `
 
 These surfaces are optional and user-triggered. Their common control path is:
@@ -519,7 +513,6 @@ local authoritative action
 
 The external result remains candidate material until the local owning workflow accepts it.
 
-ChatGPT can support user-selected external assistance. Suno and Gamma can support user-selected kOA Mediatheque-related creative or presentation workflows. The approved Ariane voice adapter adds optional voice processing while local non-voice navigation remains native and available without it.
 
 No additional provider becomes approved through common usage, installed software, a recipe, a user account, or an implementation shortcut.
 
@@ -567,10 +560,7 @@ SenTient, OpenRefine, search engines, language models, build tools, and similar 
 - **REQ-SYS-INT-019 — SHALL:** Deferred integration work preserve explicit pending state, initiating identity, destination, minimized payload reference, provenance, expiry, retry policy, and cancellation behavior.
 - **REQ-SYS-INT-020 — SHALL:** Retries, reconciliation, and inbound delivery be idempotent or detect duplicate effects before authoritative state changes.
 - **REQ-SYS-INT-021 — SHALL:** External AI capability remain absent from the native kOA baseline.
-- **REQ-SYS-INT-022 — SHALL:** ChatGPT, Suno, Gamma, and the approved Ariane voice adapter be the complete approved external AI surface set unless an accepted owner decision changes the canonical registry.
 - **REQ-SYS-INT-023 — SHALL:** Use of an approved external AI surface require an explicit user or authorized workflow trigger, controlled export, provenance-preserving return, controlled re-import, and local acceptance.
-- **REQ-SYS-INT-024 — SHALL NOT:** Output from ChatGPT, Suno, Gamma, or the approved Ariane voice adapter become authoritative, executable, published, activated, or policy-effective without the owning local workflow's explicit acceptance.
-- **REQ-SYS-INT-025 — SHALL:** Ariane local non-voice navigation remain available without Internet access, external AI, or the approved external voice adapter.
 - **REQ-SYS-INT-026 — SHALL:** Native kOA Mediatheque ingestion, validation, organization, local indexing, retrieval, export, backup, and restore remain deterministic and non-AI.
 - **REQ-SYS-INT-027 — SHALL:** Suno and Gamma interact with kOA Mediatheque only through optional user-triggered external adapter capabilities and return candidate material with provenance.
 - **REQ-SYS-INT-028 — SHALL NOT:** UCKK Publication Bridge bypass Publication Gateway authorization, own local media, or perform background bidirectional synchronization.
@@ -752,7 +742,6 @@ Replacement is a separate registered integration or a compatible versioned evolu
 | Response is incompatible | Block import and preserve evidence for migration or forward repair. |
 | Integrity verification fails | Reject or quarantine the object and prevent activation. |
 | External AI surface unavailable | Disable only the associated optional adapter capability. |
-| Ariane voice unavailable | Preserve Ariane local non-voice navigation. |
 | Suno or Gamma unavailable | Preserve native kOA Mediatheque ingestion, organization, indexing, retrieval, export, backup, and restore. |
 | Publication Gateway unavailable | Block or defer every new UCKK publication request before packaging or transport. |
 | UCKK Publication Bridge unavailable | Block or defer UCKK publication transport without granting Publication Gateway replacement authority. |
@@ -817,7 +806,6 @@ An exception cannot:
 - remove controlled import, export, provenance, or acceptance for external AI;
 - make optional provider failure disable the local core;
 - merge Publication Gateway with UCKK Publication Bridge;
-- make Ariane local navigation depend on external voice;
 - make SenTient authoritative;
 - authorize a false conformance claim.
 
@@ -858,9 +846,7 @@ This document is conformant when validation confirms:
 14. retries and callbacks are duplicate-safe;
 15. network and provider failures preserve offline core continuity;
 16. optional-integration removal preserves local authoritative data and unrelated capabilities;
-17. the approved external AI surface set contains exactly ChatGPT, Suno, Gamma, and the approved Ariane voice adapter;
 18. external AI use is user-triggered, controlled, provenance-preserving, and non-authoritative before local acceptance;
-19. Ariane local navigation operates without external AI or voice;
 20. native kOA Mediatheque behavior remains deterministic and non-AI;
 21. UCKK publication requires gateway authorization followed by bridge packaging and transport;
 22. federation peers use explicit identity, compatibility, scope, and revocation;
@@ -900,10 +886,6 @@ A user selects an eligible kOA Mediatheque media record and invokes Suno. Native
 ### 11.3 Gamma presentation generation
 
 A user exports selected, authorized material to Gamma for a presentation draft. Gamma does not gain access to unrelated kOA Mediatheque or component data. The returned presentation remains a candidate artifact until locally reviewed and accepted.
-
-### 11.4 Ariane voice loss
-
-The approved Ariane voice adapter becomes unavailable. Voice interaction is disabled. Ariane's local non-voice navigation remains available and does not attempt to substitute an unapproved provider.
 
 ### 11.5 Publication Gateway
 

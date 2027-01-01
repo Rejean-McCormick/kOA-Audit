@@ -1,4 +1,4 @@
-<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/03-operating-modes.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/03-operating-modes.md</h1><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 d1c8acc677b835a8</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/03-operating-modes.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/03-operating-modes.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/03-operating-modes.md</h1><p>Extrait filtré / Filtered excerpt</p><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 4660b6a1e2b52d1d</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/03-operating-modes.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
 {
   &quot;doc_id&quot;: &quot;DOC-SYS-003&quot;,
   &quot;document_class&quot;: &quot;normative_markdown&quot;,
@@ -268,7 +268,6 @@ It is oriented toward:
 
 - local applications and browser-based interfaces;
 - compiled and activated runtime artifacts;
-- Ariane local navigation;
 - Orgo, Konnaxion, Kristal, SemantiK runtime, and kOA Mediatheque capabilities permitted by the active profile;
 - user-triggered external integrations;
 - bounded background work.
@@ -386,7 +385,6 @@ The Governance Policy Runtime, when deployed, evaluates governance authorization
 - **REQ-SYS-MODE-014 — SHALL:** Operating-mode transitions preserve the last valid authoritative state when activation or transition cannot complete atomically.
 - **REQ-SYS-MODE-015 — SHALL:** The current mode and applicable connectivity, health, and authority overlays be exposed through machine-readable state and truthful user-facing status.
 - **REQ-SYS-MODE-016 — SHALL:** External AI surfaces remain optional candidate-input adapters whose absence cannot disable the native system baseline.
-- **REQ-SYS-MODE-017 — SHALL:** Ariane local navigation remain available without external AI when its local runtime and authority remain valid.
 - **REQ-SYS-MODE-018 — SHALL:** SenTient remain optional, isolated, non-authoritative, and absent from the default interactive user baseline.
 - **REQ-SYS-MODE-019 — SHALL:** Resource-intensive jobs be admitted, scheduled, limited, paused, or rejected by the Resource Governor according to the active profile and mode budget.
 - **REQ-SYS-MODE-020 — SHALL:** Concurrent mode instances remain isolated and independently authorized when multiple users, workspaces, components, or services operate on the same host.
@@ -513,7 +511,6 @@ Its activation includes:
 | `offline_envelope_missing` | No offline contract covers the capability | External-dependent effect is unavailable | Local capabilities continue |
 | `external_integration_unavailable` | An optional integration fails | Only the adapter-dependent capability degrades | Native baseline continues |
 | `ai_surface_unavailable` | Approved external AI surface is unavailable | AI-assisted capability is unavailable | Deterministic native and local functions continue |
-| `ariane_voice_unavailable` | External voice path is unavailable | Voice commands are unavailable | Ariane local non-voice navigation continues |
 | `sentient_unavailable` | Optional SenTient workbench is absent or stopped | SenTient functions are unavailable | Default user baseline continues |
 | `resource_budget_exceeded` | Work exceeds mode or profile limits | Job is queued, limited, paused, or rejected | Interactive and critical work retains priority |
 | `maintenance_validation_failed` | Maintenance completion checks fail | Prior state remains or recovery begins | Rollback or forward repair |
@@ -524,12 +521,6 @@ Its activation includes:
 A degraded mode is not defined by reduced quality alone. It is a declared state with bounded behavior, observable status, validation, and a recovery path.
 
 ## 8. Cross-Component Interactions
-
-### 8.1 Ariane
-
-Ariane presents mode and capability status to the user.
-
-Local navigation remains independent from external AI. External voice is an optional adapter. Failure of the voice path affects voice-dependent interaction only.
 
 ### 8.2 kOA Mediatheque
 
@@ -580,7 +571,6 @@ This document closes the operating-mode model as follows:
 - development workspace mode does not imply production authority;
 - unattended services operate under bounded component identities and resources;
 - external AI remains optional and non-native;
-- Ariane local navigation remains available without external AI;
 - SenTient remains optional, isolated, and outside the default user baseline;
 - resource control remains separate from policy authorization.
 
@@ -619,7 +609,6 @@ This document is conformant when all of the following checks pass:
 10. service tests prove bounded identities, retries, timeouts, interfaces, and resources;
 11. offline tests prove that external-only capabilities fail truthfully while allowed local capabilities continue;
 12. degraded-mode tests prove capability containment;
-13. Ariane tests prove local navigation without external AI;
 14. kOA Mediatheque tests prove deterministic native behavior without Suno or Gamma;
 15. accepted UCKK learning packages remain locally available in disconnected mode;
 16. inbound and outbound UCKK operations remain separately enabled, queued, receipted, and recoverable;
@@ -663,7 +652,6 @@ The same host keeps the user session active while a developer opens a registered
 
 ### 11.3 Disconnected operation
 
-Connectivity is lost. Local Ariane navigation, compiled language artifacts, local documents, and deterministic kOA Mediatheque functions remain available within the profile&#x27;s offline envelope. Suno, Gamma, external voice, and other external-only capabilities report unavailability rather than fabricated completion.
 
 ### 11.4 Optional SenTient analysis
 

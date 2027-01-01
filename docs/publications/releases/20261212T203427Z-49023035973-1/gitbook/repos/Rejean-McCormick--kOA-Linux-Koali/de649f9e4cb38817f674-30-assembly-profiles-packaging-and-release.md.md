@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/30-assembly-profiles-packaging-and-release.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: c608c0bdfdf9fd3dfda7d27a58519fac87fc1c5662a97e5c516065169772d3e6 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/30-assembly-profiles-packaging-and-release.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 7931073d21fe5be5afe24355341ff8b2e40621075cd038f8d479ebb430fa92b7 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -162,7 +162,6 @@ packaging/containers/publication-gateway/Containerfile
 packaging/containers/publication-gateway/container.toml
 packaging/containers/resource-governor/Containerfile
 packaging/containers/resource-governor/container.toml
-packaging/subsystems/ariane.toml
 packaging/subsystems/koa-spaces.toml
 packaging/subsystems/konnaxion.toml
 packaging/subsystems/orgo.toml

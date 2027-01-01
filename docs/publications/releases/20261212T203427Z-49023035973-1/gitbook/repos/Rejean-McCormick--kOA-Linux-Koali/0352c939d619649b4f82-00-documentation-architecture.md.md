@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/00-documentation-architecture.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 145cf0723f43badae26216ec7e82d4b71a74c0e2e0f1178ef9b62b349145f436 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/00-documentation-architecture.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: cabae20b4dc98338238d1f7ae40f5c3722cad8a4e5e827f06c6701f5aca96b63 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -45,7 +45,6 @@ AI_CONTEXT.md is the single AI entry point. Source files are discovered through 
 
 ## 5. Subsystem Documentation
 
-Ariane, Konnaxion, Orgo, SenTient, SemantiK Architect, and UCKK retain authority over their internal behavior. kOA documents only operating-environment and integration boundaries.
 
 ## 6. Validation
 

@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/15-governance-policy-runtime.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 39c2c7d6d6038a2a6c9da62b9239cb4c288ae8973415f87160f465d9d9df048b -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/15-governance-policy-runtime.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: d92f505cb5a50d867eacc902e3c9d297acfb435d3ad372e14caca2df7dffacbe -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -722,7 +722,6 @@ It does not own:
 - Konnaxion domain data;
 - local kOA Mediatheque records or remote UCKK Mediatheque state;
 - Kristal epistemic content;
-- Ariane interaction state beyond its own contract;
 - Publication Gateway transfer state;
 - identity source records;
 - resource-governor scheduling state;

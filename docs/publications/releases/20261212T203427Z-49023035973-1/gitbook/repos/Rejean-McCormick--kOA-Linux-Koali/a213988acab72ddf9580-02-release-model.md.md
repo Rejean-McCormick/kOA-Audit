@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/02-release-model.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 5b37a5058cf2ebfbd89716d776047c405a1def0fef1fb14c9fae8480613649ef -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/02-release-model.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 2b20904fb437b1b0efc1a50455e6c694b4507b08707efedd130fffb1986bde1e -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -140,7 +140,6 @@ This document applies to:
 - governance policy bundles;
 - Kristal Runtime Packs and Kristal artifacts;
 - compiled language packs;
-- Ariane and other knowledge-channel artifacts assigned by canonical contracts;
 - offline bundles and staged release transfer;
 - release publication, distribution, installation, verification, activation, rollback, forward repair, supersession, revocation, and retirement;
 - profile-specific release and assurance controls;
@@ -186,7 +185,6 @@ The release model has four independent channels:
 | `system` | System-image, boot, recovery, platform, and other artifacts assigned to the system authority |
 | `services` | Component and service implementation artifacts assigned to service owners |
 | `governance` | Governance policy and governed-control artifacts |
-| `knowledge` | Kristal, language, Ariane, and other knowledge artifacts assigned by canonical artifact contracts |
 
 The table describes channel purpose. Exact artifact membership remains owned by the release-channel and artifact-class registries.
 

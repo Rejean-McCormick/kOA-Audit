@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/08-sovereign-hub.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 168b83463c5810ff5cf2fff14125a2125aa96c6629cb64af54d82900c710b247 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/08-sovereign-hub.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 41d8dfc12f58b69719ffc5c658f40118486dfc593dd4178c9d7c203e8ac0bdb8 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -299,7 +299,6 @@ Common hub capabilities can include:
 - deterministic kOA Mediatheque services;
 - publication gateway;
 - UCKK Import Bridge and UCKK Publication Bridge;
-- selected Konnaxion, Orgo, Kristal, SemantiK, language-runtime, or Ariane services.
 
 Selection of a capability does not merge component data.
 

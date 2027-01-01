@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/00-development-model.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 26b249eb771b52d2e2fd8f9ebe406d23e0a671b50a5c50673f6b760f3450c47b -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/00-development-model.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 10c5d88861710225d405ea8539365c193ca93a7e9b50a97b66ca52fddc205c29 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -353,7 +353,6 @@ The development workflow hands off validated source and candidate evidence. It d
 - **REQ-DEV-MODEL-020 — SHALL:** The Resource Governor or a profile-defined conservative envelope protect interactive development and core services before optional or background work.
 - **REQ-DEV-MODEL-021 — SHALL NOT:** Resource state determine authorization, consent, publication, disclosure, privilege, or governance policy.
 - **REQ-DEV-MODEL-022 — SHALL:** The native development and runtime baseline remain non-AI.
-- **REQ-DEV-MODEL-023 — SHALL:** ChatGPT, Suno, Gamma, and the approved Ariane voice adapter remain optional registered external surfaces invoked through controlled export, provenance-preserving return, and local acceptance.
 - **REQ-DEV-MODEL-024 — SHALL NOT:** External AI output modify canonical contracts, authoritative data, source code, tests, releases, publication state, or policy state without explicit human or authorized local workflow acceptance.
 - **REQ-DEV-MODEL-025 — SHALL:** SenTient remain optional, isolated, non-authoritative, removable, and limited to eligible development or build profiles.
 - **REQ-DEV-MODEL-026 — SHALL NOT:** SenTient, a local model runtime, or any AI workbench become a dependency of the default developer setup, runtime conformance, build reproducibility, or release activation.
@@ -643,7 +642,6 @@ The approved external surfaces are:
 ChatGPT
 Suno
 Gamma
-approved Ariane voice adapter
 `
 
 A development use follows:

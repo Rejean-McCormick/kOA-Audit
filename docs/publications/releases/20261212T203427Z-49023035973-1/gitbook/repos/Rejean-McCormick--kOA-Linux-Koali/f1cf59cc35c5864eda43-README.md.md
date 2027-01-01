@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/README.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: e96f320d32b514e4e8d973ca71c71977329472d83195cd024f8bc1af8f3f0ae0 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/README.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 83ea809436f524c246a5ee6d8d623d7bbc09547b3f37c883989212447c720b3b -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -258,14 +258,6 @@ GF Wordbench creates and validates GF-specific language artifacts when SemantiK 
 SemantiK Architect Runtime loads and uses verified compiled artifacts during runtime operation.
 
 Runtime consumption does not silently become grammar development.
-
-### 7.5 Ariane Runtime and external voice
-
-Ariane Runtime owns deterministic local navigation and interaction orchestration.
-
-An approved external voice path can supply optional voice input through an integration contract.
-
-Loss of external voice does not disable local navigation and does not activate a silent substitute.
 
 ### 7.6 SenTient and authoritative components
 

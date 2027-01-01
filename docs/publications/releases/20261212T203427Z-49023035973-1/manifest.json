@@ -5696,7 +5696,9 @@
           "path": "README.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/b8ef83446715831e17b1-README.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/README.md",
-          "sha256": "7503165e679c4ac19b31cc033115119c4aa880d694f5982342b0d1590f580179"
+          "sha256": "6b115ed8cc4af9cdaf4deccff3ef0acbbcdc0553d2898fff48ff8ac4e0f3c207",
+          "projection": "filtered",
+          "source_sha256": "7503165e679c4ac19b31cc033115119c4aa880d694f5982342b0d1590f580179"
         },
         {
           "kind": "repo",
@@ -5710,7 +5712,9 @@
           "path": "docs/00-governance/00-documentation-architecture.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/0352c939d619649b4f82-00-documentation-architecture.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/00-documentation-architecture.md",
-          "sha256": "145cf0723f43badae26216ec7e82d4b71a74c0e2e0f1178ef9b62b349145f436"
+          "sha256": "cabae20b4dc98338238d1f7ae40f5c3722cad8a4e5e827f06c6701f5aca96b63",
+          "projection": "filtered",
+          "source_sha256": "145cf0723f43badae26216ec7e82d4b71a74c0e2e0f1178ef9b62b349145f436"
         },
         {
           "kind": "repo",
@@ -5759,7 +5763,9 @@
           "path": "docs/00-governance/07-ai-read-write-protocol.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/ecfe6161fde5ca9b58e5-07-ai-read-write-protocol.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/07-ai-read-write-protocol.md",
-          "sha256": "c1395de48aa69777c88d63d46dc648851cdad9164c2704e86bd6785bc1b39baa"
+          "sha256": "e83e64b42088cae4e0ef1dc11fdcc0933fc0a4576872fad05bb7998438f22441",
+          "projection": "filtered",
+          "source_sha256": "c1395de48aa69777c88d63d46dc648851cdad9164c2704e86bd6785bc1b39baa"
         },
         {
           "kind": "repo",
@@ -5780,7 +5786,9 @@
           "path": "docs/00-governance/10-interfile-alignment-locks.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/e3c0a6f36e1afd091ea5-10-interfile-alignment-locks.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/10-interfile-alignment-locks.md",
-          "sha256": "e86f2426dc136fea20375cc8c73ff78c97059c30fa7f8d09c7f9c82afa8d1b3e"
+          "sha256": "bf95de532126c1947970a220ab3c3ff1fb21f9cacff7a7eeb25f3227885bbfe1",
+          "projection": "filtered",
+          "source_sha256": "e86f2426dc136fea20375cc8c73ff78c97059c30fa7f8d09c7f9c82afa8d1b3e"
         },
         {
           "kind": "repo",
@@ -5822,7 +5830,9 @@
           "path": "docs/00-governance/16-language-terminology-and-style.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/29981b6c3e615abe56ab-16-language-terminology-and-style.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/16-language-terminology-and-style.md",
-          "sha256": "437267e563985adfcbaa9a50c85b0fbb18042780075fe921a62dbab09cd26ee3"
+          "sha256": "034a8d9c083b0105fff43f736224ffd8665e58a84dff4c8ff0d48ab011748bd2",
+          "projection": "filtered",
+          "source_sha256": "437267e563985adfcbaa9a50c85b0fbb18042780075fe921a62dbab09cd26ee3"
         },
         {
           "kind": "repo",
@@ -5836,7 +5846,9 @@
           "path": "docs/00-governance/templates/component-document.template.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/1dc8ef222e067bb1686c-component-document.template.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/templates/component-document.template.md",
-          "sha256": "49fdd322e669176288dac31161714996245d5d5b878bbc89f5ae68c172fd8a87"
+          "sha256": "3f6bc3472ec4c373bc7980adf10fa51063eeac303c998ee5fc8e01586f1b0337",
+          "projection": "filtered",
+          "source_sha256": "49fdd322e669176288dac31161714996245d5d5b878bbc89f5ae68c172fd8a87"
         },
         {
           "kind": "repo",
@@ -5871,49 +5883,63 @@
           "path": "docs/01-constitution/00-charter.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/2d7df263361a121c05ca-00-charter.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/00-charter.md",
-          "sha256": "6651edf2822d71d0005a66ba5a6a77557e35dc6eebe498d4ea329c0c62e3d41e"
+          "sha256": "97ae2179dd38f1a55e239bd663307c575fc4637c8355b284c99acf7a2f21acd8",
+          "projection": "filtered",
+          "source_sha256": "6651edf2822d71d0005a66ba5a6a77557e35dc6eebe498d4ea329c0c62e3d41e"
         },
         {
           "kind": "repo",
           "path": "docs/01-constitution/01-scope-and-non-goals.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/6dc1e7d989e28f86188a-01-scope-and-non-goals.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/01-scope-and-non-goals.md",
-          "sha256": "1b9811d31383ee19f76f4e374d54c831b26a77038ac2e0e232bb1a41ab864a8c"
+          "sha256": "769e7b62b9c2311ae2781ddbddbb467a88f74d47d47d49ac024dc9e1ccd9c6b0",
+          "projection": "filtered",
+          "source_sha256": "1b9811d31383ee19f76f4e374d54c831b26a77038ac2e0e232bb1a41ab864a8c"
         },
         {
           "kind": "repo",
           "path": "docs/01-constitution/02-global-invariants.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/af1b4753a37729285b94-02-global-invariants.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/02-global-invariants.md",
-          "sha256": "b06af4fd3f88fbefdf5973eae70fd8145a4052de725bcedef7d7e6eccfc0d972"
+          "sha256": "4509f29bcf3310e2194c22a5d00c82dbc3d329b420caf44647193cd061d07508",
+          "projection": "filtered",
+          "source_sha256": "b06af4fd3f88fbefdf5973eae70fd8145a4052de725bcedef7d7e6eccfc0d972"
         },
         {
           "kind": "repo",
           "path": "docs/01-constitution/03-system-principles.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/f04cd9d3d9a3d66c2ed1-03-system-principles.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/03-system-principles.md",
-          "sha256": "5c021bd12288e7334eb4f1ffe169944d387b9cbe92d313b2a569c8f5bbec4f04"
+          "sha256": "9b73b1bfeef9775cfa200ca8089773e382860c72e2b79ee137e05202670c7ad2",
+          "projection": "filtered",
+          "source_sha256": "5c021bd12288e7334eb4f1ffe169944d387b9cbe92d313b2a569c8f5bbec4f04"
         },
         {
           "kind": "repo",
           "path": "docs/01-constitution/04-explicit-authority.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/af65c1df123c6ccd717b-04-explicit-authority.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/04-explicit-authority.md",
-          "sha256": "7a6af62a85d19815f587fcabed2067e78e3b3666f97a391d4bc61be1bec0ff6e"
+          "sha256": "d54c91c695253dde8475e15113f55e788620455b5b2068c30997a1120e57a0d2",
+          "projection": "filtered",
+          "source_sha256": "7a6af62a85d19815f587fcabed2067e78e3b3666f97a391d4bc61be1bec0ff6e"
         },
         {
           "kind": "repo",
           "path": "docs/01-constitution/05-fail-closed-authority.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/b26dc5a6772c847dafab-05-fail-closed-authority.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/05-fail-closed-authority.md",
-          "sha256": "bf7dfefbf69df723f345ab7558d6cceadde76a9f6d46701e2aa10e175179fa47"
+          "sha256": "658b06cb3ff92a5020c4fed8923e263b47252f547f62a9bcec758b2617cbd7da",
+          "projection": "filtered",
+          "source_sha256": "bf7dfefbf69df723f345ab7558d6cceadde76a9f6d46701e2aa10e175179fa47"
         },
         {
           "kind": "repo",
           "path": "docs/01-constitution/06-safe-degradation.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/c6f5d970b2916a41f01f-06-safe-degradation.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/06-safe-degradation.md",
-          "sha256": "f4150080fb4642cba558c890edd186deeae3ac6ea24f9ab3f3f9a55ded9f4c96"
+          "sha256": "8053adc62463241472803ffab9698ddf0ffa68cdc66bacd27f088cf3390d6cd2",
+          "projection": "filtered",
+          "source_sha256": "f4150080fb4642cba558c890edd186deeae3ac6ea24f9ab3f3f9a55ded9f4c96"
         },
         {
           "kind": "repo",
@@ -5927,14 +5953,18 @@
           "path": "docs/01-constitution/08-data-authority-and-ownership.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/4836d579ecb4c408a9f3-08-data-authority-and-ownership.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/08-data-authority-and-ownership.md",
-          "sha256": "2c4ef6b5c6ae07b1af068df5fd95ad4a79bc8e512841fdb654435caa418dfbf9"
+          "sha256": "ee3139d37a677d043c5ae279d9f2e1982ed112c1b7a9f98a9bbdc345d9c91bad",
+          "projection": "filtered",
+          "source_sha256": "2c4ef6b5c6ae07b1af068df5fd95ad4a79bc8e512841fdb654435caa418dfbf9"
         },
         {
           "kind": "repo",
           "path": "docs/01-constitution/09-offline-continuity.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/daf2ed863aec809fe72d-09-offline-continuity.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/09-offline-continuity.md",
-          "sha256": "856c0553ba71aeb1c4cacad2f087eb8f9f1e9549702dfea2d4b7e43ca24942c0"
+          "sha256": "379dc1281f0d2b0fd6209a2be0c60f62b8d19b30045271c39e73cb0cf036462a",
+          "projection": "filtered",
+          "source_sha256": "856c0553ba71aeb1c4cacad2f087eb8f9f1e9549702dfea2d4b7e43ca24942c0"
         },
         {
           "kind": "repo",
@@ -5962,56 +5992,72 @@
           "path": "docs/01-constitution/13-glossary.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/c12cab7950d3da25ee8a-13-glossary.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/13-glossary.md",
-          "sha256": "20ec87047ef1960813132d19774b2985b7aab29004b1410a436776c158896b0a"
+          "sha256": "20b89b054f354377a3292b77f4e7b87745e4d9c679e7e32033df5db0dc8e28be",
+          "projection": "filtered",
+          "source_sha256": "20ec87047ef1960813132d19774b2985b7aab29004b1410a436776c158896b0a"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/00-system-overview.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/d9841d87562576bdd2ae-00-system-overview.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/00-system-overview.md",
-          "sha256": "3342d85a4d29b2dccfc569e0aff27a277996b43a6e37d4b158f6b763c73f85e6"
+          "sha256": "7539a2c08febed78dc28e94445e97ea47ac5fb425ad46512fea55c2f2764dcda",
+          "projection": "filtered",
+          "source_sha256": "3342d85a4d29b2dccfc569e0aff27a277996b43a6e37d4b158f6b763c73f85e6"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/01-system-context.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/b293e9e5ec130632c79c-01-system-context.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/01-system-context.md",
-          "sha256": "6e4c63d20fafa075cbddc3ffd4fe69a3fa83fb5069994543f3885ecd955e1d5f"
+          "sha256": "1e5122f2a7fca5d701d3b8294a0d4525acd5ead2eb71ec8a847ff492b253e96e",
+          "projection": "filtered",
+          "source_sha256": "6e4c63d20fafa075cbddc3ffd4fe69a3fa83fb5069994543f3885ecd955e1d5f"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/02-logical-architecture.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/cb5ea97a85fcbb10a43a-02-logical-architecture.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/02-logical-architecture.md",
-          "sha256": "f8162068baf2a8d7539a7b9cbddd216b84d8a456f899ec86e097fa6fdfdf1d6f"
+          "sha256": "cb71988d32a5ff3254c9260f82994c22567bf625f39bb46673ed41b27b31cd04",
+          "projection": "filtered",
+          "source_sha256": "f8162068baf2a8d7539a7b9cbddd216b84d8a456f899ec86e097fa6fdfdf1d6f"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/03-operating-modes.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/5cfaa18a12c5be3c0330-03-operating-modes.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/03-operating-modes.md",
-          "sha256": "d1c8acc677b835a8ddf355d4b22d4f4a6988978ad6f0de42bbea8c676feab0e7"
+          "sha256": "4660b6a1e2b52d1dea28cc9bf9cd3555cb6a8129a04c6b6a6a133ba8cc3d573e",
+          "projection": "filtered",
+          "source_sha256": "d1c8acc677b835a8ddf355d4b22d4f4a6988978ad6f0de42bbea8c676feab0e7"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/04-component-boundaries.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/1240087c8e45d8f05305-04-component-boundaries.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/04-component-boundaries.md",
-          "sha256": "0a8be7d28dce53f040b9730840e2114668b3a99a9ea4ba74530a030ef2bc7ad9"
+          "sha256": "ae2306a8e7a4dfaa5152ac5a1478219ff47d66b2acccd547a2ef1e7778e1f533",
+          "projection": "filtered",
+          "source_sha256": "0a8be7d28dce53f040b9730840e2114668b3a99a9ea4ba74530a030ef2bc7ad9"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/05-data-authority-and-ownership.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/2b40c1454d4ab91cfd56-05-data-authority-and-ownership.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/05-data-authority-and-ownership.md",
-          "sha256": "645f56ed954fd29b5f19252233be9092cda0cf9bd9b858a63ba3fdc9ddf2e1f5"
+          "sha256": "30a76e94fc0c08db744853f2af9258d908369f6ec4d6172a6d17a19398835f70",
+          "projection": "filtered",
+          "source_sha256": "645f56ed954fd29b5f19252233be9092cda0cf9bd9b858a63ba3fdc9ddf2e1f5"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/06-capability-model.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/a03b55a0b973561a49d7-06-capability-model.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/06-capability-model.md",
-          "sha256": "b5e23eb5748279fca1a657c932a8f91a940a198362c60edf60f12c0e1ef0193b"
+          "sha256": "acf97e2c0089fbd912b33c7b92023365f4ff18c78e8f0a99c21e1d4a90a34671",
+          "projection": "filtered",
+          "source_sha256": "b5e23eb5748279fca1a657c932a8f91a940a198362c60edf60f12c0e1ef0193b"
         },
         {
           "kind": "repo",
@@ -6025,28 +6071,27 @@
           "path": "docs/02-system/08-offline-behavior.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/331a7a92f8b83d26c1bc-08-offline-behavior.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/08-offline-behavior.md",
-          "sha256": "b07a473cf257377201b4f1d5583ef074e93fb4ade72adda6b6a62acf5d2c5243"
+          "sha256": "d9e22ff1ddf867caa7fc21a835321c019797a2e61ca00f44a27a293a3daa9adc",
+          "projection": "filtered",
+          "source_sha256": "b07a473cf257377201b4f1d5583ef074e93fb4ade72adda6b6a62acf5d2c5243"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/09-ai-boundary.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/aaae73af8ff008f3f77f-09-ai-boundary.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/09-ai-boundary.md",
-          "sha256": "9d5e2c9a783982c9a59598b839d67eaf0074b57af3464fd05878f18524950553"
+          "sha256": "1184dc47213deda2b9f2d77e80df5c7ff2b43c0438d041af7bd5e8ec0c026592",
+          "projection": "filtered",
+          "source_sha256": "9d5e2c9a783982c9a59598b839d67eaf0074b57af3464fd05878f18524950553"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/10-external-ai-surfaces.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/0532d681dc1212bb5f57-10-external-ai-surfaces.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/10-external-ai-surfaces.md",
-          "sha256": "e38121a58277b960fb9385f1e946fe5fcc48119e0e654f8fc4256ead745d9236"
-        },
-        {
-          "kind": "repo",
-          "path": "docs/02-system/11-ariane-system-boundary.md",
-          "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/ad021e6c6e285c3dd907-11-ariane-system-boundary.md.html",
-          "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/11-ariane-system-boundary.md",
-          "sha256": "2d8d533862776834cf289eb4c14b7142f2b312b41ba9138705a911cdae3484f4"
+          "sha256": "d9f0f50255f364bb99026c4cc823ab477b875d92e53ac8d163f77a82652f42fe",
+          "projection": "filtered",
+          "source_sha256": "e38121a58277b960fb9385f1e946fe5fcc48119e0e654f8fc4256ead745d9236"
         },
         {
           "kind": "repo",
@@ -6067,28 +6112,36 @@
           "path": "docs/02-system/14-resource-governor.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/df2a282f190f20cbefce-14-resource-governor.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/14-resource-governor.md",
-          "sha256": "1789890274713c8181de9169b1b5dc3ffdb9a4e1bacfae76a2b2922414765b09"
+          "sha256": "b65eaa21f1746a17eaba2a510650dbb82e5bb2bfeecd59881dfb0807f62bc25f",
+          "projection": "filtered",
+          "source_sha256": "1789890274713c8181de9169b1b5dc3ffdb9a4e1bacfae76a2b2922414765b09"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/15-governance-policy-runtime.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/e239ef3bc626f8e8649b-15-governance-policy-runtime.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/15-governance-policy-runtime.md",
-          "sha256": "39c2c7d6d6038a2a6c9da62b9239cb4c288ae8973415f87160f465d9d9df048b"
+          "sha256": "d92f505cb5a50d867eacc902e3c9d297acfb435d3ad372e14caca2df7dffacbe",
+          "projection": "filtered",
+          "source_sha256": "39c2c7d6d6038a2a6c9da62b9239cb4c288ae8973415f87160f465d9d9df048b"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/16-external-integrations.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/aa57ff2dbca3196210ee-16-external-integrations.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/16-external-integrations.md",
-          "sha256": "d9b1c855a1f124b58e9ee5bd2a0c68d1a4e5b924afca9f4c50ceda23da2420ff"
+          "sha256": "70a5d13afd041d5b246292ccd2b8e39cd8876c2df218f565b95089030f985773",
+          "projection": "filtered",
+          "source_sha256": "d9b1c855a1f124b58e9ee5bd2a0c68d1a4e5b924afca9f4c50ceda23da2420ff"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/17-capability-degradation.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/1bbc2407d835d128a1a0-17-capability-degradation.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/17-capability-degradation.md",
-          "sha256": "ab2a9d7e21aeb564d1936b3e2998df45057df361db99aae1994aa67316892570"
+          "sha256": "5032d93d87fd2183a99659cece8d2b5b17f3d1c9b1ac695ebbe42b00ff4c16ac",
+          "projection": "filtered",
+          "source_sha256": "ab2a9d7e21aeb564d1936b3e2998df45057df361db99aae1994aa67316892570"
         },
         {
           "kind": "repo",
@@ -6102,35 +6155,45 @@
           "path": "docs/02-system/19-release-and-artifact-identity.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/ad502f5cac8684a340a3-19-release-and-artifact-identity.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/19-release-and-artifact-identity.md",
-          "sha256": "6219480b20ddf11d0f99b1380b7613ab32251f04786f6c17003c4b5846c2b5e5"
+          "sha256": "2f4c3b541aaa0d726322720b97b26f0646e37164bb49adbe62c2b0693c129602",
+          "projection": "filtered",
+          "source_sha256": "6219480b20ddf11d0f99b1380b7613ab32251f04786f6c17003c4b5846c2b5e5"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/20-receipts-and-critical-transitions.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/4027ed110bff340ee6e9-20-receipts-and-critical-transitions.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/20-receipts-and-critical-transitions.md",
-          "sha256": "153ac578c353ecbc6342957d0e891626bc93e3a7d9a4e5d6484668c34fea7f65"
+          "sha256": "5f9bba92af09a5726c3363935af9c504c7670c0974e92287a540b5f85ebb7ad0",
+          "projection": "filtered",
+          "source_sha256": "153ac578c353ecbc6342957d0e891626bc93e3a7d9a4e5d6484668c34fea7f65"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/21-koa-spaces-experience-layer.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/a80a71191892a49eec40-21-koa-spaces-experience-layer.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/21-koa-spaces-experience-layer.md",
-          "sha256": "81cb36c8689caf11b64095d7bdc9c723de9bbdf33b521c0000fe097517487ee5"
+          "sha256": "8b2b93e9ce826bd94e8407d9a2932a0e7bedd9d50cab3ca34710f9b32d93a5c8",
+          "projection": "filtered",
+          "source_sha256": "81cb36c8689caf11b64095d7bdc9c723de9bbdf33b521c0000fe097517487ee5"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/22-koa-spaces-interface-composition.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/4bd9cbcffb081aff4710-22-koa-spaces-interface-composition.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/22-koa-spaces-interface-composition.md",
-          "sha256": "f443f75266b28c25e953a101dde58cabc069c210abe6ff038fa642963cb7399e"
+          "sha256": "4f20485c2c75a618b1c5bd680c815dbeaf3e6a8e74bd12222a75d7c9bb25099a",
+          "projection": "filtered",
+          "source_sha256": "f443f75266b28c25e953a101dde58cabc069c210abe6ff038fa642963cb7399e"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/23-code-and-filesystem-architecture.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/b38b40e1bd7dad7bff49-23-code-and-filesystem-architecture.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/23-code-and-filesystem-architecture.md",
-          "sha256": "57dd8feebf7e4fb2ddd7117c6fec47977dea1b040d77dfd0ca8dbaba5a8b58e1"
+          "sha256": "07546ea98dba71e636e9f372e740989c5455d1883a5d53aa137ebc2c2975e5dc",
+          "projection": "filtered",
+          "source_sha256": "57dd8feebf7e4fb2ddd7117c6fec47977dea1b040d77dfd0ca8dbaba5a8b58e1"
         },
         {
           "kind": "repo",
@@ -6172,14 +6235,18 @@
           "path": "docs/02-system/code-and-filesystem-architecture/27-independent-subsystem-integrations.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/12e08a5ca45051c8eb60-27-independent-subsystem-integrations.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/27-independent-subsystem-integrations.md",
-          "sha256": "56d1539f1ace408d74618df5c5b59fa5120b24967fe14f136870ff482b10d8ee"
+          "sha256": "c436886ad7c98f288ee50f86ea5cddaf2ec44705e8d26de38531ad3c9a6c2985",
+          "projection": "filtered",
+          "source_sha256": "56d1539f1ace408d74618df5c5b59fa5120b24967fe14f136870ff482b10d8ee"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/code-and-filesystem-architecture/28-uckk-external-services-and-transport-interfaces.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/3231571676df62ed2623-28-uckk-external-services-and-transport-interfaces.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/28-uckk-external-services-and-transport-interfaces.md",
-          "sha256": "48a9fa832a01773139470b048cfdd5a36afb94c2be958308285d9d345a2351e9"
+          "sha256": "8e7be53a15538a7ad1cdadd8f9139f679cf7386a539b2a4369f330c76c0c4632",
+          "projection": "filtered",
+          "source_sha256": "48a9fa832a01773139470b048cfdd5a36afb94c2be958308285d9d345a2351e9"
         },
         {
           "kind": "repo",
@@ -6193,35 +6260,45 @@
           "path": "docs/02-system/code-and-filesystem-architecture/30-assembly-profiles-packaging-and-release.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/de649f9e4cb38817f674-30-assembly-profiles-packaging-and-release.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/30-assembly-profiles-packaging-and-release.md",
-          "sha256": "c608c0bdfdf9fd3dfda7d27a58519fac87fc1c5662a97e5c516065169772d3e6"
+          "sha256": "7931073d21fe5be5afe24355341ff8b2e40621075cd038f8d479ebb430fa92b7",
+          "projection": "filtered",
+          "source_sha256": "c608c0bdfdf9fd3dfda7d27a58519fac87fc1c5662a97e5c516065169772d3e6"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/code-and-filesystem-architecture/31-operations-tests-tools-development-and-ci.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/3e7d5dfbc2892a53ec4b-31-operations-tests-tools-development-and-ci.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/31-operations-tests-tools-development-and-ci.md",
-          "sha256": "b9e80a7ac80f39ae9323cb2ee5bfc7ab320ba525f82e449bfcc4ee6d3fd16928"
+          "sha256": "777d61ba8fc98ae8db497e5bb013b39693efc4f8645d39b4042a0e6509a27bbb",
+          "projection": "filtered",
+          "source_sha256": "b9e80a7ac80f39ae9323cb2ee5bfc7ab320ba525f82e449bfcc4ee6d3fd16928"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/code-and-filesystem-architecture/32-installed-runtime-filesystem.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/5b6ab7112e3ab179c5e6-32-installed-runtime-filesystem.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/32-installed-runtime-filesystem.md",
-          "sha256": "89b4b81a3be1737d457a5df79b62d1c6120141f1a09a97aa320f8f58edae2e40"
+          "sha256": "7377c1b60e90f137fc1fe0543be9f6997b274a978b1b125d555908d842b891c0",
+          "projection": "filtered",
+          "source_sha256": "89b4b81a3be1737d457a5df79b62d1c6120141f1a09a97aa320f8f58edae2e40"
         },
         {
           "kind": "repo",
           "path": "docs/02-system/code-and-filesystem-architecture/33-path-ownership-and-change-rules.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/0d239e2877f18269f31f-33-path-ownership-and-change-rules.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/33-path-ownership-and-change-rules.md",
-          "sha256": "87e8b2956ba57c498dfb3cbd0d1967ce8d5355d7fe7a7a98a52edc1079d717d1"
+          "sha256": "e7deb84d60cf4902a76732e3fe22599d210134a187734ea48d0c25f882173df0",
+          "projection": "filtered",
+          "source_sha256": "87e8b2956ba57c498dfb3cbd0d1967ce8d5355d7fe7a7a98a52edc1079d717d1"
         },
         {
           "kind": "repo",
           "path": "docs/03-profiles/00-profile-model.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/9d289a0859517194322b-00-profile-model.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/00-profile-model.md",
-          "sha256": "15dd385b555510654bc9f4f054ea786945505ae2d07100b9b98dead3b8261be3"
+          "sha256": "abbeecfb09ce6196c29023b4dd437325ac85cd3d0c42e939cecc4520c5b7b2b2",
+          "projection": "filtered",
+          "source_sha256": "15dd385b555510654bc9f4f054ea786945505ae2d07100b9b98dead3b8261be3"
         },
         {
           "kind": "repo",
@@ -6235,21 +6312,27 @@
           "path": "docs/03-profiles/02-profile-inheritance.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/964ae3fffd6340de7c5c-02-profile-inheritance.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/02-profile-inheritance.md",
-          "sha256": "530ceb0d7f8db9c4d3ea3a79a076adb4b09f2bee042e1b101478a5d3597e17b9"
+          "sha256": "3affc2a6e445ccd96ca758334799843aac0224b5365f6718d0660c5c728d6f45",
+          "projection": "filtered",
+          "source_sha256": "530ceb0d7f8db9c4d3ea3a79a076adb4b09f2bee042e1b101478a5d3597e17b9"
         },
         {
           "kind": "repo",
           "path": "docs/03-profiles/03-profile-conformance-claims.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/a5530fe697953094ec8a-03-profile-conformance-claims.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/03-profile-conformance-claims.md",
-          "sha256": "7b7fbf3f3dde6ef9ae3a0eb6f137632aa9274554ba15896d1ae5b42fb5bbfe24"
+          "sha256": "9fc4b2794380ab4ea892b8a94e944b67ec8b6ae765c2169dc065b3cfc4c0a2a4",
+          "projection": "filtered",
+          "source_sha256": "7b7fbf3f3dde6ef9ae3a0eb6f137632aa9274554ba15896d1ae5b42fb5bbfe24"
         },
         {
           "kind": "repo",
           "path": "docs/03-profiles/04-user-lightweight.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/3ad5a0d60cb9b4ce7ab5-04-user-lightweight.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/04-user-lightweight.md",
-          "sha256": "14345680abc8d69fd48fa7bdf16bb3955e5ecebc357003790b6548590cddb8a3"
+          "sha256": "56ba9c8dc819a0c02348272940224089f88d60acbc9fb01be72d2d60779cbbb2",
+          "projection": "filtered",
+          "source_sha256": "14345680abc8d69fd48fa7bdf16bb3955e5ecebc357003790b6548590cddb8a3"
         },
         {
           "kind": "repo",
@@ -6263,21 +6346,27 @@
           "path": "docs/03-profiles/06-developer-windows-wsl.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/9c8b86ca20ae8b0b7f3c-06-developer-windows-wsl.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/06-developer-windows-wsl.md",
-          "sha256": "beb311d563dba8b8144fac6d6e61d19c59ff4ffd0e7c9a4709f517f3602fd8ef"
+          "sha256": "264b1dd4faca0cf6e0739ff7ed3b54e553bf2b2b52d8031a936f36cf8c685536",
+          "projection": "filtered",
+          "source_sha256": "beb311d563dba8b8144fac6d6e61d19c59ff4ffd0e7c9a4709f517f3602fd8ef"
         },
         {
           "kind": "repo",
           "path": "docs/03-profiles/07-sovereign-linux-node.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/bc2b2d3961cb5eb26e91-07-sovereign-linux-node.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/07-sovereign-linux-node.md",
-          "sha256": "e69154fbe81b617ef7f075b0cce013afb5b9de843e38c2bbcca9690b09257860"
+          "sha256": "b370c12f3f65c1239cfc1618118c033e4fd9d6637a05131ee42d3a2a877b0a52",
+          "projection": "filtered",
+          "source_sha256": "e69154fbe81b617ef7f075b0cce013afb5b9de843e38c2bbcca9690b09257860"
         },
         {
           "kind": "repo",
           "path": "docs/03-profiles/08-sovereign-hub.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/19be7c27a74b983e6e6e-08-sovereign-hub.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/08-sovereign-hub.md",
-          "sha256": "168b83463c5810ff5cf2fff14125a2125aa96c6629cb64af54d82900c710b247"
+          "sha256": "41d8dfc12f58b69719ffc5c658f40118486dfc593dd4178c9d7c203e8ac0bdb8",
+          "projection": "filtered",
+          "source_sha256": "168b83463c5810ff5cf2fff14125a2125aa96c6629cb64af54d82900c710b247"
         },
         {
           "kind": "repo",
@@ -6298,21 +6387,27 @@
           "path": "docs/03-profiles/11-high-assurance.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/9c409030eab5ffc1ecca-11-high-assurance.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/11-high-assurance.md",
-          "sha256": "365d012638c16cfee49252ce513e307d83a010c2ccf21114de5a0afdd46b65b5"
+          "sha256": "83083ca24a762cb7f379f61879adb8e4f0f8eefc3c2eaa0cfa711b777e1bd0ec",
+          "projection": "filtered",
+          "source_sha256": "365d012638c16cfee49252ce513e307d83a010c2ccf21114de5a0afdd46b65b5"
         },
         {
           "kind": "repo",
           "path": "docs/03-profiles/12-sovereign-offline.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/5b2bf234a613346b1938-12-sovereign-offline.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/12-sovereign-offline.md",
-          "sha256": "bd920c8c66d7e4b029c911cc550d7a5724b92f10efdffaaeff1da7d7b3dd3e4d"
+          "sha256": "ed8014a20b9de988d1fa14dc3440c5f6a5fc0602d861c45d0476d6a2da2a0ae6",
+          "projection": "filtered",
+          "source_sha256": "bd920c8c66d7e4b029c911cc550d7a5724b92f10efdffaaeff1da7d7b3dd3e4d"
         },
         {
           "kind": "repo",
           "path": "docs/03-profiles/13-appliance-shell.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/1b43fdb4855e55cf92b7-13-appliance-shell.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/13-appliance-shell.md",
-          "sha256": "8cba93b400eb1fb7adbaef11e7e0a88712e929dccc0ca08921359e6238f7934c"
+          "sha256": "d8ca82191a49cbfdb16d15d7e72bf52ba1db16b1363229d0014584ae70c34a7d",
+          "projection": "filtered",
+          "source_sha256": "8cba93b400eb1fb7adbaef11e7e0a88712e929dccc0ca08921359e6238f7934c"
         },
         {
           "kind": "repo",
@@ -6333,7 +6428,9 @@
           "path": "docs/04-components/01-component-contract-rules.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/4213bcf2dd788c465a05-01-component-contract-rules.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/01-component-contract-rules.md",
-          "sha256": "15a62e06d6e9e692b8723f72495d5bf42fc0dad1f9c79b4988a9805d3ab4a26b"
+          "sha256": "bb378c483fefa35bab4b09c55ca1f69dca9df11585d816308e9d8ec60c73e1b0",
+          "projection": "filtered",
+          "source_sha256": "15a62e06d6e9e692b8723f72495d5bf42fc0dad1f9c79b4988a9805d3ab4a26b"
         },
         {
           "kind": "repo",
@@ -6347,28 +6444,36 @@
           "path": "docs/04-components/03-component-integration-boundaries.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/05c4d1cf5e16cf0568c3-03-component-integration-boundaries.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/03-component-integration-boundaries.md",
-          "sha256": "91ff4a9a156a7142d68c7f65252a0301fbb63ef5281e32024900b2ee97814c68"
+          "sha256": "702dc7d36530d2141167c01ab27a792f95366da7371b72fca39cc01712569ce8",
+          "projection": "filtered",
+          "source_sha256": "91ff4a9a156a7142d68c7f65252a0301fbb63ef5281e32024900b2ee97814c68"
         },
         {
           "kind": "repo",
           "path": "docs/04-components/04-subsystem-documentation-boundaries.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/ca37d12c47a468bd2fc8-04-subsystem-documentation-boundaries.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/04-subsystem-documentation-boundaries.md",
-          "sha256": "934754ec3cdd1005de958211603f86ccb6528a43630f3c212a431d5a0b16b7f6"
+          "sha256": "e193573ef374b685b8dccf82afccec978f1cd931ad996d48276a9624c68956d9",
+          "projection": "filtered",
+          "source_sha256": "934754ec3cdd1005de958211603f86ccb6528a43630f3c212a431d5a0b16b7f6"
         },
         {
           "kind": "repo",
           "path": "docs/04-components/README.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/f1cf59cc35c5864eda43-README.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/README.md",
-          "sha256": "e96f320d32b514e4e8d973ca71c71977329472d83195cd024f8bc1af8f3f0ae0"
+          "sha256": "83ea809436f524c246a5ee6d8d623d7bbc09547b3f37c883989212447c720b3b",
+          "projection": "filtered",
+          "source_sha256": "e96f320d32b514e4e8d973ca71c71977329472d83195cd024f8bc1af8f3f0ae0"
         },
         {
           "kind": "repo",
           "path": "docs/04-components/audit-broker.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/9c84122a90bf038db3c5-audit-broker.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/audit-broker.md",
-          "sha256": "79c2de3c18f6413e02f3010be63f73f812f8b61c935a6ee3e8189912594a2f30"
+          "sha256": "ff7cdd5b4731a532f888ed93eb7191b187585cec408208f90eed1b34a680ba0d",
+          "projection": "filtered",
+          "source_sha256": "79c2de3c18f6413e02f3010be63f73f812f8b61c935a6ee3e8189912594a2f30"
         },
         {
           "kind": "repo",
@@ -6396,14 +6501,18 @@
           "path": "docs/04-components/koa-node-agent.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/30fa010c7b947c234fa4-koa-node-agent.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/koa-node-agent.md",
-          "sha256": "02cfd333dfa8e43500e3d6dd7e05a0f57640eaff4740c12a4569c5f21895696a"
+          "sha256": "903954f7a61f21411b1892fe3bb015d5f6cec181f76d45dbb102dad791edb268",
+          "projection": "filtered",
+          "source_sha256": "02cfd333dfa8e43500e3d6dd7e05a0f57640eaff4740c12a4569c5f21895696a"
         },
         {
           "kind": "repo",
           "path": "docs/04-components/kristal-runtime.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/0897ffc075c12645f333-kristal-runtime.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/kristal-runtime.md",
-          "sha256": "4053ffecdb0c36edbad5c9d51af80b9127a25ad69ce89d32ff234c12ff3868dd"
+          "sha256": "eed73e27ff8911ed957ed60eaa6e2abb00127fb8a52ee83eb14775c05cfecfb5",
+          "projection": "filtered",
+          "source_sha256": "4053ffecdb0c36edbad5c9d51af80b9127a25ad69ce89d32ff234c12ff3868dd"
         },
         {
           "kind": "repo",
@@ -6417,28 +6526,27 @@
           "path": "docs/04-components/resource-governor.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/6fd433226e780fb62ce1-resource-governor.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/resource-governor.md",
-          "sha256": "36e8324bfe1a5ad7ba24f22397f80b9662e1c3f9ee2ac33a6316f169a63b3e4a"
+          "sha256": "f73c872db31ddec5604f08755788a5fc0b2eeeb8304bfa7f5349430b552f2f7c",
+          "projection": "filtered",
+          "source_sha256": "36e8324bfe1a5ad7ba24f22397f80b9662e1c3f9ee2ac33a6316f169a63b3e4a"
         },
         {
           "kind": "repo",
           "path": "docs/04-components/subsystems/README.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/f804fb9a5c7702b09b72-README.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/subsystems/README.md",
-          "sha256": "a92ca561420667476ff59d47e1d087e2afb704b61b9611641715ad68c8138551"
-        },
-        {
-          "kind": "repo",
-          "path": "docs/04-components/subsystems/ariane.md",
-          "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/bba7b7d11cf17164fb93-ariane.md.html",
-          "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/subsystems/ariane.md",
-          "sha256": "3ebd150149134fc93b97482b284c86eeb5f120f5b03d72b36da993e40be63e6f"
+          "sha256": "bca93a3740a037dec027626bec35146d9bb529233cc15f130966094b707a9f2e",
+          "projection": "filtered",
+          "source_sha256": "a92ca561420667476ff59d47e1d087e2afb704b61b9611641715ad68c8138551"
         },
         {
           "kind": "repo",
           "path": "docs/04-components/subsystems/koa-spaces.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/0ece676cce89f0d32216-koa-spaces.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/subsystems/koa-spaces.md",
-          "sha256": "402845024d74ac6c0d16a2939c0fefce1120fa14a88cb1c988d033deb3d03c99"
+          "sha256": "a0239341beefd7972ad7bee7ff9f1ef664c77fa890927d71df7575868743aa8e",
+          "projection": "filtered",
+          "source_sha256": "402845024d74ac6c0d16a2939c0fefce1120fa14a88cb1c988d033deb3d03c99"
         },
         {
           "kind": "repo",
@@ -6487,7 +6595,9 @@
           "path": "docs/05-development/00-development-model.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/3e270e21ae193badebc1-00-development-model.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/00-development-model.md",
-          "sha256": "26b249eb771b52d2e2fd8f9ebe406d23e0a671b50a5c50673f6b760f3450c47b"
+          "sha256": "10c5d88861710225d405ea8539365c193ca93a7e9b50a97b66ca52fddc205c29",
+          "projection": "filtered",
+          "source_sha256": "26b249eb771b52d2e2fd8f9ebe406d23e0a671b50a5c50673f6b760f3450c47b"
         },
         {
           "kind": "repo",
@@ -6585,42 +6695,54 @@
           "path": "docs/05-development/14-build-test-and-validation.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/2d8d221097b52626a367-14-build-test-and-validation.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/14-build-test-and-validation.md",
-          "sha256": "916c4006e267da8163040ebcaee4c88fed5cbb22afe95365ca043ba185687a80"
+          "sha256": "bba8124088dfad981255dbe1d41200b42cbc82dbd6d3bf667357e0985ae55390",
+          "projection": "filtered",
+          "source_sha256": "916c4006e267da8163040ebcaee4c88fed5cbb22afe95365ca043ba185687a80"
         },
         {
           "kind": "repo",
           "path": "docs/05-development/15-artifact-publication.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/1eb5729f29de81894949-15-artifact-publication.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/15-artifact-publication.md",
-          "sha256": "0323dabd11cf092d36f18e2e1bb8ded78c6796e48869914a9eaf0a7f027c3595"
+          "sha256": "c8e1533467ec77d8edab841f7ad42c1d52fceb44aac5a0f77b35af25015063c0",
+          "projection": "filtered",
+          "source_sha256": "0323dabd11cf092d36f18e2e1bb8ded78c6796e48869914a9eaf0a7f027c3595"
         },
         {
           "kind": "repo",
           "path": "docs/05-development/16-development-to-release-transition.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/9dd0ec86bcea3c6d3db8-16-development-to-release-transition.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/16-development-to-release-transition.md",
-          "sha256": "46342b2ecf952c8e2cdf22436b387189fdc1e13a685d1f5db771f829554ac76a"
+          "sha256": "3d55d301e1cb4049e4a02c87d6e33386a17a202b7e2a7ca1d6991d5b70d33001",
+          "projection": "filtered",
+          "source_sha256": "46342b2ecf952c8e2cdf22436b387189fdc1e13a685d1f5db771f829554ac76a"
         },
         {
           "kind": "repo",
           "path": "docs/06-lifecycle/00-artifact-model.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/78c14ca503f9608e47df-00-artifact-model.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/00-artifact-model.md",
-          "sha256": "6b75b83ad2e103d25bb8217bbfae69843570b371d7ec5823b076ec177e316440"
+          "sha256": "bb407b14bb92f69450be5b499bb9b527b00d5380404da2f268a315477804e807",
+          "projection": "filtered",
+          "source_sha256": "6b75b83ad2e103d25bb8217bbfae69843570b371d7ec5823b076ec177e316440"
         },
         {
           "kind": "repo",
           "path": "docs/06-lifecycle/01-artifact-classes.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/4cf91f344eac50456802-01-artifact-classes.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/01-artifact-classes.md",
-          "sha256": "a3417599dbd8409b77dad04ba2175da5673ba900d38e723999adab25c608ed37"
+          "sha256": "7be5e6f92a9ffd41bf4b8d152e3afc36ca606201af7eecb973ac27bc88c13229",
+          "projection": "filtered",
+          "source_sha256": "a3417599dbd8409b77dad04ba2175da5673ba900d38e723999adab25c608ed37"
         },
         {
           "kind": "repo",
           "path": "docs/06-lifecycle/02-release-model.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/a213988acab72ddf9580-02-release-model.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/02-release-model.md",
-          "sha256": "5b37a5058cf2ebfbd89716d776047c405a1def0fef1fb14c9fae8480613649ef"
+          "sha256": "2b20904fb437b1b0efc1a50455e6c694b4507b08707efedd130fffb1986bde1e",
+          "projection": "filtered",
+          "source_sha256": "5b37a5058cf2ebfbd89716d776047c405a1def0fef1fb14c9fae8480613649ef"
         },
         {
           "kind": "repo",
@@ -6634,7 +6756,9 @@
           "path": "docs/06-lifecycle/04-release-sets.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/7d4db37b83d6292a80d2-04-release-sets.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/04-release-sets.md",
-          "sha256": "46925756389ec91fd433e7e55a4d82868aade7faabe2d81b33c16c1b3a0bdc63"
+          "sha256": "2d97bf1b69601d358a0b185c6efd9cfb98ec2e6c1eabc65f458568ce15e7a4ac",
+          "projection": "filtered",
+          "source_sha256": "46925756389ec91fd433e7e55a4d82868aade7faabe2d81b33c16c1b3a0bdc63"
         },
         {
           "kind": "repo",
@@ -6648,14 +6772,18 @@
           "path": "docs/06-lifecycle/06-service-updates.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/09963320592674e296e3-06-service-updates.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/06-service-updates.md",
-          "sha256": "04aa44b0dea164eecd8039b104ab8f11dac0d55e68b6f905e93a1d4f7405083f"
+          "sha256": "feacb49aebc956f16a8bb31a80569f90a2f2b9b36d1bf5f4064e8e03028a757a",
+          "projection": "filtered",
+          "source_sha256": "04aa44b0dea164eecd8039b104ab8f11dac0d55e68b6f905e93a1d4f7405083f"
         },
         {
           "kind": "repo",
           "path": "docs/06-lifecycle/07-governance-policy-bundles.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/f0d9f0d53cdb7318868b-07-governance-policy-bundles.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/07-governance-policy-bundles.md",
-          "sha256": "27ab6ebd72d3bb7403ae2697e53656148555c01b243cf81bbcda5d2cac3475b2"
+          "sha256": "5e62a5f36e31f363b7a6b0bde289505d0836187c2fe7642be6d4e10d814fa691",
+          "projection": "filtered",
+          "source_sha256": "27ab6ebd72d3bb7403ae2697e53656148555c01b243cf81bbcda5d2cac3475b2"
         },
         {
           "kind": "repo",
@@ -6669,28 +6797,27 @@
           "path": "docs/06-lifecycle/09-language-artifacts.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/dffd62491d502f12f856-09-language-artifacts.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/09-language-artifacts.md",
-          "sha256": "5ddaa8f3fe12e8826007c6bc91664dc709a942e92c3486ee783874a6c3fbe011"
-        },
-        {
-          "kind": "repo",
-          "path": "docs/06-lifecycle/10-ariane-artifacts.md",
-          "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/074c5ed0ce844bbae2f6-10-ariane-artifacts.md.html",
-          "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/10-ariane-artifacts.md",
-          "sha256": "aa4cb6573a5093307c8e8560e485d4d2b530bee32e57e36c2be4086a72db6229"
+          "sha256": "d6fabaeb904aea9564e7fc9fc9e23118bb89608f14695aec86d0b4e430211169",
+          "projection": "filtered",
+          "source_sha256": "5ddaa8f3fe12e8826007c6bc91664dc709a942e92c3486ee783874a6c3fbe011"
         },
         {
           "kind": "repo",
           "path": "docs/06-lifecycle/11-offline-bundles.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/9b8fd59cd3fefe0d49a3-11-offline-bundles.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/11-offline-bundles.md",
-          "sha256": "9fed8e140b8da2cc9eb980dee06e935f6c667838971e34f7b7d36a26467b4f29"
+          "sha256": "ef83dab115983bc911d0140a53d10020e4e153ae5d9a640af5585768ded6dd14",
+          "projection": "filtered",
+          "source_sha256": "9fed8e140b8da2cc9eb980dee06e935f6c667838971e34f7b7d36a26467b4f29"
         },
         {
           "kind": "repo",
           "path": "docs/06-lifecycle/12-artifact-verification.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/b9e70fcf965182b3df06-12-artifact-verification.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/12-artifact-verification.md",
-          "sha256": "8407f04716534f5194e05475b5d623adf0d53e944ad2d7160e560d91e318ef1a"
+          "sha256": "b36fc6b689a7ef323f7f3d1904b08c7e4929efb8b8b3e6e3eec5f4bfbe56057f",
+          "projection": "filtered",
+          "source_sha256": "8407f04716534f5194e05475b5d623adf0d53e944ad2d7160e560d91e318ef1a"
         },
         {
           "kind": "repo",
@@ -6732,21 +6859,27 @@
           "path": "docs/06-lifecycle/18-sbom-provenance-and-signing.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/e8e2f15a0b7bdff66898-18-sbom-provenance-and-signing.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/18-sbom-provenance-and-signing.md",
-          "sha256": "646c00876f347995ec1d4c8a1a13b36b1020b84af6764220cf9c79044575bd1f"
+          "sha256": "26403f7c41b39ea9f72b8c3fb5706c27b02ee6e3769af43f2b33d1ce24abf55d",
+          "projection": "filtered",
+          "source_sha256": "646c00876f347995ec1d4c8a1a13b36b1020b84af6764220cf9c79044575bd1f"
         },
         {
           "kind": "repo",
           "path": "docs/06-lifecycle/19-artifact-retention.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/292173987f76ddeab97c-19-artifact-retention.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/19-artifact-retention.md",
-          "sha256": "030703c6b34f6322dc57bb267ac414354928bce92546936f906b9b07ba3d09a5"
+          "sha256": "8326d72efb71d15bd2b4d8117c886cfb5222758aa724eec8effc7205c1e5b272",
+          "projection": "filtered",
+          "source_sha256": "030703c6b34f6322dc57bb267ac414354928bce92546936f906b9b07ba3d09a5"
         },
         {
           "kind": "wiki",
           "path": "AI-and-External-Integrations.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/e1de7e2533f66ad0aed4-AI-and-External-Integrations.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/AI-and-External-Integrations",
-          "sha256": "4ee1e217fa4ab5962cfe490e14db2362886392b28b9e0a51897c559fe4af30e1"
+          "sha256": "f1d02ed38d4b914db52bcdaeaedf3699a541642a8ecd219dfa041d5c77d78188",
+          "projection": "filtered",
+          "source_sha256": "4ee1e217fa4ab5962cfe490e14db2362886392b28b9e0a51897c559fe4af30e1"
         },
         {
           "kind": "wiki",
@@ -6767,21 +6900,9 @@
           "path": "Architecture-Decisions.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/c15163c6dcb4083432f7-Architecture-Decisions.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Architecture-Decisions",
-          "sha256": "ab3c79a1862a98c45eb762759d6469b0c60471e49dd13e682813bb95cc376b32"
-        },
-        {
-          "kind": "wiki",
-          "path": "Ariane.md",
-          "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/0bf3cdf2dfe7a85ad7d8-Ariane.md.html",
-          "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Ariane",
-          "sha256": "e09930267508e092d95686029c133046fba0e195da9d01cec3df4628f3d20eba"
-        },
-        {
-          "kind": "wiki",
-          "path": "Assisted-Navigation-with-Ariane.md",
-          "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/f1c1f910276cf3496e73-Assisted-Navigation-with-Ariane.md.html",
-          "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Assisted-Navigation-with-Ariane",
-          "sha256": "510fab4fa81a0fb4e5cb2d70c1e22bed45a12af07bf1419a186854c873df95a1"
+          "sha256": "54758a804ab0e5189ad2433d8acf18f6cc3c3e0ecef3484f9b85971b3d946206",
+          "projection": "filtered",
+          "source_sha256": "ab3c79a1862a98c45eb762759d6469b0c60471e49dd13e682813bb95cc376b32"
         },
         {
           "kind": "wiki",
@@ -6795,7 +6916,9 @@
           "path": "Capability-Status.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/c58caaa7fb978d4bad15-Capability-Status.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Capability-Status",
-          "sha256": "0eae02fa533fe942c642b42b63070b1c7a8c3bbdcbb70b26fb031b417cd5a1ee"
+          "sha256": "cfe05914c9f39504dbb16af0852caea3de0b6d3ea7c3bfcbc36ce30f81ac2c9d",
+          "projection": "filtered",
+          "source_sha256": "0eae02fa533fe942c642b42b63070b1c7a8c3bbdcbb70b26fb031b417cd5a1ee"
         },
         {
           "kind": "wiki",
@@ -6865,7 +6988,9 @@
           "path": "Current-Scope-and-Limits.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/cdbbed39f5e01af6a001-Current-Scope-and-Limits.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Current-Scope-and-Limits",
-          "sha256": "a318095d9128b56d43ae525993da4ca032a28d40bbf666886e1cedb245ba5da0"
+          "sha256": "8ae9ef8d7007b76ea324b4b5956192278ed4ee552b30f04dc503fa91828c2dd0",
+          "projection": "filtered",
+          "source_sha256": "a318095d9128b56d43ae525993da4ca032a28d40bbf666886e1cedb245ba5da0"
         },
         {
           "kind": "wiki",
@@ -6921,7 +7046,9 @@
           "path": "Everyday-Use.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/c5cdb039f47e1a9f2586-Everyday-Use.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Everyday-Use",
-          "sha256": "d837df5cb183d08076efd74bf72fcfc70f9af05a2607d6a266df464baeff8825"
+          "sha256": "0883836f34478aeb78de7741619d9ab91a7791edd4fd6e24fbeacbe18d9c7ea8",
+          "projection": "filtered",
+          "source_sha256": "d837df5cb183d08076efd74bf72fcfc70f9af05a2607d6a266df464baeff8825"
         },
         {
           "kind": "wiki",
@@ -6935,7 +7062,9 @@
           "path": "Feature-Source-Map.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/cafc82135ec541137f3b-Feature-Source-Map.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Feature-Source-Map",
-          "sha256": "f48c02bd41eed9704122c873a18ba2af69e2600b6e0aa2868901edeb6cfe837b"
+          "sha256": "d9fd03bf8f655d01a1b850cd21c815191485de10eff39dd5e0b91d7bb420dc2d",
+          "projection": "filtered",
+          "source_sha256": "f48c02bd41eed9704122c873a18ba2af69e2600b6e0aa2868901edeb6cfe837b"
         },
         {
           "kind": "wiki",
@@ -6984,7 +7113,9 @@
           "path": "Home.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/52010783476c5c959102-Home.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Home",
-          "sha256": "77fead3e51bfd7ff5f42210007baaeb9a2b4bf0db6a0a532d48fa88104a9d15f"
+          "sha256": "57033268a47c3b7f6ed49a43da0dbed8d8989464555dfaa0a04de17a7558d60e",
+          "projection": "filtered",
+          "source_sha256": "77fead3e51bfd7ff5f42210007baaeb9a2b4bf0db6a0a532d48fa88104a9d15f"
         },
         {
           "kind": "wiki",
@@ -6998,14 +7129,18 @@
           "path": "Integrated-Subsystems.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/21457ebe552cf74bfa3f-Integrated-Subsystems.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Integrated-Subsystems",
-          "sha256": "e8a3191f822723baec25b2bbd61c36d8f56a20068cb0c6f220f915110bb9c4b7"
+          "sha256": "b1937a7c39231c90b2a9eee299b25115092af127a80bdebe5638c682307298ef",
+          "projection": "filtered",
+          "source_sha256": "e8a3191f822723baec25b2bbd61c36d8f56a20068cb0c6f220f915110bb9c4b7"
         },
         {
           "kind": "wiki",
           "path": "Internal-Components.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/84e25ef49ce334971ce4-Internal-Components.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Internal-Components",
-          "sha256": "5ed3db2d553c86f7ca8bf681ccf43dc58fb8750d5332fab1634b5da961922fca"
+          "sha256": "f64b75a331430441c6b59d24da1c8ca04311f9e19f0ed31135c24cbb6303ec92",
+          "projection": "filtered",
+          "source_sha256": "5ed3db2d553c86f7ca8bf681ccf43dc58fb8750d5332fab1634b5da961922fca"
         },
         {
           "kind": "wiki",
@@ -7040,21 +7175,27 @@
           "path": "Modules-and-Submodules.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/d796bda2b62beca61aeb-Modules-and-Submodules.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Modules-and-Submodules",
-          "sha256": "007de74397deb222a4f540d22e2defb891420246d4349abdb83ba8e002ca482a"
+          "sha256": "891d559d33df1c38c2c454b0d3033402c00fcff27439c56b0e80791cd269055e",
+          "projection": "filtered",
+          "source_sha256": "007de74397deb222a4f540d22e2defb891420246d4349abdb83ba8e002ca482a"
         },
         {
           "kind": "wiki",
           "path": "Multilingual-Knowledge-Networks.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/770f1a4569bacbda677c-Multilingual-Knowledge-Networks.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Multilingual-Knowledge-Networks",
-          "sha256": "2999d85c5d195968ed4c450852c1a41710294d2eaa9c4a6f4944097afa4440e7"
+          "sha256": "cff6898e7a66e352e2a971ce61ea8ec2b0634ca1683236e994cb73fdea2b90fe",
+          "projection": "filtered",
+          "source_sha256": "2999d85c5d195968ed4c450852c1a41710294d2eaa9c4a6f4944097afa4440e7"
         },
         {
           "kind": "wiki",
           "path": "Multilingual-Operation.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/628c3f1dbfff2dcd9774-Multilingual-Operation.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Multilingual-Operation",
-          "sha256": "eb7afb228d449901d0a3d275c843ce21aeae1f1120b8b7fe2bd814e4df03fc01"
+          "sha256": "72f07bfc236c644f5cb256c230ded63f4486133e3cff3cd86e98da2641769d01",
+          "projection": "filtered",
+          "source_sha256": "eb7afb228d449901d0a3d275c843ce21aeae1f1120b8b7fe2bd814e4df03fc01"
         },
         {
           "kind": "wiki",
@@ -7068,14 +7209,18 @@
           "path": "Naming-and-Scope.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/fc428bf7814a9d9c1b0d-Naming-and-Scope.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Naming-and-Scope",
-          "sha256": "08767e517e6105a3333707ff48fca609bbee56d8098d0f5470e90f24f9fa6263"
+          "sha256": "730c84ca9ab24f4933ce5f88e680edb5093425041e4416ef1e2a844b358267cf",
+          "projection": "filtered",
+          "source_sha256": "08767e517e6105a3333707ff48fca609bbee56d8098d0f5470e90f24f9fa6263"
         },
         {
           "kind": "wiki",
           "path": "Offline-First-Operation.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/916b571d4648aff060cf-Offline-First-Operation.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Offline-First-Operation",
-          "sha256": "676e2f881ee7b6cdd9cefb4eb99f813beefa454913d5f22b52e183e7c78d1fe3"
+          "sha256": "8db9c002b21b50d15a2d6a3bad44300b9d7058c875c0bd68199c78da8052ac63",
+          "projection": "filtered",
+          "source_sha256": "676e2f881ee7b6cdd9cefb4eb99f813beefa454913d5f22b52e183e7c78d1fe3"
         },
         {
           "kind": "wiki",
@@ -7103,7 +7248,9 @@
           "path": "Personal-and-Local-Use.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/ca065ca5f92b2ae6ca05-Personal-and-Local-Use.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Personal-and-Local-Use",
-          "sha256": "4fe3ed1f91172c5f94a6ebdd267d7b086f9cdc93d8f7de85d5fe4ae93e4b52b1"
+          "sha256": "61439035297cfd3fe46ed362cb97597233a844bd0b37dcff69b7ececc770f75a",
+          "projection": "filtered",
+          "source_sha256": "4fe3ed1f91172c5f94a6ebdd267d7b086f9cdc93d8f7de85d5fe4ae93e4b52b1"
         },
         {
           "kind": "wiki",
@@ -7117,7 +7264,9 @@
           "path": "Related-Wikis.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/9740379a124fb6357104-Related-Wikis.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Related-Wikis",
-          "sha256": "b31db8d7defa8e891f2ae65b52da818281385c87bbc96aec43d90e27d991da00"
+          "sha256": "e6c599acec9e49b91b65d77c9d60232bbd83341b7e9c4de42b83d276a4dd59b5",
+          "projection": "filtered",
+          "source_sha256": "b31db8d7defa8e891f2ae65b52da818281385c87bbc96aec43d90e27d991da00"
         },
         {
           "kind": "wiki",
@@ -7145,7 +7294,9 @@
           "path": "Semantic-Sovereignty.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/d3f3106cdc5f15cc30db-Semantic-Sovereignty.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Semantic-Sovereignty",
-          "sha256": "268d8df14b64c009b8bc5f25e68889b714b6dcae70ce0d44de1fe6c5c1211aee"
+          "sha256": "916f2d65fe70706515ec37333985bfec985f6aa97fa940ae494da33bd2841bbb",
+          "projection": "filtered",
+          "source_sha256": "268d8df14b64c009b8bc5f25e68889b714b6dcae70ce0d44de1fe6c5c1211aee"
         },
         {
           "kind": "wiki",
@@ -7180,7 +7331,9 @@
           "path": "Sociotechnical-Operating-System.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/aa1e7d2622bc89d2d421-Sociotechnical-Operating-System.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Sociotechnical-Operating-System",
-          "sha256": "0dc24d9811a1a2c813490b00402879d1a9f1837c5f4b123a593759bd116b74bd"
+          "sha256": "ec46759fbfbd0f09db3de36dae29a1a228f88d0f7d5bad4f14d3b034d7f5b965",
+          "projection": "filtered",
+          "source_sha256": "0dc24d9811a1a2c813490b00402879d1a9f1837c5f4b123a593759bd116b74bd"
         },
         {
           "kind": "wiki",
@@ -7194,7 +7347,9 @@
           "path": "Subsystem-Documentation-Mounts.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/7aefac23d5300a5c0f48-Subsystem-Documentation-Mounts.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Subsystem-Documentation-Mounts",
-          "sha256": "e037cd9c5ac891f0c88b97ebbc044e33d1655b814796442dce4db15b0c072d70"
+          "sha256": "e4ee580fe548ae11c0ce88c6bc6c70babfec2938e6754627ebebf73c81f754d9",
+          "projection": "filtered",
+          "source_sha256": "e037cd9c5ac891f0c88b97ebbc044e33d1655b814796442dce4db15b0c072d70"
         },
         {
           "kind": "wiki",
@@ -7208,7 +7363,9 @@
           "path": "System-of-Systems.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/1cb56c4777552476404c-System-of-Systems.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/System-of-Systems",
-          "sha256": "4a7b7c0ec0142c2bcc5971cab729d84c26e16e894fd76884246f937362f38fc6"
+          "sha256": "c1881fdfa58bb6e63aa4456fab741e1c63d10bf09752501bd7c94ff72e8dd052",
+          "projection": "filtered",
+          "source_sha256": "4a7b7c0ec0142c2bcc5971cab729d84c26e16e894fd76884246f937362f38fc6"
         },
         {
           "kind": "wiki",
@@ -7250,7 +7407,9 @@
           "path": "What-kOA-Linux-Does.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/0628ea4b39d02fa9e62e-What-kOA-Linux-Does.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/What-kOA-Linux-Does",
-          "sha256": "b2e464f484dd0941218331723dcd65c94c8184938d0a027d1a7650ba3004ccc4"
+          "sha256": "abfab9cf26b5a249db3151cc3194660715b9f3cf646c8482db10839474542175",
+          "projection": "filtered",
+          "source_sha256": "b2e464f484dd0941218331723dcd65c94c8184938d0a027d1a7650ba3004ccc4"
         },
         {
           "kind": "wiki",
@@ -7264,7 +7423,9 @@
           "path": "_Sidebar.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--kOA-Linux-Koali/0c0d6c82d374f82b6a9b-_Sidebar.md.html",
           "source": "https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/_Sidebar",
-          "sha256": "995cfcdd5a778f10b59c4892c46cde752667027c85a8c66fa057f34fdb342fa2"
+          "sha256": "2be87eeef625d8d310750c440cc84c578f454d49e0e434e57a0cc426203704a2",
+          "projection": "filtered",
+          "source_sha256": "995cfcdd5a778f10b59c4892c46cde752667027c85a8c66fa057f34fdb342fa2"
         },
         {
           "kind": "wiki",
@@ -7288,7 +7449,9 @@
           "path": "README.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--Koali-Control-Panel/8aede03fa78fd340c843-README.md.html",
           "source": "https://github.com/Rejean-McCormick/Koali-Control-Panel/blob/a062e8b89edb78655bb692f1e7d35666ead48034/README.md",
-          "sha256": "8d23028da130d0ce527db2fb3f9d8d70d917c04c40aa49f23f3c5530ad98b563"
+          "sha256": "dba4f8d81477ba72060bc8ee23b06817bd48a14033647fff0fc784b4a8b2a792",
+          "projection": "filtered",
+          "source_sha256": "8d23028da130d0ce527db2fb3f9d8d70d917c04c40aa49f23f3c5530ad98b563"
         },
         {
           "kind": "repo",
@@ -10511,7 +10674,9 @@
           "path": "docs/Konnaxion_UserWorkflow_Documentation_v0_1.md",
           "page": "releases/20261212T203427Z-49023035973-1/repos/Rejean-McCormick--Konnaxion/f56a97efca903f2966ac-Konnaxion_UserWorkflow_Documentation_v0_1.md.html",
           "source": "https://github.com/Rejean-McCormick/Konnaxion/blob/9a06efa4d85332604a41e69646da74e82a3bfda0/docs/Konnaxion_UserWorkflow_Documentation_v0_1.md",
-          "sha256": "6244825107ccfdff402b0aed0f447d1ffe6747cd39369982087e7a32437d63d3"
+          "sha256": "0ba10c3632d8fdd2463d74d40ee4e2bee1a17fd99979529f606d382d946a5289",
+          "projection": "filtered",
+          "source_sha256": "6244825107ccfdff402b0aed0f447d1ffe6747cd39369982087e7a32437d63d3"
         },
         {
           "kind": "repo",

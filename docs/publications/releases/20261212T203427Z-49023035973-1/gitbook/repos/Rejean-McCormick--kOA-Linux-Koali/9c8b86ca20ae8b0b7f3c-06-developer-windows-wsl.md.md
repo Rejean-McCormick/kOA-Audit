@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/06-developer-windows-wsl.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: beb311d563dba8b8144fac6d6e61d19c59ff4ffd0e7c9a4709f517f3602fd8ef -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/06-developer-windows-wsl.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 264b1dd4faca0cf6e0739ff7ed3b54e553bf2b2b52d8031a936f36cf8c685536 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -314,7 +314,6 @@ The capacity is evaluated across Windows, WSL, container services, databases, ed
 
 SenTient is permitted as an optional isolated workbench. It remains stopped until explicitly activated and has separate dependencies, storage, service identity, temporary data, network access, CPU, and memory limits.
 
-ChatGPT, Suno, Gamma, and the approved Ariane voice adapter remain optional external surfaces. Their operations remain explicit, capability-scoped, disclosed, removable, and non-authoritative.
 
 No external surface controls builds, tests, databases, services, privilege, or release activation automatically.
 

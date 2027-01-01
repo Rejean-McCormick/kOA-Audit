@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Architecture-Decisions | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: ab3c79a1862a98c45eb762759d6469b0c60471e49dd13e682813bb95cc376b32 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Architecture-Decisions | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 54758a804ab0e5189ad2433d8acf18f6cc3c3e0ecef3484f9b85971b3d946206 -->
 
 <!-- Navigational projection. Normative authority remains in the repository docs/ corpus. -->
 
@@ -31,7 +31,6 @@ ADRs preserve context, considered options, rationale, consequences, and impact. 
 | ADR-017 | — User Lightweight Hardware Profile | [record](../blob/main/docs/10-adrs/ADR-017-user-lightweight-hardware-profile.md) |
 | ADR-018 | SenTient as an Isolated Optional Workbench | [record](../blob/main/docs/10-adrs/ADR-018-sentient-as-isolated-optional-workbench.md) |
 | ADR-019 | Resource Governor and Policy Runtime Separation | [record](../blob/main/docs/10-adrs/ADR-019-resource-governor-and-policy-runtime-separation.md) |
-| ADR-021 | Ariane Local Navigation with Optional External Voice | [record](../blob/main/docs/10-adrs/ADR-021-ariane-local-navigation-with-optional-external-voice.md) |
 | ADR-023 | — Explicit Profile Overlays | [record](../blob/main/docs/10-adrs/ADR-023-explicit-profile-overlays.md) |
 | ADR-024 | — Logical Data Ownership with Profile-Dependent Physical Isolation | [record](../blob/main/docs/10-adrs/ADR-024-logical-data-ownership-with-profile-dependent-physical-isolation.md) |
 | ADR-025 | — English-Only Active Documentation | [record](../blob/main/docs/10-adrs/ADR-025-english-only-active-documentation.md) |

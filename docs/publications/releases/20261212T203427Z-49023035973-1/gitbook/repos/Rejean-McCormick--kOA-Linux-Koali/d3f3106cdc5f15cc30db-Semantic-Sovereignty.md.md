@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Semantic-Sovereignty | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 268d8df14b64c009b8bc5f25e68889b714b6dcae70ce0d44de1fe6c5c1211aee -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Semantic-Sovereignty | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 916f2d65fe70706515ec37333985bfec985f6aa97fa940ae494da33bd2841bbb -->
 
 <!-- Explanatory wiki projection; not an independent normative authority. -->
 
@@ -33,10 +33,6 @@ Kristal packages structured epistemic state so knowledge can be verified, querie
 
 Architect renders the selected structured meaning into language. It must not make a statement appear more certain, factual, validated or universal than the input allows.
 
-### Ariane
-
-Ariane represents the meaning and action structure of interfaces, allowing navigation by function rather than by fragile visual coordinates alone.
-
 ### SenTient
 
 SenTient may help reconcile ambiguous or messy inputs, but its output remains candidate material until separately reviewed and validated.
@@ -49,6 +45,5 @@ kOA-Linux verifies and activates the relevant artifacts, keeps versions visible,
 
 - [Kristal](https://initkoa.org/technology/kristal)
 - [Semantik Architect](https://initkoa.org/technology/architect)
-- [Ariane](https://initkoa.org/technology/ariane)
 - [docs/01-constitution/03-system-principles.md](https://github.com/Rejean-McCormick/kOA-Linux/blob/main/docs/01-constitution/03-system-principles.md)
 - [docs/02-system/13-language-system-boundary.md](https://github.com/Rejean-McCormick/kOA-Linux/blob/main/docs/02-system/13-language-system-boundary.md)

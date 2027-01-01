@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/02-global-invariants.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: b06af4fd3f88fbefdf5973eae70fd8145a4052de725bcedef7d7e6eccfc0d972 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/02-global-invariants.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 4509f29bcf3310e2194c22a5d00c82dbc3d329b420caf44647193cd061d07508 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -209,7 +209,6 @@ The constitutional model contains these invariant families:
 | Separation | Component boundaries, data ownership, cross-domain mediation | system, components, locks |
 | Rights | Consent, selective audit, recourse, portability, credible exit | system, requirements, traceability |
 | AI boundary | No native AI dependency, optional external surfaces, non-authoritative AI | system, integrations, components |
-| Runtime roles | Ariane, kOA Mediatheque, Kristal, Resource Governor, policy, and external-publication boundaries | system, components, locks |
 | Lifecycle | Atomic activation, rollback, receipts, release compatibility | artifact classes, release channels, requirements |
 | Scope | Global rules separated from profile, overlay, component, toolchain, and recipe rules | profiles, documentation, requirements |
 
@@ -262,8 +261,6 @@ renderer=requirements-list-v1
 - **REQ-CONST-016 — SHALL NOT:** The kOA baseline require a native AI runtime for core operation.
 - **REQ-CONST-017 — SHALL:** External AI access remain limited to explicitly approved, capability-scoped surfaces registered as integrations.
 - **REQ-CONST-018 — SHALL NOT:** An external AI surface make an authoritative decision, become the sole holder of authoritative state, or prevent the non-AI core from continuing when the surface is unavailable.
-- **REQ-CONST-019 — SHALL:** Ariane Runtime provide deterministic non-vocal navigation without an external AI service.
-- **REQ-CONST-020 — SHALL:** Ariane voice interaction become unavailable without changing local navigation authority when the approved Ariane voice adapter is unavailable or not authorized.
 - **REQ-CONST-021 — SHALL:** SenTient remain optional, isolated, task-activated, and non-authoritative unless a future accepted owner decision explicitly changes one of those properties.
 - **REQ-CONST-022 — SHALL:** kOA Mediatheque provide its canonical ingestion, organization, transformation, packaging, and retrieval pipeline without requiring an external AI service.
 - **REQ-CONST-023 — SHALL NOT:** Kristal Runtime become a workflow engine, a universal operational database, or an owner of component-specific transactional state.
@@ -393,7 +390,6 @@ Removal of an optional integration follows:
 | Failed verification | Reject the object or transition | Previous verified state |
 | Internet unavailable | Disable external-only surfaces | Declared offline core |
 | External AI unavailable | Disable the affected AI-assisted function | Deterministic local workflows |
-| Ariane voice adapter unavailable | Disable voice interaction | Non-vocal Ariane navigation |
 | Governance Policy Runtime unavailable where required | Deny governed mutations or use a declared read-only mode | Unprivileged local access allowed by existing authority |
 | Resource Governor unavailable | Block resource-intensive or unconstrained work | Low-risk local reading and inspection |
 | Publication Gateway unavailable | Queue or reject publication requests | Source-domain data and local use |
@@ -421,12 +417,6 @@ Resource Governor controls deterministic resource allocation and execution limit
 Governance Policy Runtime evaluates governed authorization, disclosure, and privilege where deployed.
 
 Neither component silently assumes the other's role.
-
-### 8.3 Ariane and external voice
-
-Ariane Runtime owns deterministic local navigation behavior.
-
-The approved Ariane voice adapter is an optional external interaction path. Its absence removes voice capability without changing Ariane's local navigation state or authority.
 
 ### 8.4 kOA and UCKK Mediatheque interchange
 
@@ -456,7 +446,6 @@ This document closes the following assumptions:
 - Linux-specific controls do not automatically apply to Windows, WSL, service-only, or lightweight deployments;
 - external AI is optional and non-authoritative;
 - SenTient is not part of the required baseline;
-- Ariane navigation does not depend on voice;
 - kOA Mediatheque core behavior does not depend on external AI;
 - Resource Governor and Governance Policy Runtime are separate authorities;
 - Publication Gateway authorizes disclosure, the UCKK Publication Bridge performs outbound packaging and transport, and the separate UCKK Import Bridge performs inbound retrieval, quarantine, validation, and acceptance handoff;
@@ -513,7 +502,6 @@ python docs/tools/validate_docs.py
 
 ChatGPT is unavailable during a local user session.
 
-The user continues to browse local content, use non-vocal Ariane navigation, manage existing kOA Mediatheque content, and perform deterministic component workflows. Only the capability that explicitly requested ChatGPT becomes unavailable.
 
 ### 11.2 Publication policy failure
 

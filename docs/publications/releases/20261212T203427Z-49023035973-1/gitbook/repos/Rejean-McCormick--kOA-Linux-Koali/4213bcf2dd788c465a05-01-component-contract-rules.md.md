@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/01-component-contract-rules.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 15a62e06d6e9e692b8723f72495d5bf42fc0dad1f9c79b4988a9805d3ab4a26b -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/01-component-contract-rules.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: bb378c483fefa35bab4b09c55ca1f69dca9df11585d816308e9d8ec60c73e1b0 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -790,7 +790,6 @@ All component contracts preserve these system separations:
 - Resource Governor from Governance Policy Runtime;
 - Publication Gateway authorization from UCKK-specific packaging and transport;
 - local deterministic capabilities from optional external AI;
-- Ariane local navigation from external voice;
 - kOA Mediatheque native processing from external Suno or Gamma adapters;
 - runtime artifact consumption from language construction workbenches;
 - ordinary component behavior from privileged host mutation;

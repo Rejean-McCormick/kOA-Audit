@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/resource-governor.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 36e8324bfe1a5ad7ba24f22397f80b9662e1c3f9ee2ac33a6316f169a63b3e4a -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/resource-governor.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: f73c872db31ddec5604f08755788a5fc0b2eeeb8304bfa7f5349430b552f2f7c -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -438,7 +438,6 @@ Typical behavior includes:
 - stoppable optional workbenches;
 - no permanent requirement for SenTient;
 - no required external AI worker;
-- preservation of Ariane local navigation;
 - bounded service and process counts;
 - zram and hardware-specific behavior defined by the profile rather than this document.
 
@@ -714,12 +713,6 @@ kOA Mediatheque jobs declare resource class, priority, timeout, retry limit, out
 
 The Resource Governor admits, serializes, throttles, pauses, or rejects jobs. kOA Mediatheque retains ownership of object, rendition, job-purpose, and result state. The lightweight profile limits concurrent heavy kOA Mediatheque processing to one.
 
-### 8.4 Ariane Runtime
-
-Ariane local navigation and accessibility controls receive interactive protection where the active profile includes them.
-
-External voice is optional. Its worker does not displace protected local navigation capacity.
-
 ### 8.5 SenTient
 
 SenTient is optional, isolated, and non-authoritative.
@@ -857,7 +850,6 @@ resource_component_conformance_evidence_incomplete
 
 ### 11.1 Lightweight media processing
 
-A user requests two heavy kOA Mediatheque operations. The Resource Governor admits one and queues the other because the active lightweight envelope permits one concurrent heavy job. Ariane navigation and ordinary browsing retain protected capacity.
 
 ### 11.2 Authorized but capacity-constrained publication
 

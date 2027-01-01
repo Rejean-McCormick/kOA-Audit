@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/01-system-context.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 6e4c63d20fafa075cbddc3ffd4fe69a3fa83fb5069994543f3885ecd955e1d5f -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/01-system-context.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 1e5122f2a7fca5d701d3b8294a0d4525acd5ead2eb71ec8a847ff492b253e96e -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -163,7 +163,6 @@ It covers:
 - organizations, tenants, communities, reviewers, auditors, operators, publishers, signers, and recovery custodians;
 - the fifteen first-class kOA components;
 - the host operating system and hardware;
-- external applications navigated through Ariane;
 - user-selected files and media;
 - removable storage and offline bundles;
 - external integrations and remote peers;
@@ -252,7 +251,6 @@ Outside the logical boundary are:
 
 - users and institutional actors;
 - the underlying hardware and operating system;
-- applications controlled or observed through Ariane;
 - public networks and remote peers;
 - external identity or federation services;
 - external content and data providers;
@@ -286,7 +284,6 @@ A resource can be physically local while remaining outside the logical system bo
 
 | Component | Context role |
 | --- | --- |
-| Ariane Runtime | Observes supported applications, plans bounded navigation, executes or guides actions, confirms sensitive operations, and verifies results. |
 | UCKK Publication Bridge | Packages and transports an explicitly authorized publication package from the kOA Mediatheque to the user's external UCKK Moodle destination. |
 
 #### Principal domains
@@ -356,7 +353,6 @@ The approved external AI surfaces are limited to:
 - ChatGPT used separately and explicitly by the user;
 - Suno used as an optional external step in a user-controlled kOA Mediatheque workflow;
 - Gamma used as an optional external step in a user-controlled kOA Mediatheque workflow;
-- an external voice service that converts speech into a structured candidate command for Ariane.
 
 These services remain outside the native system baseline.
 
@@ -364,7 +360,6 @@ Their output is treated as:
 
 - candidate content;
 - a proposed transformation;
-- a structured command requiring Ariane validation;
 - user-selected external material requiring provenance and controlled re-import.
 
 The output does not directly become policy, privilege, publication approval, artifact activation, component authority, or canonical data.
@@ -430,14 +425,12 @@ Artifact verification, identity, provenance, compatibility, activation, rollback
 - **REQ-SYS-CTX-006 — SHALL:** Kristal Runtime remains the transversal epistemic runtime and does not become the universal operational database or workflow engine.
 - **REQ-SYS-CTX-007 — SHALL:** kOA Mediatheque own local multimedia identity, import acceptance, offline availability, and lifecycle; UCKK Publication Bridge owns only outbound package and transport state after authorization, and UCKK Import Bridge owns only inbound retrieval and quarantine-transport state.
 - **REQ-SYS-CTX-008 — SHALL:** Publication Gateway authorize cross-domain disclosure before UCKK Publication Bridge performs UCKK-specific packaging and transport.
-- **REQ-SYS-CTX-009 — SHALL:** Ariane Runtime owns deterministic application navigation, and external voice processing remains an optional non-authoritative input surface.
 - **REQ-SYS-CTX-010 — SHALL:** SemantiK Architect shall own its planner, construction, lexical, renderer, and language-build semantics, while kOA-Linux owns only the declared host/deployment and artifact-lifecycle boundary.
 - **REQ-SYS-CTX-011 — SHALL:** SenTient remains optional, isolated, task-activated, and non-authoritative, with candidate outputs requiring owning-component review before admission.
 - **REQ-SYS-CTX-012 — SHALL:** Governance Policy Runtime remains distinct from Resource Governor and from the kOA Node Agent.
 - **REQ-SYS-CTX-013 — SHALL:** Identity and Trust provides scoped identity and trust context without collapsing authentication, authorization, data ownership, and governance authority into one mechanism.
 - **REQ-SYS-CTX-014 — SHALL:** Audit Broker records controlled evidence and receipts without becoming an authorization engine or unrestricted data-export mechanism.
 - **REQ-SYS-CTX-015 — SHALL:** The native kOA baseline starts, operates, backs up, restores, and diagnoses itself without Internet connectivity and without a native AI dependency.
-- **REQ-SYS-CTX-016 — SHALL:** ChatGPT, Suno, Gamma, and the Ariane external voice path remain optional, user-initiated, removable, and non-authoritative.
 - **REQ-SYS-CTX-017 — SHALL NOT:** An external AI or integration directly writes an authoritative component store, grants authority, activates an artifact, or publishes content.
 - **REQ-SYS-CTX-018 — SHALL:** Every component owns its authoritative data domains and interacts with other components through explicit APIs, commands, events, gateways, or versioned artifacts.
 - **REQ-SYS-CTX-019 — SHALL:** Deployment profiles own component membership, activation mode, topology, hardware placement, network exposure, and profile-specific resource envelopes.
@@ -465,7 +458,6 @@ human intent
 -> receipt or evidence when required
 `
 
-The interface can be local, remote, accessible, graphical, textual, or Ariane-driven. The authority and ownership sequence remains the same.
 
 ### 6.2 Public signal to private operational work
 
@@ -552,21 +544,6 @@ UCKK course, path, instruction, or media selection
 
 The directions are independent. A remote update becomes an import candidate and does not silently overwrite the local copy.
 
-### 6.7 Ariane navigation lifecycle
-
-`text
-local structured request or external voice candidate
--> Ariane input validation
--> application observation
--> route and action planning
--> authority and confirmation checks
--> execution or guided action
--> post-action verification
--> navigation result and evidence when required
-`
-
-The external voice service ends at the structured candidate command.
-
 ### 6.8 Privileged node operation
 
 `text
@@ -605,7 +582,6 @@ Expected outcomes include:
 - local operation continues;
 - optional integration calls are rejected, queued, or deferred;
 - external AI features become unavailable;
-- local Ariane structured navigation remains available;
 - local kOA Mediatheque ingestion remains available;
 - local Kristal consultation remains available within artifact and authority validity;
 - governance decisions use valid local policy only when the profile permits it.
@@ -627,7 +603,6 @@ Examples:
 
 - Publication Gateway failure blocks new cross-domain publication but does not block Orgo workflow completion.
 - SenTient failure removes optional research assistance but does not affect core runtime operation.
-- External voice failure removes voice input while preserving Ariane local structured navigation.
 - GF Wordbench failure blocks language development and compilation but not use of active validated language artifacts.
 - kOA Mediatheque derivative-worker failure preserves original media and queues or suspends derivative generation.
 - Audit forwarding failure preserves required local evidence and uses a bounded retry path.
@@ -693,7 +668,6 @@ The owning components:
 | UCKK Publication Bridge | Online UCKK Moodle platform | Authorized package, transport result, and destination receipt | Bridge owns outbound transport state; kOA Mediatheque retains local source authority; UCKK owns its accepted destination copy. |
 | UCKK Import Bridge | Online UCKK Moodle platform and kOA Mediatheque quarantine | Selected learning package, validation evidence, and import receipt | Bridge owns retrieval and quarantine transport state; UCKK remains source authority; kOA Mediatheque owns local acceptance and separate local identities. |
 | GF Wordbench (when GF-backed) | SemantiK Architect runtime boundary | Validated GF-backed language artifact | Architect owns language/build semantics; kOA-Linux owns only local admission/activation state assigned by its contracts. |
-| External voice service | Ariane Runtime | Structured non-authoritative candidate command | Ariane owns navigation validation and execution. |
 | SenTient | Orgo or another review workflow | Candidate mapping, reconciliation, or enrichment artifact | Target owner decides admission. |
 | Identity and Trust | Consuming components | Scoped identity, delegation, key, trust, and revocation context | Consuming component retains domain enforcement responsibility. |
 | Governance Policy Runtime | Owning components | Bounded decision with obligations and reason codes | Owning component performs domain mutation. |
@@ -714,7 +688,6 @@ Direct writes to another component's authoritative store are not part of any per
 | `DEC-COMP-001` | The fifteen registered components are first-class components with explicit responsibility boundaries. |
 | `DEC-DATA-001` | Every authoritative data domain has one owner; direct cross-component store writes are prohibited. |
 | `DEC-AI-001` | The native baseline has no AI dependency; approved external AI surfaces are optional and non-authoritative. |
-| `DEC-ARI-001` | Ariane navigation is local and deterministic; external voice supplies only a candidate command. |
 | `DEC-MEDIATHEQUE-001` | kOA Mediatheque native ingestion and derivatives are deterministic; user categories remain user controlled. |
 | `DEC-GOV-001` | Governance Policy Runtime and Resource Governor are separate authorities. |
 | `DEC-PRIV-001` | Normal host privilege is enforced through the narrow kOA Node Agent. |
@@ -739,7 +712,6 @@ Authors, implementations, validators, and AI agents do not assume that:
 - Resource Governor grants authorization or privilege;
 - the kOA Node Agent decides governance policy;
 - external AI output is validated, approved, or authoritative by default;
-- Ariane depends on external voice;
 - SenTient is part of the user baseline;
 - a developer workstation proves sovereign-node conformance;
 - endpoint conformance requires Kubernetes;
@@ -770,7 +742,6 @@ This document is conformant when all applicable checks pass.
 | Identity layers remain distinct | `TEST-CROSS-014`, `TEST-SEC-007` |
 | Offline core operation remains available | `TEST-SYS-001`, `TEST-PROF-006`, `TEST-OPS-006` |
 | Native operation has no AI dependency | `TEST-SYS-002`, `TEST-SYS-003`, `TEST-CROSS-013` |
-| Ariane remains usable without external voice | `TEST-SYS-006`, `TEST-CROSS-011` |
 | kOA Mediatheque remains deterministic and user controlled | `TEST-SYS-007`, `TEST-SYS-008`, `TEST-CROSS-012` |
 | Optional integrations are removable | `TEST-SYS-012`, `TEST-EXIT-008` |
 | Resource pressure preserves critical work | `TEST-OPS-003`, `TEST-OPS-010` |
@@ -807,7 +778,6 @@ This realization changes component membership and activation, not the global sys
 
 A sovereign-offline deployment can use verified local identities, policies, profiles, artifacts, backups, and evidence without Internet connectivity.
 
-Remote integrations and external AI are unavailable. Local Ariane structured navigation, kOA Mediatheque ingestion, Orgo work, Konnaxion local content, Kristal consultation, and deterministic language rendering continue within their active contracts.
 
 ### 11.3 Developer workstation
 
@@ -829,7 +799,6 @@ A school administrator selects a UCKK learning path for offline use. The package
 
 A user speaks a navigation request.
 
-The external voice service produces a structured candidate command. Ariane Runtime validates the command, observes the application, plans a permitted route, requests confirmation when required, executes or guides the action, and verifies the result.
 
 Loss of the external voice service removes voice input only.
 

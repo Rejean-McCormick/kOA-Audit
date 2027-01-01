@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Multilingual-Operation | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: eb7afb228d449901d0a3d275c843ce21aeae1f1120b8b7fe2bd814e4df03fc01 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Multilingual-Operation | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 72f07bfc236c644f5cb256c230ded63f4486133e3cff3cd86e98da2641769d01 -->
 
 <!-- Explanatory wiki projection; not an independent normative authority. -->
 
@@ -21,7 +21,6 @@ It may render:
 - knowledge query results;
 - civic process descriptions;
 - multilingual cards, snippets, reports and notices;
-- localized labels for Ariane-assisted navigation.
 
 It must not invent facts absent from the selected structured input.
 

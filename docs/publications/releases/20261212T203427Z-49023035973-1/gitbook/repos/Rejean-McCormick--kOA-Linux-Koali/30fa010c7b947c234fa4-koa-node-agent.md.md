@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/koa-node-agent.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 02cfd333dfa8e43500e3d6dd7e05a0f57640eaff4740c12a4569c5f21895696a -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/koa-node-agent.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 903954f7a61f21411b1892fe3bb015d5f6cec181f76d45dbb102dad791edb268 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -316,7 +316,6 @@ Critical transition receipts record request, caller, profile, policy reference, 
 
 Resource Governor limits concurrency, staging, verification, activation, recovery, I/O, networking, queues, and diagnostics. Governance Policy Runtime remains the policy authority.
 
-ChatGPT, Suno, Gamma, and the Ariane voice adapter have no Node Agent operation path. They cannot select, authorize, parameterize, execute, validate, repair, or acknowledge privileged node operations.
 
 ## 5. Applicable Normative Requirements
 

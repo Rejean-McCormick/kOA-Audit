@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/17-capability-degradation.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: ab2a9d7e21aeb564d1936b3e2998df45057df361db99aae1994aa67316892570 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/17-capability-degradation.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 5032d93d87fd2183a99659cece8d2b5b17f3d1c9b1ac695ebbe42b00ff4c16ac -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -327,7 +327,6 @@ renderer=requirements-list-v1
 - **REQ-DEG-021 — SHALL:** Internet or optional external-integration failure disable only capabilities that explicitly depend on that integration.
 - **REQ-DEG-022 — SHALL:** The declared offline core remain available within the active profile's offline capability envelope.
 - **REQ-DEG-023 — SHALL:** External AI failure preserve deterministic local workflows and authoritative local state.
-- **REQ-DEG-024 — SHALL:** Ariane voice unavailability remove voice interaction without changing non-vocal Ariane navigation authority.
 - **REQ-DEG-025 — SHALL:** SenTient resource, engine, or model failure remain isolated from required baseline operation.
 - **REQ-DEG-026 — SHALL:** kOA Mediatheque transformation or background-worker failure preserve accepted local source media and previously verified outputs.
 - **REQ-DEG-027 — SHALL:** Publication Gateway failure queue or reject publication without changing source-domain authority or disclosing content.
@@ -487,7 +486,6 @@ A dependency becoming reachable is not sufficient evidence of recovery.
 | Capability or boundary | Failure | Required behavior |
 | --- | --- | --- |
 | External AI assistance | Provider, network, or adapter unavailable | Disable only the requested AI-assisted capability; retain deterministic local workflows |
-| Ariane voice | Approved voice adapter unavailable | Voice unavailable; non-vocal Ariane navigation remains `normal` |
 | SenTient task | Engine, model, index, or resource failure | Pause, terminate, or block the isolated task; baseline operation continues |
 | kOA Mediatheque background transformation | Worker or resource failure | Queue, pause, or reject transformation; accepted local source media and verified outputs remain intact |
 | kOA Mediatheque core | Required local dependency unavailable | Affected kOA Mediatheque capability degrades or blocks according to ownership and storage safety; unrelated components continue |
@@ -584,7 +582,6 @@ The following decisions are closed:
 - the active profile owns its capability and offline envelope;
 - Resource Governor and Governance Policy Runtime remain separate authorities;
 - Publication Gateway authorization and UCKK-specific bridge transport remain distinct sequential boundaries;
-- Ariane voice loss does not disable non-vocal navigation;
 - SenTient failure does not disable the baseline;
 - kOA Mediatheque background-work failure preserves accepted local source media;
 - failed artifact or Release Set activation preserves the previous verified state;
@@ -624,7 +621,6 @@ This document is conformant when:
 11. queued work has durability, identity, expiry, retry, cancellation, and reevaluation rules;
 12. Resource Governor and Governance Policy Runtime remain distinct;
 13. UCKK publication requires both gateway authorization and bridge transport;
-14. external AI, Ariane voice, and SenTient failure behaviors match their canonical contracts;
 15. artifact activation and Release Set failure preserve the previous verified state;
 16. storage and receipt failures prevent unsafe commits;
 17. recovery passes through `restoring`;
@@ -648,7 +644,6 @@ python docs/tools/validate_docs.py
 
 ChatGPT is unavailable.
 
-The requested drafting capability becomes blocked or locally limited according to its integration contract. Local document access, deterministic workflows, non-vocal Ariane navigation, export, backup, and restore remain unaffected.
 
 ### 11.2 Resource pressure during kOA Mediatheque processing
 
@@ -673,12 +668,6 @@ The component moves affected mutation capabilities to `blocked` and may expose v
 A new services-channel version is not compatible with the active governance-channel version.
 
 Activation stops. The previous compatible Release Set remains active. No service is selectively activated outside a declared compatible set.
-
-### 11.6 Ariane voice failure
-
-The approved Ariane voice adapter disconnects.
-
-Voice interaction becomes unavailable. Ariane Runtime continues deterministic local navigation through non-vocal controls.
 
 ### 11.7 Recovery with queued work
 

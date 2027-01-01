@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/16-language-terminology-and-style.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 437267e563985adfcbaa9a50c85b0fbb18042780075fe921a62dbab09cd26ee3 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/16-language-terminology-and-style.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 034a8d9c083b0105fff43f736224ffd8665e58a84dff4c8ff0d48ab011748bd2 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -241,7 +241,6 @@ The following display names are fixed:
 | UCKK | `uckk` |
 | UCKK Publication Bridge | `uckk_publication_bridge` |
 | UCKK Import Bridge | `uckk_import_bridge` |
-| Ariane Runtime | `ariane_runtime` |
 | SemantiK Architect Runtime | `semantik_architect_runtime` |
 | GF Wordbench | `gf_wordbench` |
 | Resource Governor | `resource_governor` |
@@ -266,7 +265,6 @@ The following terms represent distinct concepts:
 | Publication Gateway | UCKK Publication Bridge | Disclosure authorization versus Moodle-specific outbound packaging, transport, result handling, and receipts |
 | UCKK Publication Bridge | UCKK Import Bridge | Governed outbound publication versus governed inbound retrieval, quarantine, validation, and local acceptance |
 | shared Mediatheque frame | shared database or authority | Compatible interchange semantics versus prohibited authority, storage, identity, access-control, or lifecycle merger |
-| Ariane Runtime | approved Ariane voice adapter | Local deterministic navigation versus optional external voice capability |
 | kOA Mediatheque | UCKK Mediatheque | Separate local and external authority, storage, lifecycle, identity, access control, and operations |
 | Kristal Runtime | GF Wordbench | Runtime consumption versus language construction |
 | SemantiK Architect Runtime | GF Wordbench | Compiled language execution versus language build sessions |
@@ -310,7 +308,6 @@ The following migration rules apply:
 - `kOA Linux` is used only for the historical foundation or when naming a Linux-specific repository or profile.
 - The current global product is named `kOA Operating Environment`.
 - A hardened production Linux deployment is named `sovereign Linux node` in prose and `sovereign_linux_node` in machine-readable content.
-- `AI+Ariane` is replaced by `approved Ariane voice adapter` unless an exact historical source is being quoted.
 - `native AI` means an AI capability shipped and executed as part of the kOA baseline.
 - `external AI surface` means an optional external capability accessed through an explicit user-triggered boundary.
 
@@ -1009,7 +1006,6 @@ The following names remain distinct in all cross-component documentation:
 - `koa_mediatheque` and `uckk_publication_bridge`;
 - `kristal_runtime` and `semantik_architect_runtime`;
 - `semantik_architect_runtime` and `gf_wordbench`;
-- `ariane_runtime` and the approved external voice adapter.
 
 Data-flow language uses explicit verbs:
 

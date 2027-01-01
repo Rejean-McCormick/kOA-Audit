@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/System-of-Systems | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 4a7b7c0ec0142c2bcc5971cab729d84c26e16e894fd76884246f937362f38fc6 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/System-of-Systems | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: c1881fdfa58bb6e63aa4456fab741e1c63d10bf09752501bd7c94ff72e8dd052 -->
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
 
@@ -20,7 +20,6 @@ kOA therefore separates product ownership while connecting the products through 
 | Public learning and collaboration | Konnaxion / KonnectED, keenKonnect, Kreative | learning, projects, culture, public participation, creation |
 | Deliberation and judgment | Ethikos, Korum, Konsultations, EkoH, Smart Vote | disagreement mapping, consultation, decision procedures, advisory readings |
 | Organizational execution | Orgo | signals, cases, tasks, roles, routing, escalation, closure, insights |
-| Language and navigation | SemantiK Architect, Ariane | multilingual realization, semantic interfaces, assisted navigation |
 | Local media and exchange | kOA Mediatheque, optional external UCKK exchange | local private media authority and explicit learning-content exchange |
 | Governance and trust | Governance runtime, identity, audit, receipts | authorization, disclosure, consent, recourse, evidence |
 | Sovereign runtime | kOA-Linux | profiles, isolation, resources, activation, offline continuity, recovery |

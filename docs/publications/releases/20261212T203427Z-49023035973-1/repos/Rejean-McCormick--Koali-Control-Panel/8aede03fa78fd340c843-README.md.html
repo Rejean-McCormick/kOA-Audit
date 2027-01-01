@@ -1,4 +1,4 @@
-<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/Koali-Control-Panel · README.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/Koali-Control-Panel · README.md</h1><p class='meta'><small>Rejean-McCormick/Koali-Control-Panel · a062e8b89edb · SHA-256 8d23028da130d0ce</small><br><a href='https://github.com/Rejean-McCormick/Koali-Control-Panel/blob/a062e8b89edb78655bb692f1e7d35666ead48034/README.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- koa-multilingual-v6-20261129:begin --&gt;
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/Koali-Control-Panel · README.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/Koali-Control-Panel · README.md</h1><p>Extrait filtré / Filtered excerpt</p><p class='meta'><small>Rejean-McCormick/Koali-Control-Panel · a062e8b89edb · SHA-256 dba4f8d81477ba72</small><br><a href='https://github.com/Rejean-McCormick/Koali-Control-Panel/blob/a062e8b89edb78655bb692f1e7d35666ead48034/README.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- koa-multilingual-v6-20261129:begin --&gt;
 &gt; **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
 &lt;!-- koa-multilingual-v6-20261129:end --&gt;
 
@@ -45,7 +45,6 @@ qualification scope  koali_core_pre_subsystem
 final profile         sovereign-linux-node
 
 Konnaxion            placeholder_until_integration
-Ariane               deferred_until_koali_integration_test
 Orgo                 draft_not_admitted
 Semantik Architect   deferred_not_admitted
 ```
@@ -93,7 +92,6 @@ Useful core actions:
 
 The Build tab keeps a separate **Final profile assembly (strict / subsystem-aware)** section. Actions such as **Generate Effective Profile**, **Assemble --check**, **FINAL PROFILE ASSEMBLY**, **Build System Image**, VALIDATION and RELEASE retain full target semantics.
 
-For `sovereign-linux-node`, unresolved Konnaxion/Ariane/Orgo/Semantik Architect authority is therefore expected to block final-target qualification until each subsystem is genuinely integrated and admitted. 2.5.0 never rewrites their `source.lock.json` values merely to advance the core workflow.
 
 The normal development workspace profile remains `developer-windows-wsl`; choosing a final build profile no longer overwrites that development context.
 
@@ -250,7 +248,6 @@ The action names are Control Panel orchestration configuration only. Their seman
 - makes **STABILIZE KOALI CORE** the primary environment progression path;
 - separates core build checks from strict final-profile assembly;
 - keeps Konnaxion as a declared placeholder workflow state, not a fabricated admitted source;
-- defers Ariane, Orgo and Semantik Architect from core qualification while preserving their strict final-profile requirements;
 - keeps final `sovereign-linux-node` validation/assembly available as a separate strict path;
 - preserves the development workspace profile when selecting a final assembly target;
 - integrates directly with LevelUpDiag-Koali 2.2.0 structured summaries, including qualification scope and deferred-subsystem metadata;

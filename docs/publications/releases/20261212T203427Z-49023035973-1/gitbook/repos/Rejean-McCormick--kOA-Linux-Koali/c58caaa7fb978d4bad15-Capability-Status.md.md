@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Capability-Status | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 0eae02fa533fe942c642b42b63070b1c7a8c3bbdcbb70b26fb031b417cd5a1ee -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Capability-Status | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: cfe05914c9f39504dbb16af0852caea3de0b6d3ea7c3bfcbc36ce30f81ac2c9d -->
 
 <!-- Explanatory wiki projection; not an independent normative authority. -->
 
@@ -22,7 +22,6 @@
 | --- | --- | --- | --- |
 | Siloed sovereign operation | System-of-systems and offline/portable architecture | Strongly specified | Requires deployment evidence |
 | Kristal portable knowledge | Core public technology | Runtime and artifact lifecycle specified | Requires implementation and conformance evidence |
-| Ariane assisted navigation | Public technology | Local boundary and optional external voice ADR | Requires subsystem implementation evidence |
 | Orgo roles, tasks and closure | Core public platform | Subsystem boundary specified | Requires Orgo deployment evidence |
 | Konnaxion public coordination | Core public platform | Subsystem boundary specified | Requires Konnaxion deployment evidence |
 | Multilingual deterministic rendering | Publicly described | Language boundary and artifact lifecycle specified | Semantik Architect is still described as experimental |

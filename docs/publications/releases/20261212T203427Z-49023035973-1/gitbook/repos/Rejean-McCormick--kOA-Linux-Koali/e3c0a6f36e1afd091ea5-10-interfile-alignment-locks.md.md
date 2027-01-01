@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/10-interfile-alignment-locks.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: e86f2426dc136fea20375cc8c73ff78c97059c30fa7f8d09c7f9c82afa8d1b3e -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/00-governance/10-interfile-alignment-locks.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: bf95de532126c1947970a220ab3c3ff1fb21f9cacff7a7eeb25f3227885bbfe1 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -386,7 +386,6 @@ The domain prefix identifies the principal architectural area.
 | `LOCK-AI-*` | AI boundary |
 | `LOCK-SENT-*` | SenTient isolation and authority |
 | `LOCK-UCKK-*` | UCKK behavior and integrations |
-| `LOCK-ARI-*` | Ariane behavior |
 | `LOCK-COMP-*` | Component boundaries |
 | `LOCK-DATA-*` | Data authority and ownership |
 | `LOCK-GOV-*` | Resource and governance authorities |
@@ -1007,16 +1006,6 @@ renderer=lock-catalog-v1
 - `LOCK-PROFILE-002` — Profile inheritance is explicit and machine-readable.
 - `LOCK-IMPL-001` — A recipe or example is non-normative unless an active profile explicitly adopts it.
 - `LOCK-IMPL-002` — systemd, Quadlet, Wayland, and no-GNOME remain profile-scoped implementation choices.
-
-#### AI, UCKK, Ariane, and SenTient
-
-- `LOCK-AI-001` — The global baseline contains no native generative AI, classifier, summarizer, embedding model, autonomous routing model, or autonomous agent.
-- `LOCK-AI-002` — External AI outputs are candidate inputs and cannot directly mutate authoritative state.
-- `LOCK-SENT-001` — SenTient is optional, isolated, non-authoritative, and absent from the default user baseline.
-- `LOCK-MEDIATHEQUE-001` — Local kOA Mediatheque ingestion, validation, and processing are deterministic and non-AI.
-- `LOCK-MEDIATHEQUE-002` — External AI and creative-media adapters remain explicit, candidate-producing, and non-authoritative.
-- `LOCK-ARI-001` — Ariane local navigation functions without AI.
-- `LOCK-ARI-002` — Ariane external voice is optional and its failure does not disable local navigation.
 
 #### Components and data authority
 

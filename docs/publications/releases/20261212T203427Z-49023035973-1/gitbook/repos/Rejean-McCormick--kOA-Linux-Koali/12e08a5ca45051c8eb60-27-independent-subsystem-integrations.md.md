@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/27-independent-subsystem-integrations.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 56d1539f1ace408d74618df5c5b59fa5120b24967fe14f136870ff482b10d8ee -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/27-independent-subsystem-integrations.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: c436886ad7c98f288ee50f86ea5cddaf2ec44705e8d26de38531ad3c9a6c2985 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -24,7 +24,6 @@
     "08-operations/00-operating-model.md",
     "contracts/subsystems/koa-spaces.subsystem.json",
     "02-system/23-code-and-filesystem-architecture.md",
-    "contracts/subsystems/ariane.subsystem.json",
     "contracts/subsystems/koa-spaces.subsystem.json",
     "contracts/subsystems/konnaxion.subsystem.json",
     "contracts/subsystems/orgo.subsystem.json",
@@ -48,7 +47,6 @@
   "tags": [
     "integrations",
     "subsystems",
-    "ariane",
     "koa-spaces",
     "konnaxion",
     "orgo",
@@ -64,39 +62,6 @@ KOA:DOC-META:END -->
 
 This file freezes the kOA-Linux-side integration inventory for independently owned subsystems. These directories contain source pins, compatibility metadata, deployment and resource declarations, adapters, interface contributions, and boundary tests. They SHALL NOT contain the subsystem's internal application source, database migrations, complete API implementation, or authoritative internal documentation.
 
-## 2. Ariane Integration
-
-```text
-integrations/ariane/README.md
-integrations/ariane/source.lock.json
-integrations/ariane/compatibility.json
-integrations/ariane/integration.toml
-integrations/ariane/deployment.toml
-integrations/ariane/resource-envelope.toml
-integrations/ariane/health.toml
-integrations/ariane/storage.toml
-integrations/ariane/backup.toml
-integrations/ariane/degradation.toml
-integrations/ariane/adapter/pyproject.toml
-integrations/ariane/adapter/src/koa_ariane_adapter/__init__.py
-integrations/ariane/adapter/src/koa_ariane_adapter/bootstrap.py
-integrations/ariane/adapter/src/koa_ariane_adapter/client.py
-integrations/ariane/adapter/src/koa_ariane_adapter/health.py
-integrations/ariane/adapter/src/koa_ariane_adapter/capabilities.py
-integrations/ariane/adapter/src/koa_ariane_adapter/receipts.py
-integrations/ariane/adapter/src/koa_ariane_adapter/navigation.py
-integrations/ariane/adapter/src/koa_ariane_adapter/intent_bridge.py
-integrations/ariane/adapter/src/koa_ariane_adapter/voice_bridge.py
-integrations/ariane/interface/module-interface.json
-integrations/ariane/interface/sidebar.json
-integrations/ariane/interface/widgets.json
-integrations/ariane/tests/conftest.py
-integrations/ariane/tests/_support.py
-integrations/ariane/tests/test_contract.py
-integrations/ariane/tests/test_health.py
-integrations/ariane/tests/test_degradation.py
-integrations/ariane/tests/test_boundary.py
-```
 ## 3. Koali Spaces Integration
 
 ```text

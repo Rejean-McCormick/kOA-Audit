@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/19-release-and-artifact-identity.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 6219480b20ddf11d0f99b1380b7613ab32251f04786f6c17003c4b5846c2b5e5 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/19-release-and-artifact-identity.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 2f4c3b541aaa0d726322720b97b26f0646e37164bb49adbe62c2b0693c129602 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -164,7 +164,6 @@ This document applies globally to:
 - governance policy bundles and authority-related artifacts;
 - Kristal Runtime Packs and other knowledge artifacts;
 - compiled language artifacts;
-- Ariane Atlases and drivers;
 - offline bundles;
 - signed release manifests;
 - software supply-chain evidence;
@@ -284,8 +283,6 @@ It can include:
 
 - Kristal Runtime Packs;
 - compiled language artifacts;
-- Ariane Atlases;
-- Ariane driver artifacts when classified in this channel;
 - knowledge indexes or manifests when their artifact class grants lifecycle identity.
 
 The exact membership of each channel is owned by `contracts/release-channels.contract.json`.
@@ -472,7 +469,6 @@ Examples:
 - Governance Policy Runtime activates a compatible policy bundle;
 - Kristal Runtime activates a verified Runtime Pack;
 - SemantiK Architect Runtime activates a compiled language artifact;
-- Ariane Runtime activates compatible Atlas and driver artifacts.
 
 The component that downloads or transfers an artifact does not automatically own activation.
 
@@ -798,7 +794,6 @@ When rollback and forward repair both fail:
 | Kristal Runtime | Verifies and activates knowledge Runtime Packs | Does not own release-channel authority. |
 | SemantiK Architect Runtime | Verifies and activates compiled language artifacts | Does not compile normal runtime artifacts. |
 | GF Wordbench | Builds and publishes candidate language artifacts | Does not activate user runtime state. |
-| Ariane Runtime | Verifies and activates compatible Atlases and drivers | External voice does not provide artifact authority. |
 | Component runtime | Owns active state for its declared service artifacts | Cannot activate another component's authoritative runtime state directly. |
 | Resource Governor | Ensures activation and migration remain within resource envelopes | Does not grant lifecycle authority. |
 | Audit Broker | Stores classified lifecycle receipts and evidence | Does not decide activation. |
@@ -924,12 +919,6 @@ GF Wordbench publishes a compiled language artifact.
 SemantiK Architect Runtime verifies artifact identity, publisher, compatibility, schema, and tests. It preserves the active predecessor, activates the new artifact, verifies deterministic rendering, and records evidence.
 
 GF Wordbench does not write the runtime's active-state store.
-
-### 11.4 Ariane Atlas update
-
-A new Atlas supports an updated application version.
-
-The Atlas and compatible driver are verified together. If the application version or driver capability does not match, the pair remains inactive. A successful activation applies to new or explicitly migrated sessions and retains the prior compatible pair for rollback.
 
 ### 11.5 Failed service activation
 

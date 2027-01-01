@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/02-logical-architecture.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: f8162068baf2a8d7539a7b9cbddd216b84d8a456f899ec86e097fa6fdfdf1d6f -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/02-logical-architecture.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: cb71988d32a5ff3254c9260f82994c22567bf625f39bb46673ed41b27b31cd04 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -289,7 +289,6 @@ The planes below organize responsibility. They do not imply a required process b
 
 | Logical plane | Primary responsibility | Principal registered components | Baseline relationship |
 | --- | --- | --- | --- |
-| Experience and interaction | Local user navigation, deterministic commands, accessibility, optional external voice | Ariane Runtime | Local navigation belongs to applicable user profiles; voice remains optional |
 | Product and workflow | Independent product-domain state and user-directed operations | Konnaxion, Orgo | First-level domains with separate authority |
 | Knowledge and language runtime | Local Kristal runtime state plus hosted SemantiK Architect generation capability | Kristal Runtime, SemantiK Architect integrated subsystem | Kristal and Architect retain their own semantics; kOA-Linux owns only declared local platform state |
 | Media and dimension | Deterministic media ingestion, processing, storage, routing, export, backup, restore, and controlled UCKK publication | kOA Mediatheque, UCKK Publication Bridge | Native media path remains local and deterministic |
@@ -317,7 +316,6 @@ External actors and optional services
  v
 +--------------------+ +----------------------+ +-------------+
 | Experience | | Product and workflow | | Media |
-| Ariane Runtime | | Konnaxion | | kOA Mediatheque |
 | local navigation | | Orgo | | Platform |
 | optional voice | | separate authorities | | Dimension |
 +----------+---------+ +-----------+----------+ | Gateway |
@@ -357,7 +355,6 @@ The arrows represent contract-defined interaction, not direct database access.
 
 ### 4.4 Experience and interaction plane
 
-Ariane Runtime provides the local interaction layer for applicable profiles.
 
 Local navigation includes deterministic capabilities such as:
 
@@ -373,7 +370,6 @@ Local navigation remains available without external AI.
 
 The external voice path is a separate optional capability. It can add voice interaction when the approved external path is available and explicitly enabled. Its failure removes only voice-dependent behavior.
 
-Ariane does not become:
 
 - an application data owner;
 - an autonomous policy authority;
@@ -381,7 +377,6 @@ Ariane does not become:
 - a universal workflow engine;
 - a substitute for component contracts.
 
-Ariane requests operations through the responsible component interfaces.
 
 ### 4.5 Product and workflow plane
 
@@ -399,7 +394,6 @@ Each domain has:
 
 Neither domain becomes the implicit parent of every other system component.
 
-System services such as Ariane, kOA Mediatheque, Kristal, language runtime, identity, policy, resource governance, publication, and audit remain first-class architectural responsibilities.
 
 Cross-domain coordination occurs through registered interactions. One product domain does not write directly into another domain's authoritative storage.
 
@@ -679,7 +673,6 @@ Artifact classes can include:
 - governance policy bundles;
 - Kristal artifacts;
 - PGF and language runtime artifacts;
-- Ariane artifacts;
 - kOA Mediatheque and media artifacts;
 - offline bundles;
 - release sets;
@@ -736,8 +729,6 @@ A component contract declares its actual dependency class. Repeated implementati
 - **REQ-SYS-ARCH-009 — SHALL:** Konnaxion and Orgo remain independent first-level domains with separate data authority and component contracts.
 - **REQ-SYS-ARCH-010 — SHALL:** Kristal remain a transversal epistemic capability whose identity is independent of tenant workflow and interface state.
 - **REQ-SYS-ARCH-011 — SHALL NOT:** Kristal become a universal workflow engine or universal operational database.
-- **REQ-SYS-ARCH-012 — SHALL:** Ariane local navigation operate without Internet access or AI dependency in applicable user profiles.
-- **REQ-SYS-ARCH-013 — SHALL:** Ariane external voice remain an optional external capability whose unavailability does not disable local navigation.
 - **REQ-SYS-ARCH-014 — SHALL:** Native kOA Mediatheque ingestion, verification, routing, storage, export, backup, and restore remain deterministic and non-AI.
 - **REQ-SYS-ARCH-015 — SHALL:** Suno and Gamma interactions remain explicit user-triggered external adapters outside the native kOA Mediatheque pipeline.
 - **REQ-SYS-ARCH-016 — SHALL:** SenTient remain optional, isolated, non-authoritative, absent from the default user baseline, and unnecessary for offline core operation.
@@ -758,7 +749,6 @@ A component contract declares its actual dependency class. Repeated implementati
 - **REQ-SYS-ARCH-031 — SHALL NOT:** A deployment profile generalize its implementation choices, topology, or assurance controls into global architecture.
 - **REQ-SYS-ARCH-032 — SHALL:** Component contracts remain within the active system, profile, security, lifecycle, and data-authority boundaries.
 - **REQ-SYS-ARCH-033 — SHALL NOT:** A recipe, deployment example, current implementation, or historical source redefine logical architecture.
-- **REQ-SYS-ARCH-034 — SHALL:** Published runtime, service, policy, knowledge, language, Ariane, and media artifacts activate without partial authoritative state.
 - **REQ-SYS-ARCH-035 — SHALL:** A release set bind tested compatible versions across independently versioned release channels.
 - **REQ-SYS-ARCH-036 — SHALL:** A semantic change to planes, component responsibility, authority boundaries, mandatory dependencies, or interaction patterns use an accepted decision, impact report, complete validation, and atomic authority activation.
 <!-- GENERATED:REQUIREMENTS:END -->
@@ -869,7 +859,6 @@ A directory, process, service, package, container, or repository is not automati
 | Required dependency is unavailable | Apply the component's declared degradation rule | Unaffected capabilities | Dependency-bound capability |
 | Optional dependency is unavailable | Remove or disable only the optional capability | Native core and unrelated components | Optional capability |
 | External AI is unavailable | Disable the external operation | Local deterministic operation | External AI capability |
-| Ariane voice is unavailable | Disable voice interaction | Local navigation | Voice-dependent interaction |
 | kOA Mediatheque external adapter is unavailable | Reject or defer the explicit external request | Native kOA Mediatheque pipeline | External adapter output |
 | SenTient is unavailable | Omit the optional workbench | User runtime and native core | SenTient research activity |
 | Resource Governor is unavailable | Block resource-sensitive activation according to profile policy | Last valid controlled state | Unbounded new work |
@@ -914,9 +903,7 @@ The initiating component owns its request and any state inside its own domain.
 
 ### 8.2 Experience-to-domain interaction
 
-Ariane can translate deterministic local user actions into registered component requests.
 
-Ariane does not write directly to product-domain storage.
 
 The target component validates the request and owns the result.
 
@@ -1011,7 +998,6 @@ No external AI output writes directly to canonical storage.
 | `DEC-AI-001` | No native AI dependency in the global baseline; approved external AI remains optional and non-authoritative |
 | `DEC-SENT-001` | SenTient is an isolated optional research and enrichment workbench |
 | `DEC-MEDIATHEQUE-001` | Native kOA Mediatheque media behavior is deterministic and local |
-| `DEC-ARI-001` | Ariane local navigation is non-AI; external voice is optional |
 | `DEC-PROFILE-001` | Primary profiles and overlays are explicit and machine-readable |
 | `DEC-DATA-001` | Logical data ownership is mandatory and direct cross-component source writes are prohibited |
 | `DEC-GOV-001` | Resource Governor and Governance Policy Runtime are separate authorities |
@@ -1026,7 +1012,6 @@ No external AI output writes directly to canonical storage.
 | `LOCK-SENT-001` | SenTient remains optional, isolated, non-authoritative, and outside the default user baseline |
 | `LOCK-MEDIATHEQUE-001` | Native kOA Mediatheque behavior remains deterministic and non-AI |
 | `LOCK-UCKK-EXT-002` | Inbound and outbound UCKK operations remain explicit, directional, and non-synchronizing |
-| `LOCK-ARI-001` | Ariane local navigation works without AI |
 | `LOCK-ARI-002` | External voice failure does not disable local navigation |
 | `LOCK-DATA-001` | No direct write into another component's authoritative source state |
 | `LOCK-GOV-001` | Resource Governor and Governance Policy Runtime remain separate |
@@ -1048,7 +1033,6 @@ The following assumptions are invalid:
 - every installed component must always run;
 - Konnaxion or Orgo implicitly owns all system services;
 - Kristal is a workflow engine or universal database;
-- Ariane requires external AI for local navigation;
 - external voice failure disables local navigation;
 - kOA Mediatheque requires AI for native ingestion or routing;
 - Suno or Gamma can be invoked silently by background media processing;
@@ -1093,8 +1077,6 @@ This document is conformant when all applicable checks pass.
 14. Konnaxion and Orgo remain separate component and data authorities.
 15. Kristal identity remains independent of workflow and interface state.
 16. User language runtime references compiled artifacts and not build-time mutation.
-17. Ariane local navigation has no external AI dependency.
-18. Ariane voice is optional and independently degradable.
 19. Native kOA Mediatheque capabilities are deterministic and non-AI.
 20. Suno and Gamma are explicit user-triggered external adapters.
 21. SenTient is absent from the default user baseline and remains non-authoritative.
@@ -1126,7 +1108,6 @@ TEST-SYS-ARCH-005 Profile and global-scope separation
 TEST-SYS-ARCH-006 Konnaxion and Orgo authority separation
 TEST-SYS-ARCH-007 Kristal transversal identity boundary
 TEST-SYS-ARCH-008 Runtime and workbench separation
-TEST-SYS-ARCH-009 Ariane local and external capability separation
 TEST-SYS-ARCH-010 Deterministic native kOA Mediatheque behavior
 TEST-SYS-ARCH-011 SenTient optional isolation
 TEST-SYS-ARCH-012 Resource and policy authority separation
@@ -1150,7 +1131,6 @@ The test catalog and evidence registry own the executable tests and evidence def
 
 One machine runs:
 
-- Ariane Runtime;
 - Konnaxion;
 - Orgo;
 - Kristal Runtime;
@@ -1199,28 +1179,6 @@ A sovereign profile can deploy:
 
 The stronger deployment does not make its Linux, systemd, Quadlet, Wayland, or appliance-shell choices global.
 
-### 11.4 Ariane interaction
-
-A user selects an Orgo operation through keyboard navigation.
-
-Ariane invokes the registered Orgo interface.
-
-Orgo validates and performs the operation.
-
-Ariane presents the result.
-
-No external AI is involved, and Ariane does not mutate Orgo storage directly.
-
-### 11.5 Optional Ariane voice
-
-A user explicitly enables the approved external voice path.
-
-Voice input is transferred under the integration contract.
-
-A deterministic local command is produced and handled through the same registered component interface as non-voice navigation.
-
-When the external voice service is unavailable, keyboard, pointer, touch, menus, shortcuts, and accessibility controls remain available.
-
 ### 11.6 Native kOA Mediatheque and imported learning content
 
 A user creates a private local instruction set and imports a verified UCKK course package.
@@ -1247,7 +1205,6 @@ kOA Mediatheque begins a large transcode.
 
 Resource Governor limits concurrency and lowers I/O priority.
 
-Ariane, Orgo, Konnaxion, and local navigation remain responsive.
 
 Governance Policy Runtime is not involved because the event is a resource decision, not an authorization or disclosure decision.
 

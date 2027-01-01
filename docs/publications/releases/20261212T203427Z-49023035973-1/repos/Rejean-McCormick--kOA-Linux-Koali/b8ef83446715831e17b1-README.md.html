@@ -1,4 +1,4 @@
-<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · README.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · README.md</h1><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 7503165e679c4ac1</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/README.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- koa-multilingual-v6-20261129:begin --&gt;
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · README.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · README.md</h1><p>Extrait filtré / Filtered excerpt</p><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 6b115ed8cc4af9cd</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/README.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- koa-multilingual-v6-20261129:begin --&gt;
 &gt; **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
 &lt;!-- koa-multilingual-v6-20261129:end --&gt;
 
@@ -127,7 +127,6 @@ Senior architecture pattern alignment is documented in [`docs/02-system/34-archi
 │ module selector • sidebar • top bar • shared page surface       │
 ├──────────────────────────────────────────────────────────────────┤
 │                 profile-selected kOA systems                    │
-│ Ariane • Konnaxion • Orgo • Kristal • language runtimes         │
 ├──────────────────────────────────────────────────────────────────┤
 │                    internal kOA components                       │
 │ node • governance • trust • audit • resources • publication     │
@@ -164,7 +163,6 @@ It does not own:
 - privileged host operations;
 - resource admission or scheduling;
 - backup, restore, or disaster recovery;
-- the internal implementation of Ariane, Konnaxion, Orgo, SenTient, SemantiK Architect, or another contributing system.
 
 A route, menu item, alias, sidebar entry, or widget is a presentation contribution only. Every operation remains authorized and executed by the system that owns the underlying capability and state. Removing Koali Spaces removes that presentation surface without transferring or deleting the authoritative state of contributing systems.
 
@@ -256,7 +254,6 @@ UCKK is not an internal kOA-Linux component and is not required for local or off
 
 ## Independently documented systems
 
-Ariane, Koali Spaces, Konnaxion, Orgo, SenTient, and SemantiK Architect retain authority over their internal behavior. kOA boundary summaries live under [`docs/04-components/subsystems/`](docs/04-components/subsystems/), and their machine-readable boundary contracts live under [`docs/contracts/subsystems/`](docs/contracts/subsystems/). Koali Spaces is integrated only as the optional navigation and interface-composition layer; its presence does not make presentation artifacts authoritative.
 
 UCKK is handled as an external online Moodle integration rather than as a mounted local subsystem.
 

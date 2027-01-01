@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/11-high-assurance.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 365d012638c16cfee49252ce513e307d83a010c2ccf21114de5a0afdd46b65b5 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/03-profiles/11-high-assurance.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 83083ca24a762cb7f379f61879adb8e4f0f8eefc3c2eaa0cfa711b777e1bd0ec -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -569,7 +569,6 @@ Approved external AI surfaces remain:
 - ChatGPT;
 - Suno;
 - Gamma;
-- Ariane external voice.
 
 Their use depends on:
 
@@ -648,13 +647,6 @@ The deployment retains locally available identity, policy, audit, artifact, and 
 - Restricted data is unavailable unless an explicit policy, classification, and workspace contract permits it.
 - Candidate outputs require independent owning-component review.
 - SenTient has no direct access to production authoritative stores or privileged host interfaces.
-
-#### `ariane_runtime`
-
-- External voice remains optional and non-authoritative.
-- Sensitive actions require action-specific confirmation.
-- Automation stops on stale observation, ambiguity, missing authority, or failed verification.
-- Diagnostic capture is bounded and classified.
 
 #### `koa_mediatheque` and UCKK interchange
 

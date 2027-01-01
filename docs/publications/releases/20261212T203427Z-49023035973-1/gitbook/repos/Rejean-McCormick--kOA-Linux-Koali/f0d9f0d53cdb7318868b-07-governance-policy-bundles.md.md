@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/07-governance-policy-bundles.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 27ab6ebd72d3bb7403ae2697e53656148555c01b243cf81bbcda5d2cac3475b2 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/07-governance-policy-bundles.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 5e62a5f36e31f363b7a6b0bde289505d0836187c2fe7642be6d4e10d814fa691 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -314,7 +314,6 @@ Resource Governor limits compilation, verification, loading, tests, and activati
 
 ChatGPT may help a user draft candidate policy text, examples, or tests outside the authoritative lifecycle. Such material remains candidate input until deterministic compilation, registered validation, review, and acceptance.
 
-Suno, Gamma, and Ariane voice have no policy-bundle lifecycle authority.
 
 No native or external AI service compiles, merges, resolves conflicts, authorizes, activates, repairs, or validates a bundle as an authoritative operation.
 

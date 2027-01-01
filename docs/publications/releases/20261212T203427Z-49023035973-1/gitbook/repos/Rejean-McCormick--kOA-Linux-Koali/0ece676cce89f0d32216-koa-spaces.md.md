@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/subsystems/koa-spaces.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 402845024d74ac6c0d16a2939c0fefce1120fa14a88cb1c988d033deb3d03c99 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/subsystems/koa-spaces.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: a0239341beefd7972ad7bee7ff9f1ef664c77fa890927d71df7575868743aa8e -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -89,7 +89,6 @@ kOA Spaces owns:
 
 kOA Spaces does not own:
 
-- Konnaxion, Orgo, Ariane, UCKK, or other subsystem internals;
 - the kOA Mediatheque or UCKK Mediatheque;
 - course, task, media, governance, identity, or audit records;
 - authorization decisions;

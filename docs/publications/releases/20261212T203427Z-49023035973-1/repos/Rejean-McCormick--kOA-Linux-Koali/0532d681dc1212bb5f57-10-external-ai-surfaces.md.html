@@ -1,4 +1,4 @@
-<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/10-external-ai-surfaces.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/10-external-ai-surfaces.md</h1><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 e38121a58277b960</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/10-external-ai-surfaces.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/10-external-ai-surfaces.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/10-external-ai-surfaces.md</h1><p>Extrait filtré / Filtered excerpt</p><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 d9f0f50255f364bb</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/10-external-ai-surfaces.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
 {
   &quot;doc_id&quot;: &quot;DOC-SYS-010&quot;,
   &quot;document_class&quot;: &quot;normative_markdown&quot;,
@@ -11,7 +11,6 @@
   &quot;canonical_refs&quot;: [
     &quot;contracts/system.contract.json#/ai_boundary&quot;,
     &quot;contracts/system.contract.json#/sentient_boundary&quot;,
-    &quot;contracts/system.contract.json#/ariane&quot;,
     &quot;contracts/system.contract.json#/koa_mediatheque&quot;,
     &quot;contracts/system.contract.json#/external_integrations&quot;,
     &quot;contracts/integration-types.contract.json&quot;,
@@ -83,7 +82,6 @@
     &quot;chatgpt&quot;,
     &quot;suno&quot;,
     &quot;gamma&quot;,
-    &quot;ariane-voice&quot;,
     &quot;candidate-input&quot;,
     &quot;provenance&quot;,
     &quot;offline-degradation&quot;
@@ -99,7 +97,6 @@ This document defines how kOA may use approved external AI-adjacent services wit
 
 The global baseline remains deterministic and contains no native generative AI, classifier, summarizer, embedding model, autonomous routing model, autonomous agent, AI-generated category system, or AI-based ingestion decision. External services are optional, explicit, capability-scoped, removable surfaces whose outputs remain candidate inputs until accepted by an owning component.
 
-This document governs ChatGPT, Suno, Gamma, and the approved Ariane voice adapter. It defines activation, data transfer, authority boundaries, controlled import, provenance, failure behavior, offline behavior, removal behavior, and local acceptance.
 
 ## 2. Scope
 
@@ -128,18 +125,15 @@ SenTient remains a separate optional, isolated, non-authoritative research and e
 | --- | --- |
 | `contracts/system.contract.json#/ai_boundary` | Native AI prohibition, approved external surfaces, and candidate-input rule |
 | `contracts/system.contract.json#/sentient_boundary` | SenTient separation from the global baseline |
-| `contracts/system.contract.json#/ariane` | Local navigation and optional external voice behavior |
 | `contracts/system.contract.json#/koa_mediatheque` | Deterministic native kOA Mediatheque pipeline and external media-adapter workflow |
 | `contracts/system.contract.json#/external_integrations` | Global external-integration requirements |
 | `contracts/integration-types.contract.json#/policy` | Explicit allowlist, default authority, activation, transfer, and removal rules |
 | `contracts/integrations/chatgpt.integration.json` | ChatGPT classification, capability scope, transfer, authority, provenance, failure, and removal |
 | `contracts/integration-types.contract.json#/integrations/suno` | Suno classification, controlled media workflow, authority, provenance, failure, and removal |
 | `contracts/integration-types.contract.json#/integrations/gamma` | Gamma classification, controlled presentation workflow, authority, provenance, failure, and removal |
-| `contracts/integration-types.contract.json#/integrations/ariane_voice_adapter` | Voice-session activation, candidate intent, local validation, failure, and removal |
 | `generated/profile-catalog.json#/external_integrations` | Profile-level availability and default enablement |
 | `generated/component-catalog.json` | Owning component identity and authoritative data ownership |
 | `generated/requirements-index.json` | Exact normative statements projected in Section 5 |
-| `generated/assertion-index.json` | Cross-file AI, kOA Mediatheque, Ariane, data, profile, and lifecycle invariants |
 | `generated/traceability.json` | Links among decisions, requirements, locks, components, profiles, tests, and evidence |
 | `generated/test-catalog.json` | Registered conformance tests |
 | `generated/evidence-catalog.json` | Registered evidence supporting conformance claims |
@@ -173,7 +167,6 @@ The external service owns only remote processing. It does not own kOA data, poli
 | `chatgpt` | `external_ai_assistance` | `non_authoritative_candidate_source` | user requested assistance, candidate text generation, candidate structured output, candidate analysis | The requested external assistance operation is unavailable; unrelated local capabilities remain operational. |
 | `suno` | `external_media_generation` | `non_authoritative_candidate_source` | user requested audio generation, user requested music generation, candidate media artifact return | External media generation is unavailable; deterministic local kOA Mediatheque operations remain operational. |
 | `gamma` | `external_presentation_generation` | `non_authoritative_candidate_source` | user requested presentation generation, candidate presentation artifact return | External presentation generation is unavailable; unrelated local capabilities remain operational. |
-| `ariane_voice_adapter` | `external_voice_capability` | `non_authoritative_candidate_command_source` | voice input processing, candidate navigation intent return | Voice controls are unavailable; Ariane local keyboard, pointer, touch, menu, shortcut, and accessibility navigation remain operational. |
 
 The allowlist is closed. A new provider or capability requires an accepted owner decision, a registered integration object, applicable profile rules, requirements, locks, tests, evidence, and activation through the authority registry.
 
@@ -244,22 +237,6 @@ They shall not be triggered by native ingestion, indexing, classification, routi
 
 Generated media or presentation artifacts remain candidate artifacts until admitted by an owning component.
 
-### 4.6 Ariane external voice responsibility
-
-Ariane external voice is an optional input surface. The external adapter returns a candidate navigation intent.
-
-The Ariane Runtime retains authority to:
-
-- validate the candidate against the active deterministic command set;
-- reject unknown intent;
-- reject ambiguous intent;
-- request explicit confirmation;
-- execute only profile-enabled local commands.
-
-The external adapter cannot execute commands directly.
-
-Local Ariane navigation remains independent of the external voice adapter.
-
 ### 4.7 SenTient separation
 
 SenTient is not part of the four-surface external AI allowlist.
@@ -278,7 +255,6 @@ SenTient output uses controlled import and component acceptance, but its lifecyc
 ## 5. Applicable Normative Requirements
 
 &lt;!-- GENERATED:REQUIREMENTS:BEGIN ids=REQ-SYS-EXTAI-001,REQ-SYS-EXTAI-002,REQ-SYS-EXTAI-003,REQ-SYS-EXTAI-004,REQ-SYS-EXTAI-005,REQ-SYS-EXTAI-006,REQ-SYS-EXTAI-007,REQ-SYS-EXTAI-008,REQ-SYS-EXTAI-009,REQ-SYS-EXTAI-010,REQ-SYS-EXTAI-011,REQ-SYS-EXTAI-012,REQ-SYS-EXTAI-013,REQ-SYS-EXTAI-014,REQ-SYS-EXTAI-015,REQ-SYS-EXTAI-016,REQ-SYS-EXTAI-017,REQ-SYS-EXTAI-018,REQ-SYS-EXTAI-019,REQ-SYS-EXTAI-020 --&gt;
-- **REQ-SYS-EXTAI-001 — SHALL:** The active external AI allowlist shall contain only ChatGPT, Suno, Gamma, and the approved Ariane voice adapter.
 - **REQ-SYS-EXTAI-002 — SHALL NOT:** An unregistered AI, media-generation, presentation-generation, voice, classification, summarization, embedding, routing, or agent service shall not be invoked by an active kOA workflow.
 - **REQ-SYS-EXTAI-003 — SHALL:** Every external AI operation shall be explicitly initiated by a user for one declared capability.
 - **REQ-SYS-EXTAI-004 — SHALL:** The system shall disclose the data selected for transfer before an external operation begins.
@@ -290,9 +266,6 @@ SenTient output uses controlled import and component acceptance, but its lifecyc
 - **REQ-SYS-EXTAI-010 — SHALL:** External outputs used in authoritative or published work shall carry provenance sufficient to identify the integration, operation, actor or session, owning component, and accepted output.
 - **REQ-SYS-EXTAI-011 — SHALL NOT:** Suno or Gamma shall not be invoked automatically by ingestion, indexing, classification, tagging, routing, synchronization, or background enrichment.
 - **REQ-SYS-EXTAI-012 — SHALL:** Suno and Gamma workflows shall use controlled export, external processing, controlled re-import, provenance, user approval, and optional publication.
-- **REQ-SYS-EXTAI-013 — SHALL:** Ariane external voice output shall be treated as a candidate navigation intent and shall pass local deterministic command validation before execution.
-- **REQ-SYS-EXTAI-014 — SHALL:** Ambiguous or unrecognized Ariane voice intent shall be rejected or shall require explicit user confirmation before any side effect.
-- **REQ-SYS-EXTAI-015 — SHALL:** Loss or removal of the Ariane voice adapter shall leave local keyboard, pointer, touch, menu, shortcut, accessibility, and deterministic-command navigation operational.
 - **REQ-SYS-EXTAI-016 — SHALL:** Loss or removal of ChatGPT, Suno, or Gamma shall affect only the requested external capability and shall not disable unrelated local authority.
 - **REQ-SYS-EXTAI-017 — SHALL NOT:** The system shall not silently substitute another provider, local model, or native AI capability when an approved external surface is unavailable.
 - **REQ-SYS-EXTAI-018 — SHALL:** External operations shall fail without authoritative mutation when transfer, provider processing, validation, import, or acceptance fails.
@@ -355,19 +328,6 @@ Cancellation or failure before acceptance produces no authoritative mutation.
 9. The user approves or rejects the artifact.
 10. Optional publication uses the Publication Gateway and applicable publication contracts.
 
-### 6.5 Ariane external voice workflow
-
-1. The user starts an explicit voice session.
-2. The interface discloses the audio and admitted session context.
-3. The adapter sends only the active voice-session data.
-4. The adapter returns a candidate navigation intent.
-5. Ariane maps the candidate to the deterministic profile-enabled command set.
-6. Ariane rejects unknown or prohibited commands.
-7. Ariane requests confirmation for ambiguous or consequential commands when required.
-8. Ariane executes the locally validated command.
-9. A receipt is produced for critical transitions.
-10. The voice session ends without continuous background listening.
-
 ### 6.6 Removal or disablement
 
 1. Disable new operations for the integration.
@@ -394,8 +354,6 @@ Cancellation or failure before acceptance produces no authoritative mutation.
 | Provenance incomplete | Block authoritative use or publication | Candidate artifact may remain quarantined | Provenance omission |
 | User rejects output | Discard or retain only as non-authoritative candidate according to policy | Existing authoritative state | Automatic acceptance |
 | Suno or Gamma returns partial artifact | Reject or quarantine the candidate | Existing media or presentation state | Partial authoritative import |
-| Ariane intent ambiguous | Reject or request explicit confirmation | Local navigation | Guessed execution |
-| Ariane voice unavailable | Disable voice only | Keyboard, pointer, touch, menus, shortcuts, accessibility, local commands | Local-navigation shutdown |
 | ChatGPT unavailable | Disable requested assistance | Local editing and authoritative workflows | Native AI substitution |
 | Adapter removed | Remove provider capability | Previously accepted local outputs and provenance | Core-system failure |
 | External output conflicts with local policy | Reject or route to governed review | Existing local authority | Provider precedence |
@@ -410,7 +368,6 @@ A failure in an external surface never grants broader authority than a successfu
 | Candidate text assistance | User-facing component or user | ChatGPT | Requesting owning component | ChatGPT returns candidate content only |
 | Candidate media generation | User through kOA Mediatheque or another approved workflow | Suno | kOA Mediatheque or another registered owning component | Suno does not decide ingestion, routing, tagging, or publication |
 | Candidate presentation generation | User through an approved workflow | Gamma | Requesting owning component | Gamma does not activate, publish, or own the accepted artifact |
-| Candidate voice intent | Ariane voice session | Ariane voice adapter | Ariane Runtime | Adapter cannot execute local commands |
 | Controlled export | Owning component | Approved surface | Owning component | Export does not transfer ownership |
 | Controlled re-import | Approved surface | Integration adapter | Owning component | Import remains subject to local validation |
 | Provenance recording | Owning component or adapter | Evidence subsystem | Evidence owner | Provenance does not grant acceptance |
@@ -430,7 +387,6 @@ Direct provider-to-database, provider-to-publication, provider-to-privilege, pro
 | `DEC-AI-001` | Native AI is excluded from the global baseline; only registered external surfaces are permitted. |
 | `DEC-SENT-001` | SenTient is an isolated optional workbench rather than a native or external baseline AI authority. |
 | `DEC-MEDIATHEQUE-001` | Native kOA Mediatheque processing is deterministic; Suno and Gamma are explicit user-triggered adapters. |
-| `DEC-ARI-001` | Ariane local navigation is non-AI; external voice is optional and locally validated. |
 | `DEC-PROFILE-001` | External-surface availability is profile-scoped and does not imply universal enablement. |
 | `DEC-DATA-001` | External services and adapters cannot write directly to component authoritative stores. |
 
@@ -444,7 +400,6 @@ Direct provider-to-database, provider-to-publication, provider-to-privilege, pro
 - ChatGPT output is an owner decision.
 - Suno or Gamma may be triggered by ingestion or indexing.
 - Generation approval implies publication approval.
-- Ariane voice intent may bypass local deterministic validation.
 - Voice unavailability disables local navigation.
 - An unavailable provider may be replaced silently by another provider or local model.
 - A removed integration invalidates accepted local outputs automatically.
@@ -459,7 +414,6 @@ Direct provider-to-database, provider-to-publication, provider-to-privilege, pro
 
 1. The metadata block parses as JSON and declares `DOC-SYS-010`, `active`, `en`, system layer, and global scope.
 2. All eleven required sections exist in numerical order.
-3. The approved-surface table contains exactly `chatgpt`, `suno`, `gamma`, and `ariane_voice_adapter`.
 4. Every table classification, authority class, capability scope, and unavailable behavior matches `contracts/integration-types.contract.json`.
 5. Every decision ID is accepted in `generated/decision-index.json`.
 6. Every requirement ID appears exactly once in `generated/requirements-index.json`.
@@ -473,9 +427,6 @@ Direct provider-to-database, provider-to-publication, provider-to-privilege, pro
 14. `TEST-SYS-EXTAI-007` verifies required provenance for accepted authoritative or published use.
 15. `TEST-SYS-EXTAI-008` verifies that Suno and Gamma cannot be triggered by ingestion, indexing, classification, tagging, routing, synchronization, or background enrichment.
 16. `TEST-SYS-EXTAI-009` verifies the controlled Suno and Gamma export, re-import, provenance, approval, and publication sequence.
-17. `TEST-SYS-EXTAI-010` verifies Ariane candidate-intent handling and local deterministic command validation.
-18. `TEST-SYS-EXTAI-011` verifies ambiguous and unrecognized Ariane intent rejection.
-19. `TEST-SYS-EXTAI-012` verifies that loss of external voice preserves local Ariane navigation.
 20. `TEST-SYS-EXTAI-013` verifies capability-scoped failure for ChatGPT, Suno, and Gamma.
 21. `TEST-SYS-EXTAI-014` verifies absence of silent provider or local-model substitution.
 22. `TEST-SYS-EXTAI-015` verifies disablement and removal without core failure.
@@ -495,7 +446,6 @@ These criteria define required validation. They do not claim that implementation
 
 &gt; **Non-normative example:** Gamma returns a presentation draft. The draft is imported into a component workspace and may be edited locally. Publication remains a separate request through the Publication Gateway.
 
-&gt; **Non-normative example:** The Ariane voice adapter returns an intent resembling a privileged operation. Ariane cannot execute it directly. The local command validator rejects it or routes it through the applicable policy and privilege workflow.
 
 &gt; **Non-normative example:** Internet connectivity disappears during a voice session. Voice becomes unavailable, but keyboard, pointer, touch, menu, shortcut, accessibility, and deterministic local commands continue.
 

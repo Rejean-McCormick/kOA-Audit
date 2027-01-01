@@ -1,4 +1,4 @@
-<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/19-release-and-artifact-identity.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/19-release-and-artifact-identity.md</h1><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 6219480b20ddf11d</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/19-release-and-artifact-identity.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
+<!doctype html><html lang='fr'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/19-release-and-artifact-identity.md</title><style>body{font:16px system-ui;max-width:1000px;margin:auto;padding:25px;background:#f4f8f6;color:#173733}}a{color:#1e6864}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d4e3dd;border-radius:12px;padding:22px;line-height:1.6}small{color:#596c68}.meta{margin:14px 0 25px}</style></head><body><p><a href='../../../../index.html'>← Publications</a></p><h1>Rejean-McCormick/kOA-Linux-Koali · docs/02-system/19-release-and-artifact-identity.md</h1><p>Extrait filtré / Filtered excerpt</p><p class='meta'><small>Rejean-McCormick/kOA-Linux-Koali · 04be371aa599 · SHA-256 2f4c3b541aaa0d72</small><br><a href='https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/19-release-and-artifact-identity.md' rel='noopener noreferrer'>Source GitHub / GitHub source</a></p><pre>&lt;!-- KOA:DOC-META:BEGIN GENERATED
 {
   &quot;doc_id&quot;: &quot;DOC-SYS-019&quot;,
   &quot;document_class&quot;: &quot;normative_markdown&quot;,
@@ -162,7 +162,6 @@ This document applies globally to:
 - governance policy bundles and authority-related artifacts;
 - Kristal Runtime Packs and other knowledge artifacts;
 - compiled language artifacts;
-- Ariane Atlases and drivers;
 - offline bundles;
 - signed release manifests;
 - software supply-chain evidence;
@@ -282,8 +281,6 @@ It can include:
 
 - Kristal Runtime Packs;
 - compiled language artifacts;
-- Ariane Atlases;
-- Ariane driver artifacts when classified in this channel;
 - knowledge indexes or manifests when their artifact class grants lifecycle identity.
 
 The exact membership of each channel is owned by `contracts/release-channels.contract.json`.
@@ -470,7 +467,6 @@ Examples:
 - Governance Policy Runtime activates a compatible policy bundle;
 - Kristal Runtime activates a verified Runtime Pack;
 - SemantiK Architect Runtime activates a compiled language artifact;
-- Ariane Runtime activates compatible Atlas and driver artifacts.
 
 The component that downloads or transfers an artifact does not automatically own activation.
 
@@ -796,7 +792,6 @@ When rollback and forward repair both fail:
 | Kristal Runtime | Verifies and activates knowledge Runtime Packs | Does not own release-channel authority. |
 | SemantiK Architect Runtime | Verifies and activates compiled language artifacts | Does not compile normal runtime artifacts. |
 | GF Wordbench | Builds and publishes candidate language artifacts | Does not activate user runtime state. |
-| Ariane Runtime | Verifies and activates compatible Atlases and drivers | External voice does not provide artifact authority. |
 | Component runtime | Owns active state for its declared service artifacts | Cannot activate another component&#x27;s authoritative runtime state directly. |
 | Resource Governor | Ensures activation and migration remain within resource envelopes | Does not grant lifecycle authority. |
 | Audit Broker | Stores classified lifecycle receipts and evidence | Does not decide activation. |
@@ -922,12 +917,6 @@ GF Wordbench publishes a compiled language artifact.
 SemantiK Architect Runtime verifies artifact identity, publisher, compatibility, schema, and tests. It preserves the active predecessor, activates the new artifact, verifies deterministic rendering, and records evidence.
 
 GF Wordbench does not write the runtime&#x27;s active-state store.
-
-### 11.4 Ariane Atlas update
-
-A new Atlas supports an updated application version.
-
-The Atlas and compatible driver are verified together. If the application version or driver capability does not match, the pair remains inactive. A successful activation applies to new or explicitly migrated sessions and retains the prior compatible pair for rollback.
 
 ### 11.5 Failed service activation
 

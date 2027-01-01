@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/00-artifact-model.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 6b75b83ad2e103d25bb8217bbfae69843570b371d7ec5823b076ec177e316440 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/00-artifact-model.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: bb407b14bb92f69450be5b499bb9b527b00d5380404da2f268a315477804e807 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -134,7 +134,6 @@ The artifact model provides a common lifecycle for:
 - Atlases;
 - language runtime packs;
 - approved knowledge packages;
-- Ariane runtime material;
 - kOA Mediatheque packages, optional outbound UCKK publication packages, and inbound UCKK learning packages for quarantine and explicit local acceptance;
 - offline bundles;
 - release manifests;

@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/08-offline-behavior.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: b07a473cf257377201b4f1d5583ef074e93fb4ade72adda6b6a62acf5d2c5243 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/08-offline-behavior.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: d9e22ff1ddf867caa7fc21a835321c019797a2e61ca00f44a27a293a3daa9adc -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -125,7 +125,6 @@ This document applies to:
 - local services and component runtimes;
 - local data stores, queues, caches, indexes, and artifact stores;
 - local authentication and trust evaluation;
-- Ariane guidance and automation;
 - kOA Mediatheque ingestion, storage, versioning, and deterministic media processing;
 - Kristal and language runtime consumption of installed artifacts;
 - local Orgo and Konnaxion capabilities;
@@ -169,7 +168,6 @@ A capability is not native merely because:
 - a previous result has been cached;
 - an external AI response is shown in a local workflow.
 
-ChatGPT, Suno, Gamma, and the external voice-understanding path used by Ariane are optional external surfaces. Their unavailability does not make the native system unavailable.
 
 ### 2.4 Profile-specific strengthening
 
@@ -272,7 +270,6 @@ The following table describes the system-level offline envelope. Exact implement
 | GF tooling / GF Wordbench | Operates only when the selected Architect development profile, local toolchain, sources, and dependencies are available. | It is optional and not required for every normal user-mode runtime. |
 | kOA Mediatheque | Continues local media storage, identity, versioning, provenance, visibility enforcement, collections, and deterministic local processing supported by installed tools. | It does not infer categories, summarize content, select publication channels, or invoke external AI automatically. |
 | UCKK publication queue | Can preserve an explicitly requested publication draft and selected source references locally. | No external delivery occurs offline; authorization must be revalidated before bridge transport. |
-| Ariane Runtime | Continues Atlas-based observation, structured-goal selection, guidance, approved local automation, action verification, and local receipts. | External voice understanding is unavailable when its external path is unavailable. |
 | Governance Policy Runtime | Continues local authorization and disclosure evaluation only when the active profile deploys it with the required local policy artifacts. | If required policy authority cannot be evaluated, affected governed operations remain blocked. |
 | Publication Gateway | Continues local validation and preparation of publication requests where local authority is sufficient. | Delivery to an unavailable external target does not complete; queued requests require revalidation before release. |
 | Audit Broker | Continues local structured event capture and protected evidence handling. | It does not require disclosure of complete private content. |
@@ -282,7 +279,6 @@ The following table describes the system-level offline envelope. Exact implement
 | ChatGPT | Unavailable as an external surface when its service or route is unavailable. | No local substitute is inferred. |
 | Suno | Unavailable as an external surface when its service or route is unavailable. | No native media generation is implied. |
 | Gamma | Unavailable as an external surface when its service or route is unavailable. | No native presentation generation is implied. |
-| Ariane external voice path | Voice input is disabled or shown unavailable. | Structured local Ariane operation remains available. |
 
 ### 4.4 Local authoritative data
 
@@ -321,24 +317,6 @@ Offline behavior therefore does not include:
 
 A user can continue a workflow manually by entering selected information, choosing a category, selecting an action, or importing an externally produced result after review. Manual continuation does not make the external system native.
 
-### 4.6 Ariane offline behavior
-
-Ariane separates structured navigation from optional voice input.
-
-Offline Ariane can use:
-
-- predefined goals;
-- local structured commands;
-- Atlas routes;
-- operator-selected actions;
-- step-by-step guidance;
-- locally authorized automation;
-- local observation and verification;
-- local safety policy;
-- local receipts.
-
-The external voice path converts speech into a candidate structured command. It does not own the Atlas, authorize actions, or execute interface operations directly. When unavailable, the voice control is disabled without disabling local Ariane navigation.
-
 ### 4.7 kOA Mediatheque and offline learning behavior
 
 The kOA Mediatheque remains user-directed, private by default, and deterministic offline.
@@ -370,7 +348,6 @@ Offline operation relies on activated local artifacts such as:
 - Kristal artifacts;
 - compiled PGF;
 - language runtime packs;
-- Ariane Atlases and Runtime Packs;
 - kOA Mediatheque processing tools;
 - verified UCKK-derived course and learning-path packages accepted for local use;
 - profile contracts;
@@ -458,9 +435,6 @@ A queued request records historical user intent. It is not permanent authorizati
 - **REQ-OFFLINE-004 — SHALL:** Offline capability evaluation use the exact unavailable dependency rather than treating all connectivity loss as global system failure.
 - **REQ-OFFLINE-005 — SHALL:** A capability remain available offline only when all dependencies required for that capability are locally satisfied and valid.
 - **REQ-OFFLINE-006 — SHALL:** A governed operation remain blocked when required identity, trust, consent, policy, time, freshness, decision, exception, or evidence cannot be verified.
-- **REQ-OFFLINE-007 — SHALL NOT:** kOA infer or activate a local AI substitute when ChatGPT, Suno, Gamma, the Ariane external voice path, or another external AI surface is unavailable.
-- **REQ-OFFLINE-008 — SHALL:** Ariane retain structured local guidance and authorized automation independently from external voice availability.
-- **REQ-OFFLINE-009 — SHALL NOT:** The Ariane external voice path authorize actions, execute interface operations directly, replace the Atlas, or disable structured local navigation when unavailable.
 - **REQ-OFFLINE-010 — SHALL:** kOA Mediatheque retain local user-directed ingestion, identity, versioning, provenance, visibility enforcement, and deterministic processing supported by installed artifacts.
 - **REQ-OFFLINE-011 — SHALL NOT:** kOA Mediatheque infer categories, summarize content, select channels, choose visibility, publish material, or invoke an external AI surface automatically during offline operation.
 - **REQ-OFFLINE-012 — SHALL:** SenTient remain optional, isolated, on demand, and non-authoritative, and its absence shall not remove a native baseline capability.
@@ -527,7 +501,6 @@ During steady offline operation:
 4. Resource Governor protects interactive and critical local work.
 5. kOA Mediatheque background derivatives can be delayed without blocking ingestion or local access.
 6. SenTient remains stopped unless an allowed local profile explicitly activates it.
-7. Ariane uses structured local input and local Atlas execution.
 8. Backup, restore preparation, evidence capture, and diagnostics remain local.
 9. Time and trust uncertainty are surfaced to affected authority checks.
 10. No unavailable external capability is silently replaced by inferred behavior.
@@ -618,8 +591,6 @@ Offline recovery:
 | ChatGPT unavailable | Manual local workflow remains available. | ChatGPT-dependent external step | Integration-state record |
 | Suno unavailable | Local kOA Mediatheque media management remains available. | Suno-dependent external generation step | Integration-state record |
 | Gamma unavailable | Local content and presentation artifacts remain available. | Gamma-dependent external generation step | Integration-state record |
-| Ariane voice path unavailable | Structured goals, commands, guidance, and approved automation remain available. | Voice input | Voice-path state record |
-| Atlas unavailable or incompatible | Ariane stops affected navigation safely. | Guidance or automation requiring that Atlas | Atlas validation result |
 | Governance policy unavailable where required | Previously permitted read-only local access can continue only when active policy allows it. | New governed authorization, disclosure, publication, or privilege decision | Policy-runtime record |
 | Trust status is stale | Low-risk local behavior can continue only when policy explicitly permits it. | Operations requiring fresh trust status | Trust-decision record |
 | Clock confidence insufficient | Non-time-sensitive local work continues. | Time-sensitive authority and expiration decisions | Clock-confidence record |
@@ -687,12 +658,6 @@ For `import_from_uckk`, an already complete transferred package may be validated
 
 No reconnect operation silently synchronizes the two Mediatheques. Remote changes become candidates for explicit comparison and import.
 
-### 8.4 Ariane and application components
-
-Ariane uses local Atlases, component-visible state, declared actions, safety policy, and driver capabilities.
-
-Ariane does not mutate another component’s authoritative data through hidden database access. It interacts through the supported user interface or declared component contract and verifies the observable result.
-
 ### 8.5 Identity, trust, and time
 
 Components request identity and trust decisions through declared interfaces. They do not create their own broader fallback authority when a central or profile-required trust source is unavailable.
@@ -749,8 +714,6 @@ The following assumptions are prohibited:
 5. The native baseline includes an unspecified local AI.
 6. SenTient replaces unavailable external AI.
 7. SenTient is required for normal user operation.
-8. Voice availability defines Ariane availability.
-9. Ariane requires Internet for structured local navigation.
 10. kOA Mediatheque requires AI to classify, summarize, or publish content.
 11. A thumbnail or transcode is AI analysis.
 12. Ingestion implies publication permission.
@@ -792,7 +755,6 @@ This document is conformant when all of the following checks pass:
 9. Normative keywords appear only inside the generated requirement block.
 10. The native baseline can initialize without Internet and without external AI.
 11. Loss of each optional external provider affects only its dependent capabilities.
-12. Ariane structured local navigation remains available when external voice is unavailable.
 13. kOA Mediatheque local ingestion and deterministic processing do not invoke AI or publish automatically.
 14. SenTient remains optional, isolated, on demand, and non-authoritative.
 15. Resource Governor remains deterministic and separate from Governance Policy Runtime.
@@ -817,15 +779,10 @@ This document is conformant when all of the following checks pass:
 
 ### 11.1 Internet outage during normal user work
 
-The Internet route fails while a user manages local Orgo tasks, reads installed Kristal content, organizes kOA Mediatheque media, and uses Ariane guidance. Those local capabilities continue. ChatGPT controls and Ariane voice input show unavailable. No global system-failure state is reported.
 
 ### 11.2 Offline kOA Mediatheque ingestion
 
 A user imports a video into the kOA Mediatheque, selects local metadata and visibility, and confirms ingestion. The Mediatheque verifies the file, creates the initial version, stores provenance, and schedules a deterministic preview. It does not summarize the video, select a publication channel, or send it to an external service.
-
-### 11.3 Ariane without voice
-
-The external voice provider is unavailable. The user selects a predefined goal in Ariane. Ariane loads the local Atlas, presents a route, requests confirmation for a sensitive action, executes an approved local interaction, and verifies the result.
 
 ### 11.4 Queued publication and offline course import
 
@@ -839,7 +796,6 @@ A local credential is present, but the requested high-impact operation requires 
 
 ### 11.6 Optional SenTient task
 
-A user requests an isolated SenTient task on a profile that supports it. The workbench cannot start because its local dependencies are missing. The task fails locally without affecting Orgo, Kristal, Konnaxion, kOA Mediatheque, Ariane, the language runtime, or Resource Governor.
 
 ### 11.7 Reconnection conflict
 
@@ -855,7 +811,6 @@ Remote support is unavailable during a local incident. The operator still runs l
 
 ### 11.10 Resource pressure while offline
 
-kOA Mediatheque preview generation and a developer build create storage and CPU pressure. Resource Governor delays the preview job and lowers build resources while preserving local writes and Ariane responsiveness. It does not decide whether either operation is authorized.
 
 ## Offline Presentation Behavior
 

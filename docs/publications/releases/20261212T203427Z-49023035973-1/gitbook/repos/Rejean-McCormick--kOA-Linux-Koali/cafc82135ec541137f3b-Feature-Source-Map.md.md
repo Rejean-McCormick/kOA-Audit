@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Feature-Source-Map | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: f48c02bd41eed9704122c873a18ba2af69e2600b6e0aa2868901edeb6cfe837b -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Feature-Source-Map | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: d9fd03bf8f655d01a1b850cd21c815191485de10eff39dd5e0b91d7bb420dc2d -->
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
 
@@ -17,7 +17,6 @@
 | Cultural memory and creator networks | Kreative / Konservation / Kontact | local storage, rights enforcement, privacy, backup, and publication controls |
 | Organizational execution | Orgo | isolation, local databases and queues, identity, availability, recovery |
 | Multilingual realization | SemantiK Architect | activate verified language artifacts and bound runtime resources |
-| Assisted navigation | Ariane | host local navigation, authorize actions separately, bound external voice/AI |
 | Local media authority | kOA Mediatheque | complete internal ownership |
 | External learning distribution | UCKK | explicit, optional publication/import integration only |
 | Policy and rights enforcement | Governance Policy Runtime | complete internal ownership |

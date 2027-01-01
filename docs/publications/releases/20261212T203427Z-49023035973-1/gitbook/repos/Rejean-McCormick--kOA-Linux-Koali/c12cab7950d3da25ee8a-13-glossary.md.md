@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/13-glossary.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 20ec87047ef1960813132d19774b2985b7aab29004b1410a436776c158896b0a -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/13-glossary.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 20b89b054f354377a3292b77f4e7b87745e4d9c679e7e32033df5db0dc8e28be -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -144,7 +144,6 @@ integrated subsystem
 
 ### subsystem
 
-A coherent system boundary viewed from a containing/hosting scope. `kOA Spaces` is a native optional kOA-Linux subsystem. Konnaxion, Orgo, SemantiK Architect, Ariane, and SenTient can also be represented by subsystem contracts from the kOA-Linux host scope while retaining their own internal authority.
 
 ### component
 

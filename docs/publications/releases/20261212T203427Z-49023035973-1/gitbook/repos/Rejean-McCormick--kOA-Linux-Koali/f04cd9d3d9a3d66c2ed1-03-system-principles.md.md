@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/03-system-principles.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 5c021bd12288e7334eb4f1ffe169944d387b9cbe92d313b2a569c8f5bbec4f04 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/03-system-principles.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 9b73b1bfeef9775cfa200ca8089773e382860c72e2b79ee137e05202670c7ad2 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -317,7 +317,6 @@ A failed activation preserves the previous valid authoritative state.
 | --- | --- | --- | --- | --- |
 | Missing, ambiguous, or incompatible authority | Block the affected operation and report the unresolved authority source. | Previously valid state and unrelated capabilities | Requested mutation or transition | Validation failure or decision receipt |
 | External integration unavailable | Mark only the external capability unavailable. | Local operation, local navigation, and authoritative stores | External request and automatic substitution | Integration failure record |
-| Ariane voice adapter unavailable | Disable voice interaction without changing local command authority. | Keyboard, pointer, touch, menus, accessibility controls, and local shortcuts | External voice capability | Capability-status evidence |
 | Resource pressure | Defer background work, reduce concurrency, and stop task-activated heavy services. | Authoritative data integrity and core control | Excess concurrency and nonessential heavy work | Resource-governance metrics |
 | Component failure | Isolate the failed component and preserve other component boundaries. | Unaffected component authority | Cross-boundary repair or direct database mutation | Component health and incident evidence |
 | Contract or schema incompatibility | Block import, activation, or communication using the incompatible object. | Existing valid state | Candidate incompatible state | Contract-validation report |
@@ -415,7 +414,6 @@ These criteria define required validation. They do not claim that the tests have
 
 > **Non-normative example:** This example illustrates one valid implementation or scenario. It does not redefine the canonical contract.
 
-A user profile loses Internet access while editing local data. Local storage, deterministic Ariane navigation, compiled language artifacts, and local kOA Mediatheque operations continue within the profile's offline envelope. ChatGPT, Suno, Gamma, and external Ariane voice become unavailable. The system does not substitute an unregistered provider.
 
 > **Non-normative example:** This example illustrates one valid implementation or scenario. It does not redefine the canonical contract.
 

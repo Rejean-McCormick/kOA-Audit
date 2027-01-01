@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/32-installed-runtime-filesystem.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 89b4b81a3be1737d457a5df79b62d1c6120141f1a09a97aa320f8f58edae2e40 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/32-installed-runtime-filesystem.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 7377c1b60e90f137fc1fe0543be9f6997b274a978b1b125d555908d842b891c0 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -144,7 +144,6 @@ This document freezes the installed path classes and fixed control files for kOA
 /etc/koa/components/kristal-runtime/config.toml
 /etc/koa/components/publication-gateway/config.toml
 /etc/koa/components/resource-governor/config.toml
-/etc/koa/integrations/ariane/config.toml
 /etc/koa/integrations/koa-spaces/config.toml
 /etc/koa/integrations/konnaxion/config.toml
 /etc/koa/integrations/orgo/config.toml
@@ -183,7 +182,6 @@ This document freezes the installed path classes and fixed control files for kOA
 /var/lib/koa/publication-gateway/
 /var/lib/koa/kristal/
 /var/lib/koa/mediatheque/
-/var/lib/koa/ariane/
 /var/lib/koa/integrations/koa-spaces/
 /var/lib/koa/konnaxion/
 /var/lib/koa/orgo/

@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Naming-and-Scope | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 08767e517e6105a3333707ff48fca609bbee56d8098d0f5470e90f24f9fa6263 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Naming-and-Scope | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 730c84ca9ab24f4933ce5f88e680edb5093425041e4416ef1e2a844b358267cf -->
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
 
@@ -22,7 +22,6 @@ The sovereign runtime and deployment environment. It hosts selected capabilities
 
 ### Product systems and modules
 
-Konnaxion, Orgo, Kristal, Ariane, SenTient, SemantiK Architect, and other products retain their own internal documentation and authority. Konnaxion also contains named modules and submodules documented in its own Wiki.
 
 ## Naming rule
 

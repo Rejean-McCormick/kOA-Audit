@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/33-path-ownership-and-change-rules.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 87e8b2956ba57c498dfb3cbd0d1967ce8d5355d7fe7a7a98a52edc1079d717d1 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/33-path-ownership-and-change-rules.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: e7deb84d60cf4902a76732e3fe22599d210134a187734ea48d0c25f882173df0 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -162,7 +162,6 @@ The source repository SHALL NOT contain:
 - `.git/` data inside release archives;
 - private keys, production credentials, access tokens, personal secrets, or decrypted recovery material;
 - runtime databases, media blobs, audit stores, backups, receipts, caches, or support bundles;
-- copied Konnaxion, Orgo, Ariane, kOA Spaces, SemantiK Architect, SenTient, or UCKK repositories;
 - unverified binary dependencies without source, digest, license, and provenance records;
 - package manager caches, virtual environments, build directories, container layers, or generated release payloads outside declared generated paths;
 - symbolic links that escape the owning repository or installed runtime root.

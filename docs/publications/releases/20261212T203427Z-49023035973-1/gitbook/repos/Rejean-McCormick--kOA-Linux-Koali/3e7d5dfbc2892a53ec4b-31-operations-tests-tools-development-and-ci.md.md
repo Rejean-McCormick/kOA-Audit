@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/31-operations-tests-tools-development-and-ci.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: b9e80a7ac80f39ae9323cb2ee5bfc7ab320ba525f82e449bfcc4ee6d3fd16928 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/02-system/code-and-filesystem-architecture/31-operations-tests-tools-development-and-ci.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 777d61ba8fc98ae8db497e5bb013b39693efc4f8645d39b4042a0e6509a27bbb -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -134,7 +134,6 @@ tests/profiles/test_control_plane.py
 tests/profiles/test_high_assurance.py
 tests/profiles/test_sovereign_offline.py
 tests/profiles/test_appliance_shell.py
-tests/integration/test_ariane.py
 tests/integration/test_koa_spaces.py
 tests/integration/test_konnaxion.py
 tests/integration/test_orgo.py

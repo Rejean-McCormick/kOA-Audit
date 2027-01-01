@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/01-scope-and-non-goals.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 1b9811d31383ee19f76f4e374d54c831b26a77038ac2e0e232bb1a41ab864a8c -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/01-constitution/01-scope-and-non-goals.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 769e7b62b9c2311ae2781ddbddbb467a88f74d47d47d49ac024dc9e1ccd9c6b0 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -183,7 +183,6 @@ The following are conditional rather than universal:
 - development workbenches;
 - external AI surfaces;
 - SenTient;
-- external voice for Ariane.
 
 Their exact applicability is owned by the corresponding profile, overlay, component, integration, artifact, or toolchain contract.
 
@@ -275,7 +274,6 @@ The user baseline does not include every development compiler, research workbenc
 
 The native baseline does not include generative AI, classification models, summarization models, embedding models, autonomous agents, or AI-based routing authority.
 
-Approved external surfaces are optional, user-triggered, capability-scoped, removable, and unable to write directly to authoritative stores. ChatGPT, Suno, Gamma, and the approved Ariane voice adapter remain external surfaces rather than native baseline capabilities.
 
 External outputs remain candidate inputs until a responsible component accepts them through a controlled workflow.
 
@@ -294,12 +292,6 @@ The online UCKK Mediatheque is a separate Moodle authority for UCKK courses, lea
 `publish_to_uckk` and `import_from_uckk` are separate explicit operations. Publication requires disclosure authorization before outbound packaging and transport. Import requires source, licence, integrity, compatibility, quarantine, and local acceptance checks before a new local record is admitted. Reconnection never triggers implicit synchronization.
 
 Native kOA Mediatheque behavior does not include AI classification, AI summarization, AI-generated categories, AI routing, AI tagging, AI transcription, AI translation, or AI content generation. Suno and Gamma remain optional external adapters rather than automatic ingestion or routing dependencies.
-
-### 4.7 Ariane boundary
-
-Ariane local navigation is independent of external AI and voice availability. Keyboard, pointer, touch, menus, deterministic commands, accessibility controls, and local shortcuts remain local capabilities.
-
-External voice is an optional input path. Its absence disables voice input only; it does not disable Ariane local navigation or unrelated core capabilities.
 
 ### 4.8 Component and data-authority boundary
 
@@ -335,7 +327,6 @@ Matching version numbers, recency, or co-installation do not prove compatibility
 - **REQ-CONST-SCOPE-007 — SHALL NOT:** An external AI output directly mutate authoritative component state or become authoritative without explicit acceptance.
 - **REQ-CONST-SCOPE-008 — SHALL:** SenTient remain optional, isolated, non-authoritative, and absent from the default user-lightweight baseline.
 - **REQ-CONST-SCOPE-009 — SHALL:** Native kOA Mediatheque ingestion, routing, metadata handling, and deterministic media processing operate without AI.
-- **REQ-CONST-SCOPE-010 — SHALL:** Ariane local navigation remain available when the optional external voice capability is unavailable.
 - **REQ-CONST-SCOPE-011 — SHALL:** Every component retain explicit logical ownership of its authoritative data.
 - **REQ-CONST-SCOPE-012 — SHALL NOT:** A component write directly to another component’s authoritative source tables.
 - **REQ-CONST-SCOPE-013 — SHALL:** Resource Governor and Governance Policy Runtime remain separate authorities with non-overlapping canonical responsibilities.
@@ -404,7 +395,6 @@ Removing a capability or guarantee follows impact-controlled deprecation or supe
 | Optional integration is unavailable | Disable only the dependent optional capability. | Unrelated local core capabilities | Integration-dependent operation | Health and capability status |
 | Internet access is unavailable | Continue declared offline-capable behavior. | Local data and local runtime authority | Internet-dependent optional operations | Offline conformance evidence |
 | External AI surface is unavailable | Preserve native operation and deny the external operation. | Local deterministic authority | External AI-dependent output | Integration status or receipt |
-| Ariane external voice is unavailable | Preserve local navigation and expose voice as unavailable. | Local Ariane navigation | Voice input | Capability status |
 | SenTient is absent, stopped, or fails | Preserve core user operation and deny SenTient work. | Core runtime authority | SenTient research operation | Workbench health record |
 | Cross-component direct-write attempt occurs | Deny the write and preserve owner boundaries. | Owning component authority | Unauthorized mutation | Security or database access evidence |
 | Release Set is incomplete or incompatible | Block activation. | Previously active compatible Release Set | Candidate release activation | Release-validation evidence |
@@ -454,7 +444,6 @@ The following assumptions are prohibited:
 4. External AI is native because the interface is presented inside a kOA workflow.
 5. SenTient belongs to the default user installation.
 6. kOA Mediatheque ingestion performs AI analysis because optional external media tools exist.
-7. Ariane requires voice or AI to provide navigation.
 8. Physical database consolidation permits cross-component writes.
 9. Resource Governor and Governance Policy Runtime are interchangeable.
 10. Publication Gateway and UCKK Publication Bridge are interchangeable.
@@ -486,7 +475,6 @@ This document is conformant when all of the following checks pass:
 13. Optional external services are not represented as native or required.
 14. SenTient is not represented as default, authoritative, always active, or required for offline core operation.
 15. Native kOA Mediatheque behavior is represented as deterministic and non-AI.
-16. Ariane local navigation is represented as independent of external voice availability.
 17. Direct cross-component writes are prohibited.
 18. Conditional scope and overlay composition remain explicit.
 19. The dependency graph remains acyclic.
@@ -510,10 +498,6 @@ A lightweight installation may operate one PostgreSQL process. Orgo and Konnaxio
 ### 11.4 Incorrect global promotion
 
 A recipe demonstrates a Quadlet deployment for a sovereign node. Copying the same recipe into several repositories does not make Quadlet a global kOA requirement.
-
-### 11.5 Correct degraded Ariane behavior
-
-The external voice adapter is unavailable. Ariane exposes voice as unavailable while keyboard, pointer, touch, menus, deterministic commands, and accessibility navigation remain operational.
 
 ### 11.6 Correct blocked result
 

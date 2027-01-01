@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/What-kOA-Linux-Does | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: b2e464f484dd0941218331723dcd65c94c8184938d0a027d1a7650ba3004ccc4 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/What-kOA-Linux-Does | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: abfab9cf26b5a249db3151cc3194660715b9f3cf646c8482db10839474542175 -->
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
 
@@ -23,6 +23,5 @@ kOA-Linux does not implement the entire sociotechnical ecosystem. It provides th
 
 ## What it does not own
 
-kOA-Linux does not define Konnaxion's civic modules, Orgo's internal workflows, SemantiK grammar construction, SenTient's reconciliation pipeline, Ariane's full navigation model, or UCKK's Moodle internals. Those belong to their owning products and Wikis.
 
 Use [Related Wikis](Related-Wikis) for product detail and [Technical Reference](Technical-Reference) for the operating-system architecture.

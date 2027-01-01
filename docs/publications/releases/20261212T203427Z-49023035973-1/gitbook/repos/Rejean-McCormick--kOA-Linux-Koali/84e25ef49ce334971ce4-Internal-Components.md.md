@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Internal-Components | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 5ed3db2d553c86f7ca8bf681ccf43dc58fb8750d5332fab1634b5da961922fca -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Internal-Components | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: f64b75a331430441c6b59d24da1c8ca04311f9e19f0ed31135c24cbb6303ec92 -->
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
 
@@ -19,4 +19,3 @@ Internal components are fully owned by the kOA-Linux documentation corpus.
 | Publication Gateway | authorize governed cross-domain disclosure |
 | Resource Governor | deterministic resource limits, queues, concurrency, and pressure control |
 
-The UCKK adapter is an external-integration bridge, not a local media owner. Konnaxion, Orgo, Ariane, SenTient, and SemantiK Architect are independently documented products, not internal components.

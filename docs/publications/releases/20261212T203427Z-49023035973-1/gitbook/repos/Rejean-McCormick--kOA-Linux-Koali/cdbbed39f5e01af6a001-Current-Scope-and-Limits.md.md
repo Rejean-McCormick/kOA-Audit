@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Current-Scope-and-Limits | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: a318095d9128b56d43ae525993da4ca032a28d40bbf666886e1cedb245ba5da0 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Current-Scope-and-Limits | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 8ae9ef8d7007b76ea324b4b5956192278ed4ee552b30f04dc503fa91828c2dd0 -->
 
 <!-- Explanatory wiki projection; not an independent normative authority. -->
 
@@ -16,7 +16,6 @@ The repository does not prove that every component is already implemented or pro
 
 ## Subsystem dependency
 
-The detailed user behavior of Ariane, Konnaxion, Orgo, SenTient, and SemantiK Architect belongs to those subsystem specifications. The kOA-Linux repository currently reserves documentation mount points for pinned official subsystem documentation.
 
 ## Public-site status distinctions
 

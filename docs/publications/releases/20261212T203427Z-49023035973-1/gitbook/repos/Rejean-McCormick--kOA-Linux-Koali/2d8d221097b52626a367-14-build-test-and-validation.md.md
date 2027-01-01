@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/14-build-test-and-validation.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 916c4006e267da8163040ebcaee4c88fed5cbb22afe95365ca043ba185687a80 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/05-development/14-build-test-and-validation.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: bba8124088dfad981255dbe1d41200b42cbc82dbd6d3bf667357e0985ae55390 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -325,7 +325,6 @@ Evidence may be active, invalidated, superseded, expired, or archived. Only vali
 
 ChatGPT may help a user draft test ideas, explain failures, or produce candidate code. Such output is not a test result, conformance judgment, policy decision, release gate, or evidence-validity decision.
 
-Suno, Gamma, and the Ariane voice adapter have no build or validation authority.
 
 All authoritative results come from registered deterministic validation and the applicable owning workflow.
 

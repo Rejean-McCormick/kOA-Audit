@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/kristal-runtime.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 4053ffecdb0c36edbad5c9d51af80b9127a25ad69ce89d32ff234c12ff3868dd -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/04-components/kristal-runtime.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: eed73e27ff8911ed957ed60eaa6e2abb00127fb8a52ee83eb14775c05cfecfb5 -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -125,7 +125,6 @@ This document does not:
 - define tenant workflow state;
 - define Orgo or Konnaxion application state;
 - define UCKK media ownership;
-- define Ariane interface state;
 - provide a universal operational database;
 - provide universal workflow execution;
 - own authorization or resource scheduling;
@@ -404,7 +403,6 @@ The Audit Broker or active evidence authority can preserve those receipts withou
 
 ### 8.5 Application components
 
-Konnaxion, Orgo, UCKK, Ariane, or another component can consume verified Kristal identities or artifacts through active contracts.
 
 Kristal Runtime does not write directly to those components. Candidate content becomes application-owned state only after the receiving component accepts it through its own contract.
 

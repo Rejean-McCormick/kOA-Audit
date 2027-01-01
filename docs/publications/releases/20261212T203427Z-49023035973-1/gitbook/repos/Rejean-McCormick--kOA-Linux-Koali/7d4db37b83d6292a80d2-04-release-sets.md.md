@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/04-release-sets.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 46925756389ec91fd433e7e55a4d82868aade7faabe2d81b33c16c1b3a0bdc63 -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/blob/04be371aa599fa5dbfa4e52e77e60f29448e4817/docs/06-lifecycle/04-release-sets.md | commit: 04be371aa599fa5dbfa4e52e77e60f29448e4817 | SHA-256: 2d97bf1b69601d358a0b185c6efd9cfb98ec2e6c1eabc65f458568ce15e7a4ac -->
 
 <!-- KOA:DOC-META:BEGIN GENERATED
 {
@@ -187,7 +187,6 @@ This document applies globally to:
 - governance policy bundles;
 - Kristal artifacts;
 - language artifacts;
-- Ariane artifacts;
 - component schemas and migrations;
 - online and offline update flows;
 - staging, activation, rollback, recovery, and forward repair;
@@ -232,7 +231,6 @@ The adjacent lifecycle documents are:
 06-lifecycle/07-governance-policy-bundles.md
 06-lifecycle/08-kristal-artifacts.md
 06-lifecycle/09-language-artifacts.md
-06-lifecycle/10-ariane-artifacts.md
 06-lifecycle/11-offline-bundles.md
 06-lifecycle/12-artifact-verification.md
 06-lifecycle/13-activation-and-verification.md
@@ -255,7 +253,6 @@ Every Release Set selects one explicit release identity from each channel.
 | `system` | Host operating system, kernel, boot and recovery material, base runtime, node-level platform artifacts |
 | `services` | Component services, service schemas, service migrations, workers, adapters, and service-level interfaces |
 | `governance` | Governance policy bundles, rights and consent policy, authorization rules, controlled exceptions, and governance-compatible evidence rules |
-| `knowledge` | Kristal, language, Ariane, and other versioned knowledge or deterministic runtime artifacts |
 
 A channel can retain its prior identity while another channel changes. The resulting tuple still receives a complete Release Set identity and complete compatibility evaluation.
 

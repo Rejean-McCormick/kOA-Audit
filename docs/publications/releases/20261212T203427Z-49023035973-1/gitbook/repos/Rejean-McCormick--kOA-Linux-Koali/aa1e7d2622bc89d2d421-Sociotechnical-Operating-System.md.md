@@ -1,4 +1,4 @@
-<!-- Frozen source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Sociotechnical-Operating-System | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: 0dc24d9811a1a2c813490b00402879d1a9f1837c5f4b123a593759bd116b74bd -->
+<!-- Filtered source: https://github.com/Rejean-McCormick/kOA-Linux-Koali/wiki/Sociotechnical-Operating-System | commit: a014d6b410b475fe227e3f0153bbae6e54ef0520 | SHA-256: ec46759fbfbd0f09db3de36dae29a1a228f88d0f7d5bad4f14d3b034d7f5b965 -->
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
 
@@ -42,4 +42,3 @@ Operational power is acceptable only when it remains:
 
 ## Role of kOA-Linux
 
-kOA-Linux is the technical runtime beneath this social architecture. It supplies the host-level conditions—profiles, isolation, trust, resources, activation, offline behavior, backup, and recovery—without claiming ownership of the product logic of Konnaxion, Orgo, Ariane, SemantiK Architect, SenTient, or other independent systems.
